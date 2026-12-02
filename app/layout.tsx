@@ -32,6 +32,9 @@ export const metadata: Metadata = {
     images: ['/hero-yeah.jpg'],
   },
   icons: { icon: [{ url: '/favicon.ico' }, { url: '/logo-yeah.svg', type: 'image/svg+xml' }], apple: '/logo-yeah.svg' },
+  verification: {
+    other: { 'msvalidate.01': 'E37583D7AAC066138F23618DBD2D9E87' },
+  },
   robots: { index: true, follow: true },
 };
 
