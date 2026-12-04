@@ -4623,5 +4623,465 @@
     "a": "It depends on where you sit. A Firestick is better in the living room: it has a remote, a TV-friendly guide, and it sits quietly behind the television. A PC is better at a desk: the keyboard makes searching faster, recording is one click, and a second monitor lets you follow scores or chat alongside the match. The picture quality is the same on both when the connection is good, because the stream is identical. Most households use both, with the television for the evening and the PC for the desk, the recording, and the second screen, on a multi-device plan."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-samsung-tv",
+  "keyword": "yeah iptv samsung tv",
+  "title": "Yeah IPTV Samsung TV: Watch on Tizen the Easy Way",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Samsung TV: Tizen Setup Guide",
+  "metaDescription": "Watch Yeah IPTV on your Samsung TV with Smart IPTV or IPTV Smarters Pro. Tizen setup steps, what works, what does not, plus the Firestick fallback for old TVs.",
+  "image": "/blog-yeah-27.jpg",
+  "full": true,
+  "date": "2026-12-04",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV Samsung TV viewing works through a player app from the Samsung app store, because Samsung televisions run Tizen OS and cannot install Android apps like TiviMate. The two apps most Samsung owners use are Smart IPTV and IPTV Smarters Pro, both available from the Apps section of Smart Hub on most models from 2017 onward. You open the app, enter the playlist or login details you receive over WhatsApp, and your channels load with the guide. TiviMate does not exist on Tizen, and there is no sideloading route, so if your model cannot run either player, a Firestick in the spare HDMI port is the fallback that gives you the full app experience. Test it first with a free 24-hour trial.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV Samsung TV Setup, Step by Step"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV Samsung TV setup starts in the Apps section of Smart Hub, and the whole job takes about ten minutes once you have your login details. Samsung televisions run Tizen, Samsung's own operating system, so the route is different from a Firestick or an Android TV: you install a player app from the Samsung store, open it, and type in the playlist address or the login details that come with your Yeah IPTV subscription. There is no APK file to sideload and no developer mode to switch on. The two players that work best on Samsung are Smart IPTV and IPTV Smarters Pro, and both are free to install from the store on most Samsung models from 2017 onward. Pick one, enter your details, and the channel list loads with the programme guide. If your model is older than that, or the app store does not list either player in your country, the Firestick fallback at the end of this page covers you."
+   },
+   {
+    "type": "p",
+    "text": "Before you touch the television, have your login details ready. When you order Yeah IPTV, the details arrive over WhatsApp: a playlist link, or a server address with a username and password, depending on the player you use. Keep the phone beside you, because the television remote is a slow way to type a long address, and one wrong character in a server address gives you a blank screen and a confusing error. Check the television is connected to the internet first: press Home, go to Settings, then General, then Network, then Network Status, and confirm it says connected. A Samsung on Wi-Fi in the next room from the router is fine for HD, and 4K wants the television on the 5 GHz band or wired with an ethernet cable. If the network check fails, fix that before you open any player app, because nothing else in this page will work on a television with no connection."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What Tizen Can and Cannot Do"
+   },
+   {
+    "type": "p",
+    "text": "Tizen is a closed system in the same way Roku is, and that shapes everything. Samsung approves every app in its store, and it only accepts apps written for Tizen, so Android apps cannot be installed on a Samsung television at all. There is no way to download an APK file onto a Samsung TV, no developer option that turns it into an Android box, and no USB stick trick that installs a player. Samsung's own developer mode exists, but it is for app developers testing their own code on one television, not a route to install TiviMate or any other Android player. Owners who search for a TiviMate APK for Samsung will find files that claim to work, and they do not: the file format is wrong for the television, and the television will refuse it. Accepting that limit early saves an evening of frustration, and the players that do exist on Tizen are good enough that most owners never miss TiviMate."
+   },
+   {
+    "type": "p",
+    "text": "What Tizen does well is stability. Samsung televisions have fast chips, good upscaling, and a store that keeps its apps updated automatically, so a player installed today still works after a software update next month. The Smart Hub home screen is quick, the remote is simple, and the television switches between the player app and Netflix or BBC iPlayer without a second box. The trade-off is choice: the Samsung store carries a handful of IPTV players instead of the dozens on Android, and the players it does carry are older versions than the ones on a Firestick. Smart IPTV, for example, is a paid app after a short free test period, and IPTV Smarters Pro on Samsung is a simpler build than the Android version. Neither is a problem in daily use, but it is worth knowing before you pick one."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Option 1: Smart IPTV on Samsung"
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Install Smart IPTV from the Apps store"
+   },
+   {
+    "type": "p",
+    "text": "Press the Home button on the Samsung remote to open Smart Hub, then move to Apps and press Enter. Use the search icon in the top right and type Smart IPTV. The app icon is a dark square with a white play symbol. Select it, press Install, and wait for the download to finish. It takes under a minute on a normal connection. Open the app once it installs. The first screen shows a MAC address, a long string of letters and numbers unique to your television, and a message about a free test period. Smart IPTV gives you seven days free, and after that it costs a one-time payment of about 5.49 euros, paid once per television on the Smart IPTV website, not through Samsung. Write the MAC address down or take a photo of it with your phone, because you will need it in the next step. If the app does not appear in the search results, your television model or your country store may not carry it, and IPTV Smarters Pro below is the next thing to try."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Enter your Yeah IPTV details on the Smart IPTV website"
+   },
+   {
+    "type": "p",
+    "text": "Smart IPTV is set up from a computer or phone, not from the television itself. Open siptv.app in a browser, go to the playlist upload page, and enter your television's MAC address in the box at the top. Paste your Yeah IPTV playlist link into the playlist URL box, tick the box that says keep online, and press Send. Restart the Smart IPTV app on the television, or press the reload button inside the app, and your channels appear in groups: sports, films, news, entertainment, and the rest. The first load takes a minute or two while the app pulls the channel list and the programme guide, and later opens take seconds. If the list comes back empty, check the MAC address first, because one mistyped character sends the playlist to a television that does not exist. If the channels load but the guide is blank, press the EPG button in the app settings and wait for the guide data to download, which can take a few minutes on a big list."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Option 2: IPTV Smarters Pro on Samsung"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro is the friendlier of the two for most households, because the login happens on the television itself and the app is free. Open Smart Hub, go to Apps, search for IPTV Smarters Pro, and install it. Open the app and choose Login with Xtream Codes API, which is the option that matches the details Yeah IPTV sends you. Type in the server address, your username and your password, exactly as they appear in the WhatsApp message, and press Add User. The app downloads your channel list, films and series, and the programme guide. The whole download takes one to three minutes on a big list, and the app shows a loading bar while it works. Leave the television alone until it finishes, because closing the app halfway through can leave you with half a channel list and a guide that never fills in."
+   },
+   {
+    "type": "p",
+    "text": "Smarters Pro on Samsung looks different from the Android version, and the differences are worth a minute of your time. The guide is a simple grid rather than the rich timeline on a Firestick, favourites are set by holding the Enter button on a channel rather than tapping a star, and catch-up appears only on channels that carry it, marked with a small clock icon. The player itself is solid: channels open in two to three seconds, the picture holds steady, and the app remembers where you left off in a film. One setting to change early is in the app's own settings menu: set the player to the built-in player rather than an external one, and turn on the option to show the programme guide on startup, so the television opens on the guide instead of a blank channel list. If you already use Smarters Pro on a phone, our [Yeah IPTV smart TV setup guide](/blog/yeah-iptv-on-smart-tv) covers the shared settings that carry across devices, and the login details are the same on every screen."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Why TiviMate Will Not Run on a Samsung TV"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate is the player most Firestick and Android TV owners recommend, and Samsung owners ask for it more than any other app, so the answer deserves its own section. TiviMate is written for Android, and it is sold through the Google Play Store. Samsung televisions do not run Android, they run Tizen, and the two systems cannot run each other's apps. There is no TiviMate app in the Samsung store, no official version for Tizen, and no way to install the Android file on a Samsung television. The developer has never announced a Tizen version, and a Samsung store listing that sometimes appears under a similar name is not TiviMate and should not be installed. Owners who want TiviMate's guide and recording features need a separate Android device: a Firestick plugged into the television's HDMI port runs TiviMate properly, and that is the setup our [Yeah IPTV Firestick setup guide](/blog/yeah-iptv-firestick-setup) walks through step by step. The Samsung television stays as the screen, the Firestick becomes the player, and you switch between them with the Source button."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Which Samsung Models Work Best"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Samsung model range",
+      "Tizen version",
+      "Best player",
+      "Notes"
+     ],
+     [
+      "2023-2026 (CU, QLED, Neo QLED, OLED)",
+      "Tizen 7-8",
+      "Smarters Pro or Smart IPTV",
+      "Fastest menus, 4K HDR, both players work"
+     ],
+     [
+      "2020-2022 (TU, AU, Q60-Q90)",
+      "Tizen 5.5-6.5",
+      "Smarters Pro",
+      "Reliable, guide can load slowly"
+     ],
+     [
+      "2017-2019 (MU, NU, RU, Q6-Q9)",
+      "Tizen 3-4",
+      "Smart IPTV",
+      "Works, slower menus, update firmware first"
+     ],
+     [
+      "2016 and older (K, J series)",
+      "Tizen 2.4 and older",
+      "Firestick instead",
+      "Store support ended, players missing"
+     ],
+     [
+      "The Frame, Serif, Sero",
+      "Tizen 6-8",
+      "Smarters Pro",
+      "Same as standard models, Art Mode unaffected"
+     ],
+     [
+      "Samsung Monitor (M5, M7, M8)",
+      "Tizen 6-7",
+      "Smarters Pro",
+      "Works, use the remote or a mouse"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The table above is the quick way to judge your own television. A Samsung from 2020 onward runs either player without fuss, and the only real difference is speed: newer models open the guide a second faster and upscale an HD channel to a 4K panel more cleanly. A 2017 to 2019 model still works, but check for a firmware update first: press Home, go to Settings, then Support, then Software Update, and press Update Now. An update can add the Smarters Pro listing to a store that did not have it last year, and it fixes the odd bug where the app store search returns nothing. A 2016 or older Samsung is the one case where the television itself is the problem: Samsung ended store support for those models, the players are gone from the store, and no settings change brings them back. That is the moment to spend around $50 on a Firestick rather than fight the television. The model number is on the back of the set and in Settings, then Support, then About This TV, if you are not sure which year yours is from."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture Settings That Make Yeah IPTV Look Better"
+   },
+   {
+    "type": "p",
+    "text": "A Samsung television ships with picture settings tuned for a bright shop floor, not a living room, and five minutes in the menus makes a visible difference. Press Home, go to Settings, then Picture, then Picture Mode, and switch from Dynamic to Standard or Movie. Dynamic pushes the brightness and colour too far, and faces look sunburnt on it. Movie mode is the most accurate out of the box, and Standard is the safe middle ground for a bright room. Turn off the motion smoothing, which Samsung calls Picture Clarity Settings or Auto Motion Plus, or set it to Custom with both sliders at zero. Motion smoothing invents frames between the real ones, and on a football match it makes the ball smear and the players look like they are gliding. It is the single most common reason a Samsung owner thinks their stream is poor when the stream is fine."
+   },
+   {
+    "type": "p",
+    "text": "Two more settings are worth changing while you are there. In Settings, then Picture, then Expert Settings, set Sharpness to around 10 rather than the factory 20 or higher, because high sharpness adds a white edge to everything and makes a compressed HD channel look worse, not better. Turn on Game Mode only if you play console games on the same input, since it cuts picture processing and can make films look flat. For 4K channels, confirm the HDMI port is set to accept the full signal: the player app reads the channel directly, so this matters more for a Firestick than for the built-in app, but on a 2021 or newer Samsung, go to Settings, then General, then External Device Manager, then Input Signal Plus, and switch it on for the port the Firestick uses. If a channel still looks soft after all that, the cause is usually the channel's own resolution, not the television, and our [Yeah IPTV buffering fix guide](/blog/yeah-iptv-buffering-fix) covers the network side, including the 5 GHz band and router placement, which matters more than any picture setting."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The Samsung Remote: Small Tricks That Help"
+   },
+   {
+    "type": "p",
+    "text": "The Samsung One Remote is a simple remote, and that is both its charm and its limit. It has no number buttons, so you cannot type 101 to jump to a channel the way a cable remote lets you, and the channel list is how you move around. Inside Smart IPTV, the up and down arrows change channels, the left arrow opens the group list, and the Enter button brings up the programme information for the channel you are watching. Inside Smarters Pro, holding Enter on a channel adds it to favourites, and the guide button, marked with a small grid icon on some remotes, opens the full guide. If you watch one or two channels most of the time, put them in favourites on the first day, because scrolling a list of thousands of channels with arrow keys is nobody's idea of a good evening. The voice button on the remote works with the Samsung apps and Bixby, but it does not search inside the IPTV player apps, so it will not find a channel for you. A cheap universal remote or the SmartThings app on your phone gives you a keyboard for typing long addresses, which is worth it on setup day even if you never use it again."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When the Firestick Is the Better Answer"
+   },
+   {
+    "type": "p",
+    "text": "There are three honest reasons to add a Firestick to a Samsung television, and they are worth weighing before you spend the money. The first is recording: neither Smart IPTV nor Smarters Pro on Tizen records properly, while TiviMate on a Firestick records to a USB stick with a schedule, which matters if you follow a league and cannot watch every match live. The second is the guide: TiviMate's guide is faster, richer and easier to read than either Tizen player, and it remembers your favourites and your place in a series without fuss. The third is an old television: a 2016 Samsung that cannot run the Tizen players at all becomes a perfectly good screen again with a Firestick in the HDMI port. The Firestick 4K costs around $50, plugs into the spare HDMI slot, and runs the same Yeah IPTV login as the television apps, so nothing about your subscription changes. Setup is five minutes, and our Firestick guide covers each screen."
+   },
+   {
+    "type": "p",
+    "text": "The Firestick does not make the Samsung apps useless, and many households run both. The built-in app is the quick way to watch the news or a film without switching inputs, and the Firestick is the box for the big match, the recording, and the evening when you want the full guide on screen. Switching between them is the Source button on the Samsung remote, and each remembers its own settings, so there is nothing to redo. One practical tip: plug the Firestick into HDMI 1 and label the input in the television's Source menu, so the family can find it without a lesson. If the television has only one free HDMI port and it holds a games console, a small HDMI switch for under $20 solves it, or the console can move to the port the Firestick leaves behind. The television is the screen either way, and the player is whichever box suits the evening."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What Yeah IPTV Costs on Samsung"
+   },
+   {
+    "type": "p",
+    "text": "The price is the same on a Samsung as on any other device, because the subscription is tied to your login, not to the television. Yeah IPTV Premium costs $19.99 a month, $49.99 for three months, $79.99 for six months, or $99.99 for a full year, and that includes 57,000+ channels, 185,000+ movies, 49,000+ series, live sports and pay-per-view events. Multi-device plans cover the whole household: $159.99 a year for two devices, $224.99 for three, and $269.99 for four, so the Samsung in the living room and a Firestick in the bedroom can share one account. Basic is cheaper at $14.99 a month, $24.99 for three months, $39.99 for six months, or $59.99 for a year, with two-device at $109.99, three-device at $159.99 and four-device at $199.99. The only extra cost on Samsung is Smart IPTV's one-time payment of about 5.49 euros per television after its seven-day free test, and Smarters Pro has no such charge. The trial below lets you test the channels before paying anything."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Try It Free for 24 Hours Before You Pay"
+   },
+   {
+    "type": "p",
+    "text": "The fastest way to judge the Samsung setup is to test it on your own television, on your own Wi-Fi, at the time you actually watch. The free trial runs for 24 hours, needs no card, and gives you the full Premium channel list, so you can install Smarters Pro, enter the login, and watch a live match in the evening when the network is busiest. To start it, send a WhatsApp message to +212 604 034 330 saying: hello yeah-iptv-tv.com, I want to start my 24-hour free trial. You will get your login details back over WhatsApp, and you can be watching a channel on the Samsung ten minutes later. Test the channels you care about most, check the guide loads fully, and try switching between HD and 4K, because that is when the television shows its true colours. If the built-in app feels slow on an older set, try the Firestick route the same evening and compare them side by side."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Check your Samsung model year: Settings, Support, About This TV. Models from 2017 onward run the players.",
+     "Update the firmware first: Settings, Support, Software Update, Update Now.",
+     "Install IPTV Smarters Pro from Smart Hub, then Apps, or Smart IPTV if you prefer its playlist upload.",
+     "Enter the login details exactly as they arrive over WhatsApp. One wrong character gives a blank screen.",
+     "Set Picture Mode to Movie or Standard, and turn Auto Motion Plus off for sport.",
+     "If the app store has no player, or you want recording, plug a Firestick into the spare HDMI port."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A Samsung television is a good screen for Yeah IPTV, and the setup is a ten-minute job on any model from the last few years. Smarters Pro is the easiest first try, Smart IPTV is the steady alternative with its one-time payment, and the Firestick is there for recording, an older set, or anyone who wants TiviMate's guide. The television does the hard work of the picture, the player does the work of the channels, and the trial lets you prove it all on your own sofa before you spend anything. Install the app tonight, test it during a live match, and if the picture holds up in the evening, it will hold up the rest of the week."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I install TiviMate on a Samsung TV?",
+    "a": "No. TiviMate is an Android app, and Samsung televisions run Tizen, Samsung's own system, so the two cannot run each other's apps. There is no TiviMate in the Samsung app store and no way to sideload an Android APK onto a Samsung TV. The players that do work on Samsung are IPTV Smarters Pro and Smart IPTV, both in the Apps section of Smart Hub. If you want TiviMate's guide and recording, plug a Firestick into the TV's HDMI port and run TiviMate there instead."
+   },
+   {
+    "q": "Which IPTV app is best on Samsung TV?",
+    "a": "IPTV Smarters Pro is the best first choice for most Samsung owners, because it is free, the login happens on the TV, and it has a proper guide, favourites and catch-up. Smart IPTV is the alternative, and some owners prefer its simple channel list and its playlist upload from a browser, though it charges a one-time payment of about 5.49 euros per TV after a seven-day free test. Try Smarters Pro first, and switch to Smart IPTV only if the guide or the layout suits you better."
+   },
+   {
+    "q": "How do I add Yeah IPTV to Smart IPTV on Samsung?",
+    "a": "Install Smart IPTV from Smart Hub, then Apps, and open it to find your TV's MAC address on the first screen. On a phone or computer, open siptv.app, enter the MAC address, paste your Yeah IPTV playlist link into the playlist URL box, tick keep online, and press Send. Restart the Smart IPTV app on the TV and your channels load in groups. The first load takes a minute or two. If the list is empty, recheck the MAC address, because one wrong character sends the playlist nowhere."
+   },
+   {
+    "q": "Why is Yeah IPTV not working on my Samsung TV?",
+    "a": "Start with the network: press Home, go to Settings, then General, then Network, then Network Status, and confirm the TV is connected. Then check the login details, because a single wrong character in the server address or password gives a blank list. Restart the player app, and if that fails, restart the TV, which clears the app's memory. Update the TV firmware under Settings, then Support, then Software Update. If the app store has no player at all, your model may be too old, and a Firestick in the HDMI port is the fix."
+   },
+   {
+    "q": "Can I record Yeah IPTV on a Samsung TV?",
+    "a": "Not properly. The IPTV players on Samsung's Tizen store, Smart IPTV and IPTV Smarters Pro, do not offer reliable recording, and the TV's own recording feature works only with its built-in tuner, not with an app. If recording matters to you, plug a Firestick into the TV and run TiviMate, which records live TV to a USB stick and lets you schedule recordings. The same Yeah IPTV login works on the Firestick, so you keep one subscription and gain the recording feature."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-recording",
+  "keyword": "yeah iptv recording",
+  "title": "Yeah IPTV Recording: Record Live TV and Never Miss a Match",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Recording: Record Live TV Easily",
+  "metaDescription": "Record Yeah IPTV live TV with TiviMate or IPTV Smarters Pro. Storage, scheduling, catch-up vs recording, and what you cannot record, explained step by step.",
+  "image": "/blog-yeah-28.jpg",
+  "full": true,
+  "date": "2026-12-04",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV recording works through your player app, and the best setup is TiviMate on a Firestick or Android TV, which records live TV to a USB stick or an external drive and lets you schedule recordings in advance. IPTV Smarters Pro can record on Firestick and Android too, though its scheduling is simpler and it handles one recording at a time. Recording needs storage: a 32 GB stick holds roughly 15 hours of HD, and a match in 4K eats storage far faster. Catch-up, where the channel lets you rewind the last day or two, covers a lot of what people record, so check the catch-up icon before you set a recording. Some channels cannot be recorded at all, including pay-per-view events and a few protected feeds. Try it with a free 24-hour trial before you buy a drive.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV Recording, Step by Step"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV recording is the feature that turns a live service into a library, and it works better than most new owners expect, as long as the setup is right. The idea is simple: your player app saves the live stream to a USB stick or an external drive while you watch, or while you are out, and you play it back later like a file. The best tool for the job is TiviMate on a Firestick or an Android TV box, because it was built around recording, with a proper schedule, a recordings folder, and a progress bar you can trust. IPTV Smarters Pro records too, on the same devices, though it keeps the feature simpler. What recording cannot do is run on every screen: Samsung and LG televisions cannot record from their built-in player apps, and a phone can only record while the app stays open. This page covers the setups that work, the storage maths, the scheduling tricks, and the limits, so your first recording is a match you actually get to watch."
+   },
+   {
+    "type": "p",
+    "text": "Recording earns its keep in three everyday situations. The first is sport: a Champions League night or a Premier League derby that starts while you are still at work or out for dinner, and you want to watch it from the start without dodging the score. The second is a series or a film that airs once and never repeats, the kind of thing you used to set a video recorder for in the days of tapes. The third is a household with different tastes, where one person records the evening news and another records a film on the same night. A recording is also yours to keep and rewind: you can pause it, skip the half-time break, and watch the second half at your own pace, which a live channel never lets you do. The one habit to build early is checking the catch-up icon first, because many channels already let you rewind a day or two, and that costs no storage at all."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What You Need Before You Record"
+   },
+   {
+    "type": "p",
+    "text": "Three things decide whether recording works: the player, the storage, and the connection. The player has to support recording at all, and on Yeah IPTV that means TiviMate or IPTV Smarters Pro on a Firestick, an Android TV box, or an Android phone. The storage has to be a real drive, not the Firestick's own memory, because a Firestick has only about 5 GB free after its system and apps, which holds barely two hours of HD. A USB stick or a small external hard drive plugged into the Firestick through an OTG cable, or into the Android box directly, is the storage. The connection has to be steady for the whole recording, because a recording is a live capture: if the Wi-Fi drops for a minute in the middle, that minute is missing from the file, and no setting brings it back. A wired ethernet connection or a Firestick on the 5 GHz band, close to the router, is the safe bet for a two-hour match."
+   },
+   {
+    "type": "p",
+    "text": "Buy the storage before you need it, not after a failed recording teaches you the lesson. A 64 GB USB 3.0 stick costs around $10 and holds roughly 30 hours of HD, which covers a week of matches and films for most households. A 128 GB stick costs around $15 and is the better buy if you record whole match days or a series in one go. An external hard drive of 1 TB costs around $45 and is overkill for most people, but it suits a household that records every night and never deletes anything. Format the stick as FAT32 or exFAT before you plug it in, because a stick formatted as NTFS sometimes refuses to mount on a Firestick, and a stick fresh from the packet may carry the maker's own software on it. Plug it in, open the player settings, and point the recording folder at the stick, which the next section walks through."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "How to Record with TiviMate on Firestick"
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Set up the recording folder first"
+   },
+   {
+    "type": "p",
+    "text": "Open TiviMate, go to Settings, then Recording, and look at the recording folder path. By default it points at the Firestick's own storage, which fills up fast and can crash the app mid-match. Change it to the USB stick: the path usually reads something like /storage/usb0 or the name of the stick, and TiviMate lists the drives it can see, so pick the stick from the list rather than typing a path. Set the recording limit in the same menu: TiviMate lets you cap a single recording by size or by time, and a sensible cap is 4 GB or 3 hours, which stops one forgotten recording from eating the whole stick. Turn on the option to keep recordings after the app closes, which is on by default, and check the recordings folder shows up in the TiviMate home screen under Recordings. If the stick does not appear in the list, unplug it, plug it back in, and restart the Firestick: the stick has to be mounted before TiviMate opens, or the app will not see it."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Record a channel while you watch"
+   },
+   {
+    "type": "p",
+    "text": "Recording while you watch is one button. Open the channel, press the OK button on the Firestick remote to bring up the player bar, move to the record icon, which looks like a red circle, and press OK. A small red dot appears in the corner of the screen, and the recording runs until you press the icon again or the channel changes. You can keep watching while it records, and you can pause the live picture and catch up later, because TiviMate is saving the stream as it plays it. To watch the recording, go back to the TiviMate home screen, open Recordings, and pick the file: it is named by channel and by the time it started, so a match recorded on Saturday night is easy to find on Sunday morning. Files play with the same player, so you can fast-forward through the half-time break, rewind a goal, and pause whenever you like. One recording runs at a time on most setups, so do not start a second one while the first is still going."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Schedule a recording in advance"
+   },
+   {
+    "type": "p",
+    "text": "Scheduling is where TiviMate earns its reputation. Open the guide, find the programme you want, press and hold the OK button on it, and choose Record from the menu that appears. TiviMate asks whether to record just this one or every showing, and for a weekly series the repeat option saves you setting it again each week. The recording starts by itself at the right time, even if the Firestick is asleep, as long as the Firestick has power and the TiviMate app is allowed to run in the background. Check the schedule the evening before a big match: open Recordings, then Scheduled, and confirm the match is listed with the right channel and the right start time. Add five minutes at the start and ten minutes at the end in the recording settings, because a match that runs into extra time or a programme that starts late will otherwise cut off before the final whistle. That padding is the difference between a recording that ends at the winning goal and one that ends at the 85th minute."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Recording with IPTV Smarters Pro"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro records too, and it is the right choice if that is the player you already use. Open a channel, press OK to bring up the player bar, and tap the record button, which starts saving the stream to the device storage. The recording stops when you press the button again or leave the channel. The files land in the Smarters Pro recordings folder, which you reach from the app's main menu, and they play back inside the app. The limits are real: Smarters Pro records one channel at a time, it has no proper schedule for recording a programme next Tuesday, and on some builds the recording stops if the app is closed or the screen locks. It is fine for recording the match you are already watching and want to keep, or the second half you need to pause and finish later. For planned recording, TiviMate is the better tool, and it is worth installing alongside Smarters Pro on the same Firestick, using the same Yeah IPTV login on both."
+   },
+   {
+    "type": "p",
+    "text": "One detail catches Smarters Pro owners out: the recording folder. Like TiviMate, it defaults to the device's own storage, and on a Firestick that fills up in an evening. Open the app settings, look for the recording path, and point it at the USB stick before your first recording, not after the stick warning appears. If the app will not let you change the path, check that the stick is mounted and that the app has storage permission: on the Firestick, go to Settings, then Applications, then Manage Installed Applications, then IPTV Smarters Pro, then Permissions, and confirm Storage is allowed. A recording that stops after a few minutes is almost always a full drive or a missing permission, not a fault in the channel. Delete old recordings regularly, because a stick that fills up mid-match gives you a file that ends where the space ran out."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "How Much Storage Does a Recording Use"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Quality",
+      "Rough bitrate",
+      "Storage per hour",
+      "Hours on a 64 GB stick"
+     ],
+     [
+      "SD (480p)",
+      "About 1.5 Mbps",
+      "About 0.7 GB",
+      "About 85 hours"
+     ],
+     [
+      "HD (720p)",
+      "About 3 Mbps",
+      "About 1.3 GB",
+      "About 45 hours"
+     ],
+     [
+      "Full HD (1080p)",
+      "About 5 Mbps",
+      "About 2.2 GB",
+      "About 28 hours"
+     ],
+     [
+      "4K (2160p)",
+      "About 15 Mbps",
+      "About 6.5 GB",
+      "About 9 hours"
+     ],
+     [
+      "A 2-hour football match in HD",
+      "About 5 Mbps",
+      "About 4.5 GB",
+      "About 14 matches"
+     ],
+     [
+      "A 3-hour film in 4K",
+      "About 15 Mbps",
+      "About 20 GB",
+      "About 3 films"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The table above is the maths to do before you buy a stick. A 64 GB stick is the sweet spot for most households: it holds about 28 hours of Full HD, which is a fortnight of evening recording for a normal viewer, and it costs around $10. The number that surprises people is 4K: a single three-hour film in 4K takes about 20 GB, so a 64 GB stick holds only three of them, and a full match day in 4K can take a third of the stick. If you watch mostly in HD, the stick lasts for weeks. If you record in 4K, either buy a 128 GB stick for around $15, or set the player to record the HD version of the channel instead, which looks nearly as good on most televisions and takes a third of the space. The bitrates in the table are rough, because a quiet news channel compresses better than a fast football match, but they are close enough to plan on. Check the free space before a big night: open the recordings folder and delete anything you have already watched, because a recording that runs out of space stops dead, and the missing ending never comes back."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Catch-Up vs Recording: Which One to Use"
+   },
+   {
+    "type": "p",
+    "text": "Catch-up and recording solve the same problem in different ways, and knowing which one to reach for saves storage and effort. Catch-up is built into many Yeah IPTV channels: open the guide, move back to yesterday's programmes, and press play on the one you missed. It needs no storage, no setup and no schedule, and it works on every device, including a Samsung TV that cannot record at all. The catch is the window: most catch-up covers 24 to 72 hours, and the channel decides which programmes are available, so a match from last week is gone and some channels offer no catch-up at all. Recording has no window: the file is yours until you delete it, and it covers any channel, including the ones with no catch-up. The rule of thumb is simple: if the programme aired in the last day or two and the guide shows a catch-up icon, use catch-up. If it airs tonight and you will be out, or you want to keep it for weeks, record it. Our [Yeah IPTV EPG guide](/blog/yeah-iptv-epg-guide) shows how to read the guide icons, including the small clock that marks a channel with catch-up."
+   },
+   {
+    "type": "p",
+    "text": "There is one more difference that matters on a busy night. Catch-up streams the programme from the server again, so it needs the same steady connection as live TV, and it counts as a stream like any other. A recording plays from your own stick, so once it is saved, the internet can drop out and the film still plays. That makes recording the safer choice for a match you cannot afford to lose, such as a cup final, and catch-up the easier choice for a show you missed by a few hours. Some households use both on the same evening: they record the match on the Firestick, and if the recording has a gap, they fall back to catch-up for the missing minutes. It is a belt-and-braces approach, and it costs nothing but a few minutes of setup. If you watch on more than one screen, our [Yeah IPTV on PC guide](/blog/yeah-iptv-on-pc) covers recording to a computer hard drive, which is the easiest storage of all, since a laptop already has hundreds of gigabytes free."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What You Cannot Record"
+   },
+   {
+    "type": "p",
+    "text": "Not every channel records, and the limits are worth knowing before you plan an evening around a recording that will not happen. Pay-per-view events are the biggest exception: a boxing night or a big fight card often blocks recording entirely, because the event is sold as a one-time watch, and the player will show a message or simply record a black screen. A small number of channels carry copy protection that stops the player from saving the stream, and those channels usually show a lock icon or a warning when you press record. Video on demand is a different case: films and series in the VOD library do not need recording at all, since they sit there waiting for you, and you can start them any time. The honest way to handle the limits is to test the channel the night before a big event: press record for a minute, play the file back, and confirm it saved properly. A one-minute test beats a two-hour recording that turns out to be empty, and it takes less time than reading the event page."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Recording on Android TV, Phones and PC"
+   },
+   {
+    "type": "p",
+    "text": "A Firestick is not the only screen that records, and the other options suit different households. An Android TV box works the same way as a Firestick: install TiviMate from the Play Store, plug in a USB stick or an external drive, point the recording folder at it, and schedule from the guide. A box with a USB 3.0 port and a proper hard drive is the strongest recording setup in the house, and it can hold months of programmes without a second thought. A phone records too, through TiviMate or Smarters Pro on Android, but the phone has to stay awake with the app open for the whole programme, which drains the battery and ties up the phone, so it suits a short recording, not a full match. An iPhone cannot record in the same way, because Apple does not allow the background recording the player needs. A PC is the dark horse: VLC or Smarters Pro on a laptop records to the hard drive with one click, and a laptop with 500 GB free holds more than any stick, which is why so many people record the match on the laptop and watch it on the television later. If you run Yeah IPTV on several screens at once, our [Yeah IPTV multi-device guide](/blog/yeah-iptv-multi-device) explains how the device plans work, including the two, three and four-device yearly prices, so the Firestick and the laptop share one account."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What Yeah IPTV Costs"
+   },
+   {
+    "type": "p",
+    "text": "Recording costs nothing extra on the subscription, because it is a player feature, not a plan feature. Yeah IPTV Premium costs $19.99 a month, $49.99 for three months, $79.99 for six months, or $99.99 for a full year, and that includes 57,000+ channels, 185,000+ movies, 49,000+ series, live sports and pay-per-view events. Multi-device plans cover the whole household: $159.99 a year for two devices, $224.99 for three, and $269.99 for four, so a Firestick in the living room and a laptop in the study can share one account and record on both. Basic is cheaper at $14.99 a month, $24.99 for three months, $39.99 for six months, or $59.99 for a year, with two-device at $109.99, three-device at $159.99 and four-device at $199.99. The only extra spending is the storage: a 64 GB stick for around $10, and an OTG cable for a Firestick for a few dollars, if your model needs one. The trial below lets you test recording before paying anything."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Try It Free for 24 Hours Before You Pay"
+   },
+   {
+    "type": "p",
+    "text": "The fastest way to judge recording is to test it on your own device, on your own Wi-Fi, during a real programme. The free trial runs for 24 hours, needs no card, and gives you the full Premium channel list, so you can install TiviMate, set the recording folder to a USB stick, record half an hour of a channel, and play it back. To start it, send a WhatsApp message to +212 604 034 330 saying: hello yeah-iptv-tv.com, I want to start my 24-hour free trial. You will get your login details back over WhatsApp, and you can be recording a match the same evening. Test it the way you will really use it: schedule a recording, leave the room, and come back to check the file played from start to finish. If the recording is clean and the playback is smooth, the setup is right, and the subscription is worth it."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Use TiviMate on a Firestick or Android TV for the best recording, with a proper schedule.",
+     "Plug in a USB stick first: 64 GB holds about 28 hours of Full HD and costs around $10.",
+     "Point the recording folder at the stick, not the Firestick's own storage, before you record.",
+     "Schedule from the guide and add five minutes at the start and ten at the end.",
+     "Check the catch-up icon first: if the programme aired in the last day or two, catch-up needs no storage.",
+     "Test a one-minute recording before a big event, since pay-per-view and some protected channels block recording."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Recording is a small setup that pays off every week once it is running. A stick, a player that supports it, and a schedule in the guide are all it takes, and the first time you watch a match you would otherwise have missed, from the start, with the half-time break skipped, you will wonder why you waited. Start with the trial, record something tonight, and play it back tomorrow. If the file is clean, the setup is right, and you have a library instead of a schedule you have to obey."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I record live TV with Yeah IPTV?",
+    "a": "Yes, through your player app. TiviMate on a Firestick or Android TV records live TV to a USB stick or an external drive, with scheduling from the guide. IPTV Smarters Pro records too, though it has no proper schedule and handles one recording at a time. Samsung and LG televisions cannot record from their built-in player apps, and a phone can only record while the app stays open. You need storage: a 64 GB stick holds about 28 hours of Full HD. Test it with a free 24-hour trial before you buy a drive."
+   },
+   {
+    "q": "How do I record on Firestick with TiviMate?",
+    "a": "Plug a USB stick into the Firestick with an OTG cable, then open TiviMate, go to Settings, then Recording, and set the recording folder to the stick. To record while watching, open a channel, press OK for the player bar, and tap the red record circle. To schedule, open the guide, find the programme, hold OK, and choose Record. Add five minutes at the start and ten at the end in the recording settings, so a match that runs late does not get cut off. Find finished recordings under Recordings on the TiviMate home screen."
+   },
+   {
+    "q": "How much storage do I need to record IPTV?",
+    "a": "A 64 GB USB stick is enough for most households: it holds about 28 hours of Full HD, or about 45 hours of HD at 720p. A two-hour football match in Full HD takes about 4.5 GB. The number to watch is 4K, which takes about 6.5 GB per hour, so the same 64 GB stick holds only about nine hours of 4K, and one three-hour film in 4K takes about 20 GB. A 128 GB stick costs around $15 and is the better buy if you record in 4K. Check the free space before a big night and delete anything you have already watched."
+   },
+   {
+    "q": "Why did my Yeah IPTV recording fail?",
+    "a": "The most common cause is storage: the Firestick's own memory holds barely two hours of HD, and a recording stops dead when the drive fills up, so point the recording folder at a USB stick first. Next, check the connection: a recording is a live capture, and a Wi-Fi drop in the middle leaves a gap in the file, so use the 5 GHz band or a wired connection. A recording that never starts is usually a schedule set on the wrong channel or time, or an app closed before the start. Pay-per-view events and a few protected channels block recording entirely, so test a one-minute recording first."
+   },
+   {
+    "q": "Is recording Yeah IPTV legal?",
+    "a": "Recording a stream you pay for, to watch later yourself at home, is personal use, and that is how most viewers use it. The rules differ by country, and recording to share or sell the file is a different matter entirely, so keep recordings for your own household and do not pass them on. Pay-per-view events often block recording in the player itself, and that block is part of the event terms. If you are unsure about the rules where you live, a quick check of your local copyright guidance will settle it."
+   }
+  ]
  }
 ]
