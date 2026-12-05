@@ -34,7 +34,7 @@ export default function DisclaimerPage() {
         You are responsible for using any IPTV service in line with the laws of your country and the terms of the apps you install. If you are unsure whether a service is lawful where you live, check your local rules before subscribing.
       </p>
       <p className="mt-6 text-sm text-slate-500">
-        Questions? <a href={TRIAL_LINK} className="font-bold text-brand-dark">Start a free 24-hour trial</a> or contact us on WhatsApp — we answer 24/7.
+        Questions? <a href={TRIAL_LINK} className="font-bold text-brand-dark">Start a free 24-hour trial</a> or contact us on WhatsApp.
       </p>
     </article>
   );

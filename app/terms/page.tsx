@@ -40,7 +40,7 @@ export default function TermsPage() {
       </p>
       <h2 className="mt-8 text-2xl text-slate-900">Support</h2>
       <p className="mt-3 leading-relaxed text-slate-600">
-        Support is available on WhatsApp 24/7, including free remote installation help. We aim to answer within a few minutes, and most setup problems are solved the same day.
+        Support is available on WhatsApp, including free remote installation help. Most setup problems are solved the same day.
       </p>
       <p className="mt-6 text-sm text-slate-500">
         Still unsure? <a href={TRIAL_LINK} className="font-bold text-brand-dark">Start a free 24-hour trial</a> — no card details needed.

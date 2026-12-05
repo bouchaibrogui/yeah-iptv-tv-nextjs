@@ -7,7 +7,7 @@ import { DEVICES } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Installation Help — 13 Devices',
   description:
-    'Free installation help for 13 devices: Firestick, Smart TV, Android, iPhone, Apple TV, Mac, Windows, MAG, Enigma2, Formuler, Shield and Roku. Support 24/7.',
+    'Free installation help for 13 devices: Firestick, Smart TV, Android, iPhone, Apple TV, Mac, Windows, MAG, Enigma2, Formuler, Shield and Roku. WhatsApp support.',
   alternates: { canonical: 'https://yeah-iptv-tv.com/installation-help', languages: { en: 'https://yeah-iptv-tv.com/installation-help' } },
 };
 

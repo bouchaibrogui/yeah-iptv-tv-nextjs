@@ -7,7 +7,7 @@ import { TRIAL_LINK } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'About Yeah! IPTV — Premium IPTV',
   description:
-    'About Yeah! IPTV: premium IPTV in the USA with 57,000+ channels, 185,000+ movies and 49,000+ series in 4K. Free 24-hour trial and WhatsApp support 24/7.',
+    'About Yeah! IPTV: premium IPTV in the USA with 57,000+ channels, 185,000+ movies and 49,000+ series in 4K. Free 24-hour trial and WhatsApp support.',
   alternates: { canonical: 'https://yeah-iptv-tv.com/about', languages: { en: 'https://yeah-iptv-tv.com/about' } },
 };
 

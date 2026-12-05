@@ -68,7 +68,7 @@ export const BASIC_FEATURES = [
   'NFL, NBA & Champions League',
   'EPG TV guide',
   'Free updates',
-  'Support 24/7',
+  'WhatsApp support',
   'HD / FHD',
   'All devices',
 ];

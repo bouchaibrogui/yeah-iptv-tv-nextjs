@@ -46,7 +46,7 @@ export default function Footer() {
         <div>
           <h2 className="text-sm font-bold text-brand-light">Contact us</h2>
           <ul className="mt-3 space-y-2 text-sm text-white/70">
-            <li><a href={TRIAL_LINK} className="hover:text-white">WhatsApp 24/7 — free trial</a></li>
+            <li><a href={TRIAL_LINK} className="hover:text-white">WhatsApp — free trial</a></li>
             <li>{WHATSAPP_DISPLAY}</li>
             <li><a href={`mailto:${EMAIL}`} className="hover:text-white">{EMAIL}</a></li>
           </ul>

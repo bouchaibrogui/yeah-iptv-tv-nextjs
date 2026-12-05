@@ -6,7 +6,7 @@ import { TRIAL_LINK } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Refund Policy',
   description:
-    'Refund policy: a refund if the service does not work and support cannot fix it, reported within 7 days. WhatsApp support 24/7.',
+    'Refund policy: a refund if the service does not work and support cannot fix it, reported within 7 days. WhatsApp support.',
   alternates: { canonical: 'https://yeah-iptv-tv.com/refund-policy', languages: { en: 'https://yeah-iptv-tv.com/refund-policy' } },
 };
 

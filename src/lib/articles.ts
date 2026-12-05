@@ -49,5 +49,5 @@ export function relatedArticles(slug: string, n = 3): Article[] {
 }
 
 export function plannedIntro(a: Article): string {
-  return `This guide covers ${a.keyword || a.title.toLowerCase()} — what it is, how it works with Yeah! IPTV and how to get the most out of it. You do not need to wait: start the free 24-hour trial today and test everything on your own TV — 57,000+ channels, 185,000+ movies and 49,000+ series in 4K, with WhatsApp support 24/7 if you need help.`;
+  return `This guide covers ${a.keyword || a.title.toLowerCase()} — what it is, how it works with Yeah! IPTV and how to get the most out of it. You do not need to wait: start the free 24-hour trial today and test everything on your own TV — 57,000+ channels, 185,000+ movies and 49,000+ series in 4K, with WhatsApp support if you need help.`;
 }

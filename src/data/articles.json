@@ -2452,7 +2452,7 @@
    },
    {
     "q": "How do I activate Yeah IPTV on a Smart TV?",
-    "a": "Send the MAC address and key shown on the IBO Player screen to the team on WhatsApp at +212 604 034 330, along with your plan or trial. The team activates the playlist, usually within a few minutes, and tells you when it is ready. Restart the app and the channels load. Do not delete the app if it is slow, because that gives you a new MAC address."
+    "a": "Send the MAC address and key shown on the IBO Player screen to the team on WhatsApp at +212 604 034 330, along with your plan or trial. The team activates the playlist and tells you when it is ready. Restart the app and the channels load. Do not delete the app if it is slow, because that gives you a new MAC address."
    }
   ]
  },
@@ -5081,6 +5081,504 @@
    {
     "q": "Is recording Yeah IPTV legal?",
     "a": "Recording a stream you pay for, to watch later yourself at home, is personal use, and that is how most viewers use it. The rules differ by country, and recording to share or sell the file is a different matter entirely, so keep recordings for your own household and do not pass them on. Pay-per-view events often block recording in the player itself, and that block is part of the event terms. If you are unsure about the rules where you live, a quick check of your local copyright guidance will settle it."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-on-lg-tv",
+  "keyword": "yeah iptv on lg tv",
+  "title": "Yeah IPTV on LG TV: Watch Live TV on webOS Without a Firestick",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV on LG TV: webOS Setup Guide",
+  "metaDescription": "Watch Yeah IPTV on your LG TV with webOS. Smart IPTV, IPTV Smarters Pro and SS IPTV setup, Xtream Codes login, and fixes for playlists that will not load.",
+  "image": "/blog-yeah-29.jpg",
+  "full": true,
+  "date": "2026-12-05",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV on LG TV runs through a player app from the LG Content Store, and the smoothest choice for most people is IPTV Smarters Pro, with Smart IPTV as the paid alternative and SS IPTV as the free one. You install the app, open it, and type in the Xtream Codes details Yeah IPTV sent you on WhatsApp after activation: the server address, your username, and your password. The channels, films, and programme guide then load inside the app. TiviMate does not exist on LG, and you cannot sideload apps the way you can on a Firestick, so pick a player that already lives in the store. A 2023 or newer LG with webOS 23 works best, though older sets back to webOS 3.5 run the same apps with a slower menu. Try the setup with a free 24-hour trial before you commit to a plan.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV on LG TV: The Apps That Actually Work"
+   },
+   {
+    "type": "p",
+    "text": "An LG television is a closed shop. webOS is not Android, so there is no Google Play Store, no APK files, and no TiviMate. That sounds like bad news, and for a week after unboxing a new LG it can feel like it, because every Firestick guide on the internet assumes you can install whatever you like. The good news is that LG's own store already holds the three player apps that matter, and once one of them has your Yeah IPTV login details, the experience is every bit as good as a stick: same channels, same films, same programme guide, on a screen that is usually bigger and better than the one in the spare room. The trick is picking the right player before you start typing passwords, because each one loads playlists differently and each one has its own quirks."
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro is the first app to try. It is free to install from the LG Content Store, it takes Xtream Codes login details directly, and its layout suits a television remote: big tiles for Live TV, Movies, Series, and Catch Up, a channel list down the left, and a guide that fills the screen when you press the guide button. It also handles multiple playlists, so a household with two subscriptions can switch between them without logging out. The free version shows adverts on some screens, and the app has changed hands over the years, which is why you will see several apps with similar names in the store. The one you want is published as IPTV Smarters Pro, with the familiar purple icon. If the store in your country shows a different name, search for Smarters and check the developer name before installing."
+   },
+   {
+    "type": "p",
+    "text": "Smart IPTV is the old hand of the LG world. It has been on LG televisions since the days when the store was called LG Smart World, and it still does one job well: it takes a playlist from a web page and turns it into a clean channel list with a proper electronic programme guide. Smart IPTV costs a one-off fee of 5.49 euros to activate on one television, paid on the siptv.app website after a free trial period, and it does not take Xtream Codes login details. Instead you give it your M3U playlist link, which Yeah IPTV can send you on WhatsApp if you ask for it. The interface looks plain next to Smarters Pro, with a simple grid of channels and no film posters, but it is fast on older televisions and it rarely crashes. Owners of 2017 and 2018 LG sets often find Smart IPTV runs better than the newer apps."
+   },
+   {
+    "type": "p",
+    "text": "SS IPTV and OTT Player are the free options, and both are worth knowing about even if you end up paying for Smart IPTV. SS IPTV is free, takes an M3U link through a code you enter on its website, and lets you build your own channel groups, which helps when a playlist arrives with thousands of channels you will never watch. OTT Player is free too, and it syncs your playlist across devices, so the same channel list you set up on the LG appears on your phone. Neither app looks as polished as Smarters Pro, and SS IPTV's menus take a little learning, but neither one asks for money, and both are in the LG Content Store in most countries. If your budget is zero and your patience is reasonable, start here."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player app",
+      "In the LG Content Store",
+      "Cost",
+      "Login method",
+      "Best for"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Yes",
+      "Free to install",
+      "Xtream Codes or M3U",
+      "Most LG owners"
+     ],
+     [
+      "Smart IPTV",
+      "Yes",
+      "One-off 5.49 euros",
+      "M3U link only",
+      "Older LG televisions"
+     ],
+     [
+      "SS IPTV",
+      "Yes",
+      "Free",
+      "M3U link or code",
+      "Custom channel groups"
+     ],
+     [
+      "OTT Player",
+      "Yes",
+      "Free",
+      "M3U link",
+      "Same list on every device"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Before You Start: What You Need"
+   },
+   {
+    "type": "p",
+    "text": "Five minutes of preparation saves half an hour of swearing at a remote control. First, check which webOS version your television runs: press the settings gear on the remote, go to General, then About This TV, and look for the webOS version. Anything from webOS 3.5 upward runs the apps mentioned here, and webOS 23 on 2023 and 2024 sets runs them fastest. Second, make sure the television is actually online. A wired ethernet cable beats Wi-Fi for live television every time, because a live stream has no buffer to hide behind; if the router is in another room, the 5 GHz Wi-Fi band is the next best thing, and the 2.4 GHz band is the one that drops out during a match. Third, have your Yeah IPTV login details to hand. They arrive on WhatsApp after activation, and they include a server address, a username, and a password. If you bought a plan and the message never arrived, check WhatsApp on the number you ordered with before you touch the television."
+   },
+   {
+    "type": "list",
+    "items": [
+     "An LG TV running webOS 3.5 or newer, connected to the internet by cable or 5 GHz Wi-Fi",
+     "Your Yeah IPTV login details from WhatsApp: server address, username, and password",
+     "The LG Magic Remote, or the standard remote that came in the box",
+     "A free LG account, signed in on the TV, so the Content Store lets you install apps",
+     "Ten quiet minutes, because typing a password with an on-screen keyboard takes longer than you think"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Installing IPTV Smarters Pro on an LG TV"
+   },
+   {
+    "type": "p",
+    "text": "Open the LG Content Store from the home screen. It sits in the app row along the bottom, with a colourful shopping-bag icon. Use the search box at the top and type IPTV Smarters Pro, then pick the app with the purple icon and press Install. The download is small and takes under a minute on a decent connection. When it finishes, press Launch, and the app opens on a screen that asks how you want to log in. Choose Login with Xtream Codes API. Three boxes appear: a name for the playlist, the server address, the username, and the password. The name can be anything you like, so type Yeah IPTV. The server address is the portal address from your WhatsApp message, and it usually starts with http and ends with a port number, something like a web address with :8080 on the end. Type it exactly as it appears in the message, letter for letter."
+   },
+   {
+    "type": "p",
+    "text": "The username and password are case sensitive, which is where most people trip up. A capital letter typed as a lower-case one will fail, and the on-screen keyboard on an LG makes that mistake easy, because the shift key hides on the edge of the keyboard and the pointer wanders. Slow down, check each character, and use the Magic Remote's pointer rather than the arrow keys to pick letters. When the details are in, press Add User. The app will think for a few seconds, then show your name on the main screen. Press it, and the channels start loading. The first load takes a minute or two, because the app is pulling in thousands of channels, the film library, and the programme guide all at once. Do not press anything while the loading bar moves. When it finishes, Live TV shows the channel groups: UK, USA, Sports, News, Kids, and the rest, in the order your playlist sends them."
+   },
+   {
+    "type": "p",
+    "text": "Spend two minutes inside the settings before you watch anything. Open Settings in Smarters Pro, turn on the EPG so the guide fills in, and set the player to the built-in one unless you know a reason to change it. If the guide shows the wrong times, the time offset is wrong: look for the EPG time setting and set it to your local time zone. The app also lets you mark favourite channels with the yellow button on the remote, which is the single best thing you can do on day one, because scrolling through three thousand channels to find Sky Sports Main Event every Saturday gets old fast. Pick your ten or twelve regulars, star them, and the Favourites group becomes your real home screen. [Yeah IPTV on a Smart TV](/blog/yeah-iptv-on-smart-tv) covers the same setup on Samsung and other brands, if a second television in the house needs it too."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Smart IPTV: The Paid Option Many LG Owners Swear By"
+   },
+   {
+    "type": "p",
+    "text": "Smart IPTV works differently, and that difference is the reason people either love it or give up on it in ten minutes. It does not ask for a username and password on the television at all. Instead, you open the app, and the first screen shows the television's MAC address, a string of letters and numbers like 00:1A:2B:3C:4D:5E that identifies your set. You then go to siptv.app on your phone or computer, type that MAC address into the box, paste in your M3U playlist link, and press Send. Restart the app on the television, and the channels appear. The M3U link is the long web address Yeah IPTV can send you on WhatsApp; ask for the M3U playlist link and say it is for Smart IPTV on an LG, and support will send the right one. The free trial of Smart IPTV lasts seven days, after which the app asks for the one-off 5.49 euro activation, paid on the same website with a card."
+   },
+   {
+    "type": "p",
+    "text": "The catch with Smart IPTV is that the playlist lives on the website, not on the television. If your channels change, or you want to add the EPG, you go back to siptv.app and upload again. That sounds awkward, and it is, but in practice a playlist changes rarely, and the app itself is so light that it runs smoothly on televisions where Smarters Pro stutters. The other catch is the EPG: Smart IPTV takes a separate EPG link, which you paste into the EPG box on the same website. Ask support for the EPG link at the same time as the M3U link, and paste both in one visit. If the guide stays empty after a restart, the EPG link is the first thing to check. Smart IPTV has no recording and no catch-up button of its own, so if either matters to you, Smarters Pro is the better pick."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "SS IPTV and OTT Player: The Free Routes"
+   },
+   {
+    "type": "p",
+    "text": "SS IPTV is the tinkerer's choice. Install it from the LG Content Store, open it, and go to Settings, then Content, then Add. It gives you a code, and you enter that code at the SS IPTV website on your phone, where you paste your M3U link and save. The app then pulls the playlist down and shows your channels in groups you can rename, reorder, and hide. That control is the whole point: a Yeah IPTV playlist arrives with every channel under the sun, and SS IPTV lets you build a list that shows only the sports, news, and films you actually watch. The price of that control is a setup process that takes fifteen minutes and a menu system that uses words like content and external playlist where other apps just say add channels. Stick with it, and the result is a channel list that feels like yours, not like a warehouse."
+   },
+   {
+    "type": "p",
+    "text": "OTT Player takes a different approach: it stores your playlist in an account, so the same list follows you from the LG to your phone to a tablet. Install it from the store, create an account inside the app, and add your M3U link in the playlist settings. The interface is plain, the film section is weaker than Smarters Pro, and the programme guide can be slow to fill on the first day. What it does well is sync, and for a household where one person sets everything up and everyone else just watches, that matters. Both free apps share one weakness: support is a forum and a help page, not a person. When something breaks, you fix it yourself or you switch apps, which is why the paid options still win for most living rooms."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Entering Your Xtream Codes and M3U Details Without Typos"
+   },
+   {
+    "type": "p",
+    "text": "Nine out of ten login failures on an LG are typos, and the on-screen keyboard deserves most of the blame. The server address is the worst field, because it is long, it mixes letters, numbers, dots, and a colon, and one wrong character kills the whole login. The safest way to enter it is to copy the address from the WhatsApp message on your phone and read it out character by character while someone else types, or to type it in short bursts and check the screen after each burst. Watch for the classic mix-ups: the letter O and the number 0, the letter l and the number 1, and a missing colon before the port number. If the app says the server cannot be reached, the address is wrong or the television is offline. If it says the username or password is wrong, the address is fine and the credentials are the problem."
+   },
+   {
+    "type": "p",
+    "text": "The M3U link is a different animal. It is a very long web address, often two hundred characters or more, and typing it by hand on a television is a miserable job that nobody should attempt. That is why Smart IPTV and SS IPTV both let you paste it on a website from your phone instead. If an app insists on the M3U link on the television itself, pick a different app. For Xtream Codes, you only ever type three short fields, which is why it is the better login method on an LG. Keep your login details somewhere safe and private, and never type them into a website that is not the official app or the official siptv.app page. A stranger who gets your username and password can watch on your subscription, and you will be the one locked out when the connection limit is hit."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What Does Not Work on LG"
+   },
+   {
+    "type": "p",
+    "text": "Honesty first: three things Firestick owners take for granted do not exist on an LG. TiviMate does not exist on webOS, and no amount of searching the store will find it, because it was built for Android TV. Recording does not work from the built-in player apps, so you cannot record a match to a USB stick from Smarters Pro or Smart IPTV on an LG the way you can on a Firestick with TiviMate. Catch-up, where the channel lets you rewind a programme that aired earlier, does work, because catch-up lives on the server, not on your television, and it covers a surprising amount of what people think they need recording for. Sideloading does not exist either: webOS has a developer mode, but installing apps outside the store is a project for a programmer, not an evening's job, and it can break with the next television update."
+   },
+   {
+    "type": "p",
+    "text": "There is also no proper VPN app for webOS in the way Android TV has them. If you need a VPN for your connection, it has to run on the router, not on the television, which is a job for another evening. And the LG Content Store itself varies by country: an app that sits in the store in the UK can be missing from the store in another region, which is the single most common reason a guide like this one fails at step one. None of this makes the LG a bad television for Yeah IPTV. It makes it a television with a smaller menu of players, and once you accept that menu, the picture quality and the size of the screen do the rest. If you want TiviMate and recording, plug a Firestick into one of the HDMI ports and let the LG be the screen. [Setting up Yeah IPTV on a Firestick](/blog/yeah-iptv-firestick-setup) walks through that setup, and it takes about ten minutes."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture Settings for Sport on an LG TV"
+   },
+   {
+    "type": "p",
+    "text": "A live football match is the hardest thing a television has to show, because the camera pans fast, the ball moves faster, and the grass is one flat colour that shows every compression fault in the stream. LG ships a Sports picture mode for exactly this, and it is worth using: press the settings gear, open Picture Mode, and choose Sports. It brightens the picture, sharpens the edges, and warms the sound toward the crowd. Turn TruMotion off, or set it to its lowest setting, because the motion smoothing that makes films look like soap operas turns a football match into a smeary mess, and it adds a delay between the picture and the sound. Sharpness wants to sit near the middle, around 20 to 25 on the LG scale, because pushing it higher draws white lines around every player. Backlight depends on your room: bright in a sunny living room, lower at night, and the Energy Saving setting should be off, because it dims the screen every time the picture gets dark."
+   },
+   {
+    "type": "p",
+    "text": "For films and series, switch back to Cinema or Filmmaker Mode, which keeps the colours the way the director intended and turns off the extra processing. The trick is that the television remembers picture settings per input and per app, so the settings you pick inside Smarters Pro stay with Smarters Pro, and the settings on the HDMI port stay with the Firestick. Set it once, and it stays. Sound deserves a minute too: the Sports setting in Sound Mode lifts the commentary, and if the television sits in a big room, the Clear Voice setting helps the dialogue cut through. None of this changes the stream itself, and no setting can rescue a weak internet connection, but on a good connection the difference between the factory settings and ten minutes of tuning is the difference between watching a match and feeling like you are in the ground."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing Common LG Problems"
+   },
+   {
+    "type": "p",
+    "text": "The app is not in the store. This is a region problem nine times out of ten, and it has a simple answer: use a different app. If Smarters Pro is missing from your country's store, Smart IPTV or SS IPTV is almost always there instead, and both do the same job. Changing the television's region in the settings can make the app appear, but it also changes the apps and services the television offers, and it can sign you out of things, so try the other player first. If none of the four apps here appears in your store, the television may be a model sold in a region where LG blocks IPTV players entirely, and a Firestick in the HDMI port is the honest answer."
+   },
+   {
+    "type": "p",
+    "text": "The playlist loads nothing, or the app says it cannot connect. Start with the television's internet: open the web browser or a built-in app like YouTube and see if it plays. If YouTube works and Yeah IPTV does not, the login details are wrong, so retype the server address first, then the username and password, checking every character. If YouTube fails too, restart the television properly, not just into standby: hold the power button on the remote until the LG logo appears, or pull the plug for thirty seconds. A playlist that loaded yesterday and fails today is usually a server hiccup or an expired subscription, and the fastest check is to open Yeah IPTV on your phone with the same details. If the phone works, the television is the problem; if the phone fails too, message support on WhatsApp with the exact error on the screen."
+   },
+   {
+    "type": "p",
+    "text": "The guide is empty, or the channels have no programme information. The EPG takes time. On the first load, Smarters Pro can take ten or fifteen minutes to fill the guide for thousands of channels, and closing the app halfway through starts the wait again. Leave it open, watch a channel, and check back later. If the guide is still empty the next day, the EPG link is missing or wrong: in Smart IPTV, paste the EPG link into the EPG box on siptv.app and restart the app; in Smarters Pro, check the EPG settings and make sure the guide source is turned on. A guide that shows the right programmes at the wrong times is a time zone setting, and the fix is in the app's EPG settings, not on the television. If some channels buffer while others play fine, that is usually the channel's own server load at peak time, and switching to the same match on a different channel in the same group often fixes it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Remote-Control Tips That Save Your Sanity"
+   },
+   {
+    "type": "p",
+    "text": "The Magic Remote is the best and worst thing about an LG. The pointer, the little cursor that follows your hand, makes typing passwords and picking channels fast, and it beats arrow keys by a mile. It also drifts, overshoots, and clicks the wrong tile when your hand shakes, which is why the arrow keys still have their place for moving through a channel list one step at a time. The number keys jump straight to a channel if you know its number, and the guide button, marked with a small TV icon on newer remotes, opens the programme guide from anywhere. Press and hold the 0 key to set a Quick Access shortcut: hold 1 for Smarters Pro, and the app opens with one long press from any screen. The voice button, the microphone on the remote, opens apps by name if you say it clearly, though it will not search inside an IPTV playlist."
+   },
+   {
+    "type": "p",
+    "text": "Two habits make the remote disappear as a problem. The first is favourites, as above: star the channels you watch, and the list you scroll through every night shrinks from thousands to a dozen. The second is the recent-channels row, which most player apps show at the top of the home screen, so yesterday's match channel is one click away tonight. If the pointer keeps vanishing or the remote feels laggy, change the batteries before you blame the app: a Magic Remote with low batteries drops the pointer first and the buttons second, and a fresh pair of AAs fixes more remote problems than any setting ever will. [Yeah IPTV on Android TV](/blog/yeah-iptv-on-android-tv) covers the same ideas on a different system, if the bedroom television runs Android instead."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Is an LG TV Enough, or Should You Add a Firestick?"
+   },
+   {
+    "type": "p",
+    "text": "For most people, the LG on its own is enough. The built-in apps play the same channels in the same quality, the picture is better than a stick on a cheap television, and there is one less remote on the coffee table and one less device to keep updated. The Firestick earns its place when you want TiviMate, when you want to record a match, or when your LG is old enough that the built-in apps feel slow. A Firestick 4K costs less than a month of some television subscriptions, plugs into an HDMI port, and turns the LG into a screen for Android apps, with TiviMate and Smarters Pro both available. You can even keep both: the LG apps for everyday watching, the Firestick for the Saturday match you want to record. There is no rule that says one screen gets one player."
+   },
+   {
+    "type": "p",
+    "text": "Pricing stays the same whichever screen you watch on. Yeah IPTV Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months, and $99.99 for twelve months, with multi-device plans at $159.99 for two devices, $224.99 for three, and $269.99 for four devices on twelve months. Basic costs $14.99 for one month, $24.99 for three, $39.99 for six, and $59.99 for twelve, with two devices at $109.99, three at $159.99, and four at $199.99. One subscription covers the LG and the Firestick and the phone, as long as you stay inside your connection limit. If you have not tried the service yet, the free 24-hour trial is the honest way to test it on your own television: message WhatsApp on +212 604 034 330 with hello yeah-iptv-tv.com, I want to start my 24-hour free trial, and support will send your login details. Set it up on the LG, watch a match in full, and then decide."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I watch Yeah IPTV on an LG TV?",
+    "a": "Yes. Install a player app from the LG Content Store, such as IPTV Smarters Pro, Smart IPTV, or SS IPTV, then log in with the Xtream Codes details or M3U link Yeah IPTV sent you on WhatsApp after activation. The channels, films, and programme guide load inside the player app. No Firestick or extra box is needed unless you want TiviMate or recording, which do not work on LG."
+   },
+   {
+    "q": "Which IPTV player app is best for LG webOS?",
+    "a": "IPTV Smarters Pro suits most LG owners because it takes Xtream Codes login details directly, shows films with posters, and supports catch-up. Smart IPTV is the best pick for older LG televisions because it is light and stable, though it needs an M3U link and a one-off fee of 5.49 euros. SS IPTV is the best free option when you want to build custom channel groups, and OTT Player is best when you want the same playlist on several devices."
+   },
+   {
+    "q": "Why is IPTV Smarters Pro not in the LG Content Store?",
+    "a": "The LG Content Store varies by country, and some IPTV player apps are missing from certain regions. Try Smart IPTV or SS IPTV, which are available in most stores. Changing the television region in the settings can make an app appear, but it also changes other apps and services, so try another player first. If no IPTV player appears at all, a Firestick in an HDMI port is the reliable workaround."
+   },
+   {
+    "q": "Can I record Yeah IPTV on an LG TV?",
+    "a": "No. The built-in player apps on LG webOS cannot record a live stream to a USB stick or a drive. Catch-up does work, because it lives on the server, so check whether the channel lets you rewind the programme before you worry about recording. If recording matters to you, plug a Firestick into an HDMI port and use TiviMate, which records to a USB stick through an OTG cable."
+   },
+   {
+    "q": "Why is my Yeah IPTV playlist not loading on LG?",
+    "a": "Check the television internet first by opening YouTube. If YouTube plays and Yeah IPTV does not, retype the server address, username, and password, watching for capital letters and the letter O mixed up with the number 0. Restart the television fully, not just into standby, and reload the playlist. If the same details fail on your phone too, the subscription may have expired or the server may be down, so message support on WhatsApp with the exact error shown on screen."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-login",
+  "keyword": "yeah iptv login",
+  "title": "Yeah IPTV Login: How to Sign In on Every Device",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Login: Xtream Codes & M3U Guide",
+  "metaDescription": "Yeah IPTV login explained: where your details come from, Xtream Codes, M3U and portal sign-in on Firestick, Samsung, LG, phone and PC, plus login fixes.",
+  "image": "/blog-yeah-30.jpg",
+  "full": true,
+  "date": "2026-12-05",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Your Yeah IPTV login details arrive on WhatsApp after activation, and they come in three parts: a server address, a username, and a password. Type those three things into any IPTV player app, such as TiviMate on a Firestick or IPTV Smarters Pro on a Samsung or LG television, and your channels load. There is no website login and no app of its own to sign into, because Yeah IPTV works inside player apps. If the app says invalid login, the usual cause is a mistyped character, a capital letter typed as lower-case, or an expired subscription. Password changes and resets go through support on WhatsApp, not through a settings page, and your details should never be shared with anyone else.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV Login: What Your Details Actually Are"
+   },
+   {
+    "type": "p",
+    "text": "Logging into Yeah IPTV confuses people for one reason: there is no Yeah IPTV app to log into. You will not find it in the Amazon Appstore or the Google Play Store, and there is no website with a sign-in box. Yeah IPTV is a service that lives inside player apps, the same way a Netflix subscription lives inside the Netflix app, except here the player is a separate app made by someone else. TiviMate, IPTV Smarters Pro, Smart IPTV, and a dozen others all do the same job: they take your login details, connect to the Yeah IPTV server, and show you the channels. Your login details are three things. The server address, also called the portal or host, is a web address that points your player at the right server, and it usually ends with a port number. The username is the account name created for you at activation. The password is the one sent with it. Those three lines are the whole login. Everything else, the M3U link and the portal address for a set-top box, is the same account dressed up in a different format."
+   },
+   {
+    "type": "p",
+    "text": "That design has a real advantage: one account works on every screen you own. The same three details sign you into TiviMate on the Firestick in the living room, Smarters Pro on the Samsung in the bedroom, and an app on your phone on the train. The limit is not screens but simultaneous connections, which depends on your plan. A one-device plan lets one screen watch at a time. A two-device plan lets two watch at once, three devices allows three, and four devices allows four. The multi-device prices are $159.99 for two devices, $224.99 for three, and $269.99 for four devices on twelve months of Premium, or $109.99, $159.99, and $199.99 on Basic. Signing into a second screen does not cost extra and does not need a second account, as long as you do not watch on more screens at once than your plan allows. That is the rule that produces the most confusing error message in IPTV, and it has its own section below."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Where Your Login Details Come From"
+   },
+   {
+    "type": "p",
+    "text": "Your login details are sent on WhatsApp after your subscription is activated. The message comes from the Yeah IPTV number, +212 604 034 330, and it arrives once the payment is confirmed and the account is created on the server, which is normally the same day you order. The message lists the server address, your username, and your password, and often the M3U playlist link as well. Save that message. Star it in WhatsApp, screenshot it, or copy the three lines into your phone's notes, because you will need them again every time you set up a new television or reinstall a player app, and digging through months of chat history at 8 pm on a Saturday is nobody's idea of fun."
+   },
+   {
+    "type": "p",
+    "text": "If you ordered and no message arrived, check three things before you worry. First, check that the WhatsApp number you ordered with is the one you are looking at, because a surprising number of people order from one phone and check another. Second, look in WhatsApp's archived chats and message requests, where a first message from a new number can hide. Third, check whether the payment actually went through: a failed card payment means no account was created, and no message will come. If all three check out, message +212 604 034 330 and say you ordered but never got login details, with the name and number you ordered under. Support can look the account up and resend the message. Free trial users get the same treatment: start a trial by messaging hello yeah-iptv-tv.com, I want to start my 24-hour free trial, and the trial login details arrive on WhatsApp the same way, valid for 24 hours."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtream Codes Login, Step by Step"
+   },
+   {
+    "type": "p",
+    "text": "Xtream Codes login is the method to use whenever a player app offers it, because it is the simplest and the most reliable. Open your player app, TiviMate, Smarters Pro, or any app that shows an Xtream Codes option, and choose to add a playlist or add a user. The app shows a form with four boxes. The first is a name for the playlist, and it can be anything: Yeah IPTV is the obvious choice, and it is what you will see on the home screen afterwards. The second is the server address, which you copy from the WhatsApp message exactly as written, including the http at the start and the port number at the end. The third is the username. The fourth is the password. Fill in all four, press the save or add button, and the app connects."
+   },
+   {
+    "type": "p",
+    "text": "The first connection takes a minute or two. The app is downloading your channel list, the film and series libraries, and the programme guide, and on a big playlist that is thousands of items. A progress bar or a spinning circle is normal; pressing buttons while it works only slows it down. When it finishes, the main screen shows Live TV, Movies, and Series, and you are in. If the app reports an error straight away, do not keep pressing the button. Read the error, because the words tell you what went wrong: a server error means the address is wrong or the television is offline, while an authorisation error means the address is fine and the username or password is wrong. Both have fixes, and the troubleshooting section at the end of this page walks through them in order."
+   },
+   {
+    "type": "p",
+    "text": "One detail catches almost everyone the first time: the username and password are case sensitive. A password that starts with a capital letter will fail if you type it lower-case, and the letter O and the number 0 look identical on some television screens. Type slowly, check each character against the WhatsApp message, and if you are typing on a television, use the phone in your other hand to read the message rather than trying to remember it. The server address is the longest field and the easiest to mistype, so double-check the dots, the colon, and the port number at the end. If your player app offers a QR code or a way to paste from your phone, use it: anything that avoids typing a forty-character address on a remote control is worth doing."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Login method",
+      "What you enter",
+      "Where it works",
+      "Best for"
+     ],
+     [
+      "Xtream Codes",
+      "Server address, username, password",
+      "TiviMate, Smarters Pro, most players",
+      "Almost everyone"
+     ],
+     [
+      "M3U playlist link",
+      "One long web address",
+      "Smart IPTV, SS IPTV, VLC, Kodi",
+      "LG and Samsung TVs"
+     ],
+     [
+      "Portal and MAC",
+      "Portal address plus TV MAC address",
+      "Set-top boxes, STB apps",
+      "MAG-style boxes"
+     ],
+     [
+      "M3U file",
+      "Downloaded playlist file",
+      "VLC, Kodi, some players",
+      "Offline or PC setups"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "M3U Playlist Login"
+   },
+   {
+    "type": "p",
+    "text": "The M3U playlist link is the same account in a different shape. Instead of three fields, it is one very long web address, and it carries your username and password inside it, encoded in the link itself. It looks like a server address followed by get.php with your username and password as part of the address. Some apps, like Smart IPTV on an LG or Samsung television, only take a link, which is why the M3U exists at all. You do not type it on the television. You paste it into a website on your phone or computer, the way Smart IPTV's siptv.app page works, and the television pulls the playlist down from there. Typing a two-hundred-character link with a remote control is a job nobody should attempt, and every app that needs an M3U link gives you a website to paste it into instead."
+   },
+   {
+    "type": "p",
+    "text": "There is one risk with the M3U link that Xtream Codes does not have: anyone who sees the link can watch on your account, because the password is sitting inside it. Never paste the link into a public forum, a comment, or a shared screen, and never send it to someone who offers to set your television up for you unless you trust them completely. If you think the link has leaked, message support on WhatsApp and ask for the password to be changed, which creates a new link and kills the old one. The M3U link also comes in two flavours, and the difference matters: the plain version lists channels, while the plus version adds the extra data some apps need for the programme guide and the catch-up markers. If your guide is empty on an M3U setup, ask support whether your link is the plus version."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Portal and MAC Login"
+   },
+   {
+    "type": "p",
+    "text": "The portal login belongs to set-top boxes and the apps that imitate them, and it works differently from the other two. A MAG box, an STB Emulator app, or a Formuler box does not ask for a username and password on screen. It asks for a portal address, which is a server address like the Xtream Codes one, and it identifies your box by its MAC address, the hardware address printed on the box or shown in its settings. Support ties that MAC address to your account when you activate, and the box then logs itself in every time it starts. The advantage is that there is nothing to type after the first setup. The disadvantage is that the login is tied to one piece of hardware: change the box, and you have to send support the new MAC address before the new box will work."
+   },
+   {
+    "type": "p",
+    "text": "Most people reading this page will never need the portal login, because Firesticks, phones, and smart televisions all use Xtream Codes or M3U. It matters if you own a dedicated IPTV box, or if a seller set one up for you years ago and you are trying to work out what the numbers on the screen mean. If your box asks for a portal address and you only have Xtream Codes details, message support with the box's MAC address and ask for the portal address for that box. Do not guess the portal address from the Xtream Codes server address: they look similar, but they are not the same, and a wrong portal produces an error that tells you nothing useful. And if you buy a second box, tell support before you plug it in, so the MAC address is registered and the first start works instead of failing."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Logging In on a Firestick"
+   },
+   {
+    "type": "p",
+    "text": "The Firestick is the easiest place to log in, because TiviMate was built for it. Install TiviMate from the Amazon Appstore, or sideload it with the Downloader app if your model does not list it, open it, and choose Add Playlist, then Xtream Codes. The same four boxes appear: a name, the server address, the username, and the password. TiviMate also offers a useful shortcut: if you have the playlist on another device, it can sync through its companion app, but typing the details once is faster for most people. After the first load, TiviMate shows the channel groups down the left side and the guide across the screen, and it remembers your login, so you only do this once unless you uninstall the app or clear its data."
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro on a Firestick follows the same steps, with one difference: it asks whether you want to log in with Xtream Codes or with an M3U link, and you should pick Xtream Codes. The Fire TV remote makes typing easier than a television remote, because the keyboard is bigger and the voice button can dictate short words, but a long server address is still best typed slowly. One Firestick habit is worth building: after the first login, press the home button and check that TiviMate or Smarters Pro sits in your recent apps row, because a Firestick that loses power can shuffle the app order, and hunting for the app every evening gets old. If the Firestick is the only screen in the house, one login is the whole job. The Firestick setup guide covers the install itself, including the player choice, if you are starting from a brand-new stick."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Logging In on Samsung and LG TVs"
+   },
+   {
+    "type": "p",
+    "text": "Smart televisions split into two camps, and the login differs between them. On a Samsung, the player apps in the Samsung store are Smart IPTV, Smarters Pro, and a handful of others, and the login is Xtream Codes in Smarters Pro or an M3U link pasted on the siptv.app website for Smart IPTV. On an LG, the same choice exists in the LG Content Store, with Smarters Pro taking Xtream Codes and Smart IPTV taking the M3U link. The televisions themselves make the job harder than a Firestick, because the on-screen keyboard is slow and the remote has no good way to type a long address. Budget ten minutes, use the pointer on the LG Magic Remote where you can, and read the server address off your phone rather than from memory."
+   },
+   {
+    "type": "p",
+    "text": "One Samsung and LG quirk is worth knowing before you start: some models hide the IPTV player apps in certain countries, because the store varies by region. If Smarters Pro is missing from your store, do not assume the television cannot run Yeah IPTV. Smart IPTV is in most stores, and it only needs the M3U link pasted on its website, which sidesteps the whole typing problem. If neither app appears, the television may be a model sold where the store blocks IPTV players, and a Firestick in an HDMI port is the honest answer. The login details stay the same whichever screen you use, so nothing is wasted: the same three lines that fail to find an app on the television will work the moment they are typed into a Firestick."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Logging In on a Phone, Tablet, or PC"
+   },
+   {
+    "type": "p",
+    "text": "A phone is the fastest screen to log into, because you can copy and paste. On Android, IPTV Smarters Pro and TiviMate are both in the Google Play Store; on iPhone, Smarters Pro and the generic IPTV players in the App Store do the job, though Apple is stricter about which players it lists, so the exact app name can change. Open the player, choose Xtream Codes login, and paste the server address, username, and password straight from the WhatsApp message. Paste beats typing every time, and it removes the whole class of errors that come from mistaking a letter for a number. On a phone, the channels play over mobile data as well as Wi-Fi, though a live match in high quality will eat through a small data plan fast, so Wi-Fi is the better choice at home."
+   },
+   {
+    "type": "p",
+    "text": "On a PC, the simplest player is VLC, which is free and takes the M3U link directly: open VLC, choose Open Network Stream, paste the link, and the channels appear as a playlist. VLC is plain and has no programme guide worth using, but it is perfect for checking whether your login details work, because if VLC plays, the details are right and the problem is in your other app. Kodi with the PVR IPTV Simple Client is the fuller PC option, with a guide and channel groups, though it takes longer to set up. A browser on its own cannot log in: there is no web player to sign into, and any website that claims to be a Yeah IPTV web login page is not ours. If a link in a message takes you to a sign-in page asking for your Yeah IPTV password, close it and tell support."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Changing or Resetting Your Password"
+   },
+   {
+    "type": "p",
+    "text": "There is no password-change page and no forgot-password link, because there is no website account to change it on. Password changes go through support on WhatsApp, and that is deliberate: the password lives on the server, and support changes it there, then sends you the new one. Message +212 604 034 330, say you want to change your Yeah IPTV password, and give the username or the number you ordered with so support can find the account. The new password arrives in the same chat, and you then update it in each player app you use. TiviMate lets you edit the playlist details in place, so you do not have to delete the playlist and start again; Smarters Pro is the same. Change it on every device, because the old password stops working everywhere the moment the new one is set, and a television you forget will show an authorisation error the next time you open it."
+   },
+   {
+    "type": "p",
+    "text": "The most common reason to change a password is that someone else has it. If you shared your login with a friend who has now shared it with their friends, or you pasted the M3U link somewhere public, your connection limit will be hit by strangers and you will be the one locked out. A password change fixes that instantly, because every device using the old password stops working, including yours, and only the devices you update with the new one get back in. Do it on the same day you notice the problem, not next week. Support will also change the password if you simply forgot it, which happens more often than anyone admits, because the password is a random string nobody memorises. Keep the new one starred in WhatsApp this time. [Contacting Yeah IPTV support](/blog/yeah-iptv-customer-support) explains the fastest way to reach a person when the chat is busy."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing Invalid Login and Authorisation Failed"
+   },
+   {
+    "type": "p",
+    "text": "Invalid login and authorisation failed mean the same thing in practice: the server checked your details and said no. Work through the causes in order, and do not skip steps, because guessing wastes more time than checking. First, retype the username and password, character by character, against the WhatsApp message. Check capital letters, check the letter O against the number 0, and check for a space at the start or end of a field, which the on-screen keyboard adds more often than people realise. Second, check the server address: if it is wrong, some apps report an authorisation error instead of a server error, which sends people looking in the wrong place. Third, check whether the subscription is still active, because an expired account produces the same error as a wrong password, and the fix is a renewal, not a retype."
+   },
+   {
+    "type": "p",
+    "text": "Fourth, check the app itself. An app that has not been updated in a year can fail against a server that has moved on, so update the player from the store and try again. A playlist that worked for months and suddenly fails is often a stale app rather than a wrong password. Fifth, restart the device, not just the app: a Firestick or television that has been on for weeks can hold a broken network session, and a proper restart clears it. Sixth, test the same details on your phone with a different player app. If the phone logs in and the television does not, the television or its app is the problem. If the phone fails with the same error, the details or the account are the problem, and support is the next step. [Yeah IPTV not working](/blog/yeah-iptv-not-working) covers the wider set of playback problems, from buffering to missing channels, if the login works but the picture does not."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Retype the username and password slowly, checking capitals and the letter O against the number 0",
+     "Check the server address, including the http start, the dots, the colon, and the port number",
+     "Confirm the subscription is still active and has not expired",
+     "Update the player app from the store, then restart the device properly",
+     "Test the same details on your phone with a different player to find out whether the account or the device is at fault",
+     "Message support on WhatsApp with the exact error words on screen if the checks above do not fix it"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Max Connections: User Already Connected"
+   },
+   {
+    "type": "p",
+    "text": "User already connected, or max connections reached, is the error that causes the most arguments in a household, because it usually means someone is already watching. Your plan allows a fixed number of screens to watch at the same time: one on a one-device plan, two on a two-device plan, and so on. If that limit is reached, the next screen to log in is refused. The fix is to find the screen that is using the connection and stop it. A television left on in the bedroom, a phone with the app running in the background, a tablet the kids left playing cartoons: any of them can hold a connection for a while after you stop watching, because the server only frees the slot when the stream ends or times out. Close the app properly on the other screens, wait a minute or two, and try again."
+   },
+   {
+    "type": "p",
+    "text": "If nobody in the house is watching and the error still appears, someone outside the house is using your login. That happens when details have been shared, or when an M3U link has been passed around, and the answer is a password change through support, as above. Do not buy a bigger plan to cover a leak: a two-device plan with a shared password just means two strangers can watch instead of one. Fix the leak first, then decide whether the household genuinely needs more connections. A bigger plan is the right answer when two people in the house regularly watch different things at the same time, which is exactly what the two, three, and four-device plans are priced for. Premium twelve-month plans run $159.99 for two devices, $224.99 for three, and $269.99 for four, against $99.99 for one device, so the extra screens cost less per device than a second separate subscription."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Expired Subscription Messages"
+   },
+   {
+    "type": "p",
+    "text": "An expired subscription can look like several different errors, depending on the app. Some apps say account expired outright. Others say invalid login, authorisation failed, or simply show an empty channel list with no explanation at all. The giveaway is timing: the login worked yesterday, nothing changed on the television, and today it does not work. Check the date your plan started and how long it runs for. A one-month plan bought on the 5th of last month ends on the 5th of this month, and a twelve-month plan bought last December ends this December. The WhatsApp message with your login details usually notes the expiry date, and support can confirm it in seconds if you are unsure."
+   },
+   {
+    "type": "p",
+    "text": "Renewing is a message to support, not a button in an app. Say you want to renew, say which plan you want, and pay the same way you paid the first time. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months, and $99.99 for twelve months. Basic runs $14.99 for one month, $24.99 for three months, $39.99 for six months, and $59.99 for twelve months. Your login details normally stay the same after a renewal, so the apps on your screens start working again without retyping anything, though a few players need a playlist refresh or an app restart before the channels come back. Renew a day or two before the expiry date rather than on it, because a renewal sent on the day can take hours to process, and nobody wants to miss the first half of a match while a payment clears."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Keep Your Login Details Safe"
+   },
+   {
+    "type": "p",
+    "text": "Your login details are the keys to a paid subscription, and they deserve the same care as any other password. Never share them with anyone outside your household, never post them in a forum or a comment when asking for help, and never type them into a website that is not the official player app or the official Smart IPTV page. Screenshots of your login details should not be sent to strangers who offer to fix your television for you, and they should not sit in a shared family photo album. If a message arrives claiming to be from Yeah IPTV and asking you to confirm your password on a website, treat it as a scam: support asks for your username to find the account, never for your password, and never sends a link to a login page."
+   },
+   {
+    "type": "p",
+    "text": "The practical side of keeping details safe is simple: keep them in one place you control, and keep that place private. A starred WhatsApp message on your own phone is fine. A note in your phone's notes app is fine. A piece of paper in a drawer is fine. What is not fine is a screenshot in a group chat, a password saved in a browser on a shared computer, or the M3U link pasted into a public playlist directory. Change the password whenever you suspect it has spread beyond your household, and change it the day you stop sharing a screen with someone who has moved out. A subscription is cheap compared with the annoyance of being locked out of your own account on a Saturday night. [Start with a free trial](/blog/yeah-iptv-free-trial) if you have not bought yet, and your first login details will arrive on WhatsApp the same way, ready to type into whichever screen you watch on."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where do I find my Yeah IPTV login details?",
+    "a": "Your login details are sent on WhatsApp from +212 604 034 330 after your subscription is activated. The message lists your server address, username, and password, and often the M3U playlist link too. Star the message or screenshot it, because you will need the same details every time you set up a new device. If the message never arrived, check your archived chats and message requests, then contact support with the name and number you ordered under."
+   },
+   {
+    "q": "What is the Yeah IPTV server address?",
+    "a": "The server address, also called the portal or host, is the web address your player app uses to reach the Yeah IPTV server, and it is unique to your account. It is sent to you on WhatsApp with your username and password after activation, and it usually starts with http and ends with a port number. It is not published on the website, so if you have lost it, message support on WhatsApp and ask for your login details to be resent."
+   },
+   {
+    "q": "Why does Yeah IPTV say invalid login?",
+    "a": "Invalid login usually means a mistyped character, most often a capital letter typed as lower-case, the letter O confused with the number 0, or a space added at the start or end of a field. Retype the server address, username, and password slowly against the WhatsApp message. If the details are right and it still fails, the subscription may have expired, or the player app may need updating. Test the same details on your phone with a different player to see whether the account or the device is at fault."
+   },
+   {
+    "q": "How do I change my Yeah IPTV password?",
+    "a": "Message support on WhatsApp at +212 604 034 330 and ask for a password change, giving your username or the number you ordered with. Support changes the password on the server and sends the new one in the same chat. Update the new password in every player app you use, because the old password stops working everywhere as soon as the new one is set. Change your password straight away if you think someone outside your household has your details."
+   },
+   {
+    "q": "Can I use my Yeah IPTV login on two devices at once?",
+    "a": "Yes, if your plan allows it. A one-device plan lets one screen watch at a time, while two, three, and four-device plans allow that many screens at once. Signing into a second screen is free and uses the same details, but watching on more screens at once than your plan allows produces a user already connected error. Close the app properly on the screens you are not using, wait a minute, and try again, or upgrade to a multi-device plan if your household regularly watches on two screens at once."
    }
   ]
  }
