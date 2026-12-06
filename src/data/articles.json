@@ -5581,5 +5581,490 @@
     "a": "Yes, if your plan allows it. A one-device plan lets one screen watch at a time, while two, three, and four-device plans allow that many screens at once. Signing into a second screen is free and uses the same details, but watching on more screens at once than your plan allows produces a user already connected error. Close the app properly on the screens you are not using, wait a minute, and try again, or upgrade to a multi-device plan if your household regularly watches on two screens at once."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-on-nvidia-shield",
+  "keyword": "yeah iptv on nvidia shield",
+  "title": "Yeah IPTV on Nvidia Shield: Setup, TiviMate and 4K Playback",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV on Nvidia Shield: Setup Guide",
+  "metaDescription": "Set up Yeah IPTV on Nvidia Shield TV and Shield TV Pro with TiviMate: Xtream Codes login, best settings, 4K playback, recording and fixes for common errors.",
+  "image": "/blog-yeah-31.jpg",
+  "full": true,
+  "date": "2026-12-06",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV on Nvidia Shield works through the TiviMate player app, and the setup takes about ten minutes. Install TiviMate from the Google Play Store on your Shield, choose Xtream Codes login, and type in the server address, username and password that Yeah IPTV sends you on WhatsApp after activation. There is no Yeah IPTV app of its own, because the service runs inside player apps, and TiviMate is the one most Shield owners pick. Both the Shield TV tube and the Shield TV Pro run it well, with live channels, the programme guide, catch-up and recording all working. A wired ethernet connection gives the steadiest picture, and a 4K television shows the Shield at its best.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV on Nvidia Shield: What You Need to Know"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV on Nvidia Shield is a combination that works from the first minute, because the Shield runs Android TV and Android TV has the best IPTV player apps. There is no Yeah IPTV app to download, and there never will be one in the usual sense: Yeah IPTV is a subscription service that lives inside player apps, and you sign in with the server address, username and password sent to you on WhatsApp after activation. On the Shield, that player is almost always TiviMate. It was built for Android TV, it is designed around a remote control rather than a touchscreen, and it turns a long channel list into a television guide that feels like a normal TV. Install TiviMate from the Google Play Store, add your Yeah IPTV login, and the channels, films and series appear in one place."
+   },
+   {
+    "type": "p",
+    "text": "The reason Shield owners talk about this setup so much is the hardware. The Shield TV Pro from 2019 is still the most powerful Android TV box most people can buy, with Nvidia's Tegra X1+ chip, 3 GB of memory and 16 GB of storage, plus two USB 3.0 ports and a gigabit ethernet socket. The smaller Shield TV tube has the same chip with 2 GB of memory and 8 GB of storage. Both output 4K with HDR10 and Dolby Vision, both handle Dolby Atmos sound, and both run the same apps. A Firestick does the same job for less money, and a lot of people start there, but the Shield is the box people buy when they want the picture to stay smooth during a football match, the guide to scroll without stuttering, and the box to still feel fast two years later."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Shield TV vs Shield TV Pro: Which One Handles IPTV Better"
+   },
+   {
+    "type": "p",
+    "text": "Nvidia sells two Shields, and the difference matters more for some viewers than others. The Shield TV tube is a small cylinder that hides behind the television. It has the Tegra X1+ chip, 2 GB of memory, 8 GB of storage and no USB ports. The Shield TV Pro is a flat black box with 3 GB of memory, 16 GB of storage, two USB 3.0 ports, and the ability to run a Plex media server. Both run Android TV, both get the same software updates, both have the same remote with backlit buttons, and both upscale HD to 4K with Nvidia's AI upscaling. For watching live television alone, the tube is enough, and it costs less."
+   },
+   {
+    "type": "p",
+    "text": "The Pro earns its higher price in three places. First, the USB ports let you plug in a hard drive for recordings, which the tube cannot do without a network drive. Second, the extra memory keeps more apps running in the background, so switching between TiviMate, Netflix and YouTube feels quicker. Third, the Pro can act as a Plex server for a home film collection, which the tube cannot. If you only watch Yeah IPTV and a couple of streaming apps, save the money and buy the tube. If you record matches, keep a film library on a hard drive, or run a Plex server, the Pro is the one to buy. Either way, the Yeah IPTV picture is the same, because the channels come from the same server and the same player app."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "TiviMate: The Player Most Shield Owners Pick"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate is the player app that most Shield owners end up using, and the reason is simple: it was designed for a television and a remote, not adapted from a phone app. The main screen is a channel list on the left and the programme guide on the right, with the current channel playing in a preview window. You move with the arrow keys, press OK to watch, and press the guide button to see what is on later. Favourites, channel groups, catch-up and recording are all one or two button presses away. The free version of TiviMate allows one playlist, which is enough to try Yeah IPTV out, while TiviMate Premium costs about $4.99 a year and adds multiple playlists, recording, catch-up and the ability to change the look of the guide."
+   },
+   {
+    "type": "p",
+    "text": "There are other players, and they are worth knowing about. IPTV Smarters Pro is the most popular alternative: it has a cleaner home screen with separate tiles for live TV, films and series, and it works well if you like browsing by poster art rather than by a guide grid. XCIPTV Player has a similar layout and a built-in VPN section. Smart IPTV is an older app that many Samsung and LG owners know, and it works on the Shield too, though its interface looks dated next to TiviMate. For most Shield owners, TiviMate is the right first choice, and the others are worth trying only if something about TiviMate does not suit you. All of them sign in with the same Yeah IPTV details, so switching players takes five minutes and costs nothing."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Setting Up Yeah IPTV on Nvidia Shield, Step by Step"
+   },
+   {
+    "type": "p",
+    "text": "Start on the Shield home screen. Open the Apps row, then open the Google Play Store, and search for TiviMate. Select the app, press Install, and wait for the download to finish. TiviMate appears in your apps list when it is done. Before you open it, find your Yeah IPTV login details: they arrive on WhatsApp from +212 604 034 330 after your subscription is activated, and the message lists a server address, a username and a password. Star that message in WhatsApp or copy the three lines into your phone notes, because you will need them again if you ever reinstall the app or set up a second television. If you have not ordered yet, message hello yeah-iptv-tv.com, I want to start my 24-hour free trial, and the trial login details arrive on WhatsApp the same way."
+   },
+   {
+    "type": "p",
+    "text": "Open TiviMate and it asks you to add a playlist. Choose Xtream Codes login, which is the method to use whenever it is offered, because it is the simplest and the most reliable. The app shows a form with four boxes: a name for the playlist, the server address, the username and the password. Type Yeah IPTV as the name, then copy the server address exactly as written in the WhatsApp message, including the http at the start and the port number at the end. Type the username and password exactly too, watching for capital letters and for the letter O against the number 0. Press Next, and TiviMate connects to the server and downloads the channel list and the programme guide. That first download can take a couple of minutes if the list is long, and the guide fills in over the next few minutes."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Xtream Codes Login on the Shield"
+   },
+   {
+    "type": "p",
+    "text": "Xtream Codes login sounds technical, and it puts some people off, but it is really just a username and password for a television service. The server address tells TiviMate which server to talk to. The username and password prove the subscription is yours. The alternative is an M3U playlist link, which is one very long web address that contains the same information, and it works in players like Smart IPTV and VLC. Xtream Codes is better on the Shield because TiviMate handles it natively, the programme guide loads automatically, and catch-up works without extra setup. If a player app only offers M3U, use the M3U link from the same WhatsApp message, and the channels will be the same."
+   },
+   {
+    "type": "p",
+    "text": "The login errors people hit on the Shield are almost always typing mistakes. The server address is long, and one wrong character breaks the connection. The safest way to enter it is to copy it from WhatsApp on your phone and type it slowly, reading it back character by character before you press Next. If TiviMate says the login is invalid, check the capitals first, then the port number at the end of the server address, then whether the subscription is still active. A second common error is the connection limit: a one-device plan allows one screen watching at a time, so if the same account is already playing on a phone or a Firestick, the Shield will be refused until that screen stops. The fix is a multi-device plan or closing the other screen. The full login walkthrough lives in the [Yeah IPTV login guide](/blog/yeah-iptv-login), which covers every error message in detail."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Best TiviMate Settings for the Shield"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate works well out of the box, and most people should change only a few settings. Open Settings, then Playback, and make sure the decoder is set to Hardware, which lets the Shield chip do the video work instead of the app. Turn on Auto frame rate if your television supports it, so films play at their native frame rate instead of being forced to 60 frames a second. In Settings, then EPG, set the guide to update every day, and give it time to finish the first update before you judge whether the guide is full. In Appearance, pick a guide layout you like: the classic grid suits people who channel-hop, while the compact list suits people who know their channel numbers."
+   },
+   {
+    "type": "p",
+    "text": "Two settings make the biggest difference to daily use. First, in Settings, then Playback, set the buffer size to Large if you watch over wifi, because a bigger buffer rides out short dips in the connection without freezing the picture. Second, turn on the option to remember the last channel, so the Shield opens straight back to the channel you were watching instead of the top of the list. Audio is worth a look too: if you have a soundbar or an AV receiver, set Audio output to Passthrough so Dolby Digital and DTS reach the sound system untouched. If the sound is out of sync on one channel, the audio delay setting in the player menu fixes it for that channel without touching the others."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "4K, HDR and Dolby Vision: What the Shield Actually Plays"
+   },
+   {
+    "type": "p",
+    "text": "The Shield is one of the few streaming boxes that handles 4K properly, and it shows in Yeah IPTV. The box outputs 4K at 60 frames a second with HDR10 and Dolby Vision, and it upscales HD channels to 4K with AI upscaling, which sharpens edges and cleans up noise in a way a normal television upscaler does not. The upscaling has three strengths in the Shield settings, and the middle one suits live television best: the highest setting can make studio shots look over-sharpened. Films and series in 4K play in their native resolution when the source is 4K, and the Shield switches the television to the right mode automatically if HDMI-CEC and match-content settings are on."
+   },
+   {
+    "type": "p",
+    "text": "Three things decide whether you actually see 4K. The television must be a 4K set, the HDMI cable must be a high-speed one plugged into a 4K-capable port, and the internet connection must be fast enough: a 4K stream needs around 25 Mbps of steady speed, while an HD channel is happy with 8 to 10 Mbps. A wired ethernet connection is the most reliable way to get that speed, because wifi in a busy house can dip at the worst moment. If the picture looks soft on a 4K television, check the Shield display settings first: Settings, then Device Preferences, then Display and Sound, then Resolution, and make sure 4K is selected. Then check the channel itself, because not every channel is broadcast in 4K, and no box can invent detail that is not in the stream."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Recording on Nvidia Shield"
+   },
+   {
+    "type": "p",
+    "text": "Recording is where the Shield TV Pro pulls ahead of the tube, and it is one of the main reasons people choose the Pro for IPTV. Plug a USB hard drive or a large flash drive into one of the Pro's USB ports, and the Shield asks whether to use it as device storage or as removable storage. Choose device storage if the drive will stay plugged in, because TiviMate can then record straight to it. Then open TiviMate, go to Settings, then Recording, and set the recording folder to the drive. TiviMate Premium is needed for recording, and the schedule is simple: find a programme in the guide, press and hold OK, and choose Record. Series can be set to record every episode."
+   },
+   {
+    "type": "p",
+    "text": "A few practical points keep recordings trouble-free. A 128 GB drive holds a lot of television, but a two-hour football match in HD takes several gigabytes, so a 500 GB or 1 TB drive is the comfortable choice for regular recording. The drive must stay plugged in while a scheduled recording runs, and the Shield must stay on or in its low-power sleep mode rather than fully powered off. Recordings play back from inside TiviMate under the Recordings section, and they can be watched on the Shield or copied off the drive to a computer. The tube model has no USB port, so its owners record to a network drive instead, which needs a home server or a NAS box, or they skip recording and use catch-up, which replays recent programmes from the server without storing anything locally. The recording walkthrough in the the Yeah IPTV recording guide covers the folder setup and the schedule in full."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Using the Shield Remote and Voice Search with Yeah IPTV"
+   },
+   {
+    "type": "p",
+    "text": "The Shield remote is a small triangular remote with backlit buttons, a microphone button, and a lost-remote finder that makes it beep when you press a button in the Shield app on your phone. In TiviMate, the arrow keys move around the guide, OK opens a channel, Back goes to the previous screen, and the Play/Pause button pauses live television when timeshift is on. Holding OK on a channel opens a menu with options to add it to favourites, record it, or see the programme details. The number buttons on a universal remote or a connected keyboard jump straight to a channel number, which is the fastest way to move around a list of hundreds of channels."
+   },
+   {
+    "type": "p",
+    "text": "Voice search works through the microphone button on the remote, and it searches across the Shield's apps, though it does not search inside TiviMate's channel list. Say the name of a film or a show, and the Shield shows where it is available across the apps installed on the box. Inside TiviMate, the search function finds channels and programmes in the guide, which is the better tool for live television: open the search, type the first letters of a channel, and it appears. A practical habit is to build a favourites list of the ten or fifteen channels you actually watch, because scrolling through every channel in the guide gets old fast, and favourites put them all on one short screen."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the Most Common Shield Problems"
+   },
+   {
+    "type": "p",
+    "text": "Buffering is the complaint that comes up most, and on the Shield it is usually the network rather than the box. A wired ethernet cable is the first fix to try, and it solves the problem for most people: plug the Shield into the router, or into a powerline adapter if the router is in another room, and the picture stops freezing. If a cable is not possible, move the Shield closer to the router, or switch the wifi to the 5 GHz band, which is faster and less crowded than 2.4 GHz in most homes. Restarting the Shield properly, from Settings, then Device Preferences, then Restart, clears a surprising number of glitches, and clearing TiviMate's cache from the app settings fixes guide problems without deleting your login."
+   },
+   {
+    "type": "p",
+    "text": "Other problems have simple causes. If TiviMate says the playlist failed to load, the server address or the login details are wrong, or the subscription has expired, and the login checks above are the place to start. If the guide is empty, give the EPG update time to finish, then check the EPG settings and force an update. If the app crashes when you open a channel, update TiviMate from the Play Store and restart the Shield. If one channel freezes while the others play fine, the problem is usually that channel's source rather than your setup, and it is worth checking the same channel an hour later. The [Yeah IPTV buffering fix](/blog/yeah-iptv-buffering-fix) walks through every one of these checks in order, from the router to the app settings."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV on Nvidia Shield vs Firestick and Apple TV"
+   },
+   {
+    "type": "p",
+    "text": "The Firestick 4K Max is the Shield's closest rival for IPTV, and it wins on price and simplicity: it costs a fraction of the Shield, it plugs straight into the television, and TiviMate runs on it just as well. The Shield wins on power, on the gigabit ethernet socket, on the USB ports for recording, on AI upscaling, and on long-term speed, because the Tegra X1+ chip is still faster than the chip in any Firestick. People who watch a couple of hours of television a night will be happy with either. People who record, who run a Plex server, or who want the same box to still feel fast in three years, buy the Shield. The Firestick setup is covered in the [Yeah IPTV Firestick setup](/blog/yeah-iptv-firestick-setup) if you want to compare the two installs side by side."
+   },
+   {
+    "type": "p",
+    "text": "Apple TV 4K is a different case. It is a polished box with a good remote and a clean interface, and it plays 4K HDR beautifully, but it does not run TiviMate, because TiviMate is Android-only. Apple TV owners use players like IPTV Smarters Pro or iPlayTV, which work but do not have TiviMate's guide or recording depth. The Shield also has the Google Play Store, which means more player apps to choose from and side-loading for apps that are not in the store. Apple TV suits a household that already lives in Apple's world. The Shield suits a household that wants the widest choice of IPTV players and the most control over how television works."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Prices and Plans for Shield Users"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV pricing is the same on every device, and the Shield does not change what you pay. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months, or $99.99 for twelve months. Basic costs $14.99 for one month, $24.99 for three months, $39.99 for six months, or $59.99 for twelve months. The difference between the two is the size of the channel and film catalogue and the picture quality ceiling, and Premium is the one most Shield owners pick because the box can actually show the better picture. A single-device plan covers one screen watching at a time, and the Shield counts as that screen while it is playing."
+   },
+   {
+    "type": "p",
+    "text": "A household with more than one television needs a multi-device plan. Twelve months of Premium costs $159.99 for two devices, $224.99 for three devices, or $269.99 for four devices, and the same twelve months on Basic costs $109.99, $159.99, or $199.99. The Shield in the living room and a Firestick in the bedroom is the most common two-device combination, and the same login details work on both, with each screen signed in once. Before paying for a year, try the service first: message hello yeah-iptv-tv.com, I want to start my 24-hour free trial on WhatsApp to +212 604 034 330, and the trial login arrives on WhatsApp, valid for 24 hours, with the same channels and the same picture as a paid plan."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player app",
+      "Cost",
+      "Guide (EPG)",
+      "Recording",
+      "Best for"
+     ],
+     [
+      "TiviMate",
+      "Free; Premium about $4.99 a year",
+      "Full grid guide",
+      "Yes, with Premium",
+      "Most Shield owners"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Free",
+      "Guide and tiles",
+      "Yes",
+      "Poster-style browsing"
+     ],
+     [
+      "XCIPTV Player",
+      "Free",
+      "Guide",
+      "Yes",
+      "Simple layout fans"
+     ],
+     [
+      "Smart IPTV",
+      "One-time activation fee",
+      "Basic guide",
+      "No",
+      "Samsung and LG owners"
+     ],
+     [
+      "VLC",
+      "Free",
+      "No guide",
+      "No",
+      "Quick tests on any device"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     "Install TiviMate from the Google Play Store on the Shield",
+     "Get your server address, username and password from WhatsApp on +212 604 034 330",
+     "Add a playlist in TiviMate with Xtream Codes login and your three details",
+     "Wait for the channel list and programme guide to finish downloading",
+     "Set the decoder to Hardware and the buffer size to Large in TiviMate settings",
+     "Plug the Shield into ethernet for the steadiest picture during live sport",
+     "Add your most-watched channels to favourites so the guide stays short"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does Yeah IPTV work on Nvidia Shield?",
+    "a": "Yes. Yeah IPTV works on both the Shield TV tube and the Shield TV Pro through the TiviMate player app, which you install from the Google Play Store. Sign in with the server address, username and password sent to you on WhatsApp after activation, and the live channels, films, series and programme guide all load. There is no Yeah IPTV app of its own, because the service runs inside player apps."
+   },
+   {
+    "q": "Which player app is best for Yeah IPTV on Nvidia Shield?",
+    "a": "TiviMate is the best choice for most Shield owners. It was built for Android TV and a remote control, it has a full programme guide, favourites, catch-up and recording with Premium, and it handles Xtream Codes login natively. IPTV Smarters Pro is the strongest alternative if you prefer browsing by poster art, and XCIPTV Player is a simpler option. All three sign in with the same Yeah IPTV details."
+   },
+   {
+    "q": "Can I record Yeah IPTV on Nvidia Shield?",
+    "a": "Yes, on the Shield TV Pro. Plug a USB hard drive into one of the Pro's USB ports, set it up as device storage, and point TiviMate's recording folder at it. TiviMate Premium is needed for recording. The Shield TV tube has no USB port, so its owners record to a network drive instead or use catch-up to replay recent programmes without storing anything locally."
+   },
+   {
+    "q": "Why does Yeah IPTV buffer on my Nvidia Shield?",
+    "a": "Buffering on the Shield is usually the network, not the box. A wired ethernet cable is the most reliable fix, followed by switching wifi to the 5 GHz band and setting TiviMate's buffer size to Large. Restart the Shield properly from the settings menu and clear TiviMate's cache if the guide or playback misbehaves. If only one channel freezes while the rest play fine, that channel's source is usually at fault rather than your setup."
+   },
+   {
+    "q": "Can I use one Yeah IPTV subscription on my Shield and my phone?",
+    "a": "Yes, you can sign in on both, but a one-device plan allows only one screen watching at a time. If the Shield is playing and you start watching on your phone, the second screen will be refused until the first stops. A two-device plan costs $159.99 for twelve months of Premium and lets both screens watch at once, with three-device and four-device plans available for larger households."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-on-chromecast",
+  "keyword": "yeah iptv on chromecast",
+  "title": "Yeah IPTV on Chromecast: Setup, Casting and Google TV",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV on Chromecast: Setup & Casting",
+  "metaDescription": "Watch Yeah IPTV on Chromecast with Google TV or cast from your phone: TiviMate setup, Xtream Codes login, 4K settings and fixes for older Chromecast dongles.",
+  "image": "/blog-yeah-32.jpg",
+  "full": true,
+  "date": "2026-12-06",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV on Chromecast works in two ways, and which one you use depends on the Chromecast you own. A Chromecast with Google TV is a full Android TV device: install TiviMate from the Play Store, sign in with the server address, username and password that Yeah IPTV sends on WhatsApp, and watch straight on the television. An older Chromecast dongle has no apps and no remote, so you play Yeah IPTV in a player app on your phone or tablet and cast it to the television. Both routes show the same channels, films and series. The Google TV model is the easier and better setup, and it is the one to buy if you are choosing a Chromecast for IPTV.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV on Chromecast: Two Very Different Setups"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV on Chromecast confuses people because the word Chromecast covers two very different products. The Chromecast with Google TV, sold in 4K and HD versions, is a small dongle with a remote control and a full Android TV interface: it runs apps, it has a home screen, and it behaves like a Firestick or a small Android TV box. The older Chromecast, Chromecast Ultra and second-generation Chromecast are cast-only dongles: they have no remote, no apps and no home screen, and they only show what a phone, tablet or computer sends them. Both can show Yeah IPTV, but the setup, the experience and the picture quality are not the same, and it helps to know which one is plugged into your television before you start."
+   },
+   {
+    "type": "p",
+    "text": "The short version is this. If you own a Chromecast with Google TV, install TiviMate, sign in, and watch, exactly as you would on a Firestick or an Android TV. If you own an older cast-only Chromecast, open a player app on your phone, start a channel, and tap the cast button to send it to the television, with the phone acting as the remote. The first route is better in almost every way: the guide is on the television, the remote changes channels, and the phone is free for other things. The second route works fine for an evening's viewing, but it ties up the phone and the picture depends on the phone staying connected. Either way, there is no Yeah IPTV app of its own: the service runs inside player apps, and your login details arrive on WhatsApp after activation."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Chromecast with Google TV vs Older Chromecast Dongles"
+   },
+   {
+    "type": "p",
+    "text": "Google has sold several Chromecasts, and telling them apart is the first step. The Chromecast with Google TV 4K came out in 2020 with a white remote, 4K HDR output and Dolby Vision. The Chromecast with Google TV HD followed in 2022: same remote, same interface, 1080p output, and a lower price. Both run Google TV, which is Android TV with a different home screen, and both have the Google Play Store. The Chromecast Ultra from 2016 is a round puck with an ethernet adapter in the box and 4K output, but no apps and no remote. The second-generation Chromecast from 2015 and the original 2013 model are 1080p cast-only dongles. If your Chromecast came with a remote, it is a Google TV model. If it did not, it is cast-only."
+   },
+   {
+    "type": "p",
+    "text": "For IPTV, that difference decides everything. The Google TV models run TiviMate, IPTV Smarters Pro and every other Android TV player, which means the guide, favourites, recording and catch-up all work on the television itself. The cast-only models can only receive a cast stream, which means the player app runs on your phone and the television is just a display. A cast-only Chromecast also needs the phone and the dongle on the same wifi network, and the stream passes through the phone's connection in some apps, which adds a point of failure. If you are buying a Chromecast specifically for Yeah IPTV, buy the Chromecast with Google TV 4K: it costs little more than the HD version, it handles 4K channels, and it is the only Chromecast that feels like a proper television box."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "TiviMate on Chromecast with Google TV"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate is the player most people install on a Chromecast with Google TV, and for the same reasons it leads on the Shield and the Firestick: it was built for a television screen and a remote. The home screen shows the channel list and the programme guide side by side, with the current channel playing in a corner. The remote's directional pad moves around the guide, OK opens a channel, and the back button steps back through the menus. Favourites put your regular channels on one short list, and the guide shows what is on now and later without opening a separate app. The free version of TiviMate allows one playlist, which is enough for Yeah IPTV alone, while TiviMate Premium costs about $4.99 a year and adds multiple playlists, recording and catch-up."
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro is the main alternative, and it suits people who like browsing by pictures rather than by a guide grid: its home screen has tiles for live TV, films and series, with poster art for the films. XCIPTV Player is another free option with a clean layout and a simple settings screen. All three install from the Play Store on the Chromecast with Google TV, and all three sign in with the same Yeah IPTV details, so trying a second player takes a few minutes and costs nothing. One thing to know: the Chromecast with Google TV has 8 GB of storage, and the system takes a good share of it, so installing three or four big player apps plus a few streaming apps can fill it up. Pick one player and stick with it, and uninstall apps you do not use."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Setting Up Yeah IPTV on Chromecast with Google TV"
+   },
+   {
+    "type": "p",
+    "text": "Plug the Chromecast into a spare HDMI port, connect the power cable to the wall socket rather than the television's USB port, because the television port often cannot supply enough power, and follow the on-screen setup to connect it to your wifi and sign in with a Google account. Then open the Play Store from the Apps row on the home screen, search for TiviMate, and install it. Before you open the app, find your Yeah IPTV login details: they arrive on WhatsApp from +212 604 034 330 after your subscription is activated, and the message lists a server address, a username and a password. Star that message or copy the three lines into your phone notes, because you will need them again if you reinstall the app or set up another television."
+   },
+   {
+    "type": "p",
+    "text": "Open TiviMate and choose to add a playlist, then choose Xtream Codes login. The app shows four boxes: a name for the playlist, the server address, the username and the password. Type Yeah IPTV as the name, then enter the server address exactly as written in the WhatsApp message, including the http at the start and the port number at the end. Type the username and password exactly too, watching for capital letters and for the letter O against the number 0. Press Next, and TiviMate connects to the server and downloads the channel list and the programme guide. The first download can take a couple of minutes, and the guide fills in over the next few minutes. If you have not ordered yet, message hello yeah-iptv-tv.com, I want to start my 24-hour free trial on WhatsApp to +212 604 034 330, and the trial login arrives the same way."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Casting Yeah IPTV from Your Phone to an Older Chromecast"
+   },
+   {
+    "type": "p",
+    "text": "An older Chromecast has no apps, so the player runs on your phone and the television shows what the phone sends. Install a player app on your phone first: TiviMate works on Android phones and tablets, IPTV Smarters Pro works on Android and iPhone, and both sign in with the same Yeah IPTV details from WhatsApp. Open the player, sign in with Xtream Codes login, and start a channel. Then tap the cast button, which looks like a small rectangle with wifi waves in the corner, and pick your Chromecast from the list. The channel appears on the television, and the phone becomes the remote: pause, change channel and adjust volume from the phone, while the television just displays the picture."
+   },
+   {
+    "type": "p",
+    "text": "Casting works, but it has limits worth knowing before you rely on it every night. The phone and the Chromecast must be on the same wifi network, and the phone must stay on that network while you watch: if the phone leaves the house or the wifi drops, the cast stops. Some player apps cast the stream directly from the server to the Chromecast, which is the better way, while others mirror the phone screen, which drains the battery and shows notifications on the television. A phone call can interrupt a mirrored cast, though a direct cast keeps playing. Battery is the practical concern for long viewing: plug the phone in during a film or a match. For a permanent setup, the Chromecast with Google TV is worth the upgrade, because it removes the phone from the chain entirely."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Which Player Apps Cast, and Which Do Not"
+   },
+   {
+    "type": "p",
+    "text": "Not every IPTV player can cast, and the difference is easy to miss until you try. IPTV Smarters Pro has a built-in cast button on both Android and iPhone, and it is the simplest choice for casting Yeah IPTV to an older Chromecast: open a channel, tap cast, pick the television, and it plays. TiviMate on Android also supports casting to Chromecast devices, though the option sits in the player menu rather than on the main screen. XCIPTV Player has casting on Android too. Smart IPTV, the app many Samsung and LG owners know, has no cast button, and neither does VLC on iPhone, though VLC on Android can cast. If casting is your only route to the television, check for the cast button before you commit to a player."
+   },
+   {
+    "type": "p",
+    "text": "There is also the phone's own screen mirroring, which works with any player app but is the weakest option. On Android, the Smart View or Cast option in the quick settings mirrors the whole phone screen to the Chromecast, including the player app. On iPhone, the Chromecast does not appear in AirPlay, because AirPlay is Apple's system and Chromecast is Google's, so iPhone owners need a player app with a cast button built in. Mirroring shows everything on the phone, including notifications and the battery warning, and the picture quality is lower than a direct cast because the phone re-encodes the screen. Use mirroring only as a fallback, and use a player with a real cast button for regular viewing."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture Quality: 4K, HD and What Your Chromecast Can Do"
+   },
+   {
+    "type": "p",
+    "text": "Picture quality on a Chromecast depends on the model, the television and the channel. The Chromecast with Google TV 4K outputs 4K at 60 frames a second with HDR10, HDR10+ and Dolby Vision, and it plays 4K channels at their native resolution on a 4K television. The HD model tops out at 1080p, which is fine on a smaller television but visibly softer on a large one. The Chromecast Ultra also does 4K, while the second-generation Chromecast and the original model are 1080p only. The channel itself matters too: not every channel is broadcast in 4K, and a standard-definition channel will look soft on any device, no matter how good the box is."
+   },
+   {
+    "type": "p",
+    "text": "The connection decides whether that picture stays smooth. A 4K stream needs around 25 Mbps of steady speed, while an HD channel is happy with 8 to 10 Mbps. The Chromecast with Google TV 4K has no ethernet socket, so it relies on wifi, and the 5 GHz band is the better choice in most homes because it is faster and less crowded than 2.4 GHz. If the router is in another room, a wifi signal that is fine for browsing can still stutter during a live match. The Chromecast Ultra came with an ethernet adapter in the box, and a USB-C ethernet adapter works on the Google TV models too, which is worth the small cost if the picture freezes during sport. In TiviMate, setting the buffer size to Large also helps, because a bigger buffer rides out short dips in the wifi without freezing the picture."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The Chromecast Remote: Making It Work for Live TV"
+   },
+   {
+    "type": "p",
+    "text": "The remote that comes with the Chromecast with Google TV is small, white, and easy to lose down the side of the sofa, but it does the job well once you learn it. The directional pad moves around the guide, the centre button opens a channel, and the back button steps back. The volume buttons control the television volume through HDMI-CEC, and the input button switches the television to another input. The Google Assistant button opens voice search, which searches across the installed apps, though it does not search inside TiviMate's channel list. The two shortcut buttons at the bottom open YouTube and Netflix, and they cannot be reprogrammed, which annoys some people, though most owners ignore them."
+   },
+   {
+    "type": "p",
+    "text": "Two habits make the remote work better for live television. First, build a favourites list in TiviMate with the ten or fifteen channels you actually watch, because the full channel list is long and the directional pad is slow for scrolling through hundreds of entries. Second, learn the long-press shortcuts: holding OK on a channel opens a menu with favourites, recording and programme details, and holding the home button opens the quick settings. If the remote stops responding, the batteries are the usual cause, and a pair of AAA batteries fixes it. If the remote is lost entirely, the Google TV app on your phone has a remote control built in, and it works over wifi as a full replacement."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing Buffering and Casting Dropouts"
+   },
+   {
+    "type": "p",
+    "text": "Buffering on a Chromecast with Google TV is usually the wifi. Switch the Chromecast to the 5 GHz band in the wifi settings, move the router closer if you can, and set TiviMate's buffer size to Large. Restart the Chromecast properly by unplugging it for ten seconds and plugging it back in, which clears more glitches than the software restart does. Clear TiviMate's cache from the Chromecast settings if the guide is empty or the app misbehaves: Settings, then Apps, then TiviMate, then Clear cache. Do not clear data, because that deletes your login and playlist, and you will have to set it up again. The full checklist lives in the [Yeah IPTV buffering fix](/blog/yeah-iptv-buffering-fix), which works through the router, the app and the account in order."
+   },
+   {
+    "type": "p",
+    "text": "Casting dropouts have their own causes. If the Chromecast does not appear in the cast list, check that the phone and the Chromecast are on the same wifi network, because a phone on mobile data or on a guest network cannot see it. If the cast starts and then stops, the phone's battery optimisation may be killing the player app in the background: open the phone settings, find the player app, and turn off battery optimisation for it. If the cast stutters, the phone is probably too far from the router, or the wifi is crowded. Restarting the Chromecast and the phone together fixes most casting problems, and a direct cast from a player with a cast button is always steadier than mirroring the whole phone screen. If the same channel freezes on every device, the channel's source is at fault rather than your setup."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Chromecast vs Firestick for Yeah IPTV"
+   },
+   {
+    "type": "p",
+    "text": "The Chromecast with Google TV 4K and the Firestick 4K Max are the two cheapest ways to get Yeah IPTV on a television, and the choice between them comes down to small differences. The Chromecast has a cleaner home screen, a better voice search, and Google's app store, while the Firestick has a slightly faster chip, a more familiar remote for some people, and Amazon's app store. TiviMate runs on both, the Yeah IPTV login is the same on both, and the picture quality is the same on both, because the channels come from the same server. The Firestick is easier to set up for people who already use Amazon, and its setup is covered in the [Yeah IPTV Firestick setup](/blog/yeah-iptv-firestick-setup). The Chromecast suits households that already use Google services, YouTube and Google Photos."
+   },
+   {
+    "type": "p",
+    "text": "The Chromecast's weak point is storage: 8 GB, with the system taking a good share, which leaves little room for extra apps. The Firestick 4K Max also has 8 GB, so neither is generous, and both need the occasional clear-out of unused apps. The Chromecast's remote is smaller and easier to lose, while the Firestick remote has dedicated buttons for live TV on some models. Neither box has a USB port for recording or an ethernet socket, so both rely on wifi, and both benefit from a USB-C ethernet adapter if the wifi is weak. For a spare bedroom or a second television, either is fine. For the main television, the Chromecast with Google TV 4K is a good buy, and the Firestick is the equal alternative."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Plans and the Free Trial on Chromecast"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV pricing is the same on every device, and the Chromecast does not change what you pay. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months, or $99.99 for twelve months. Basic costs $14.99 for one month, $24.99 for three months, $39.99 for six months, or $59.99 for twelve months. The difference between the two is the size of the channel and film catalogue and the picture quality ceiling, and Premium is the one most people pick for a 4K Chromecast because the box can actually show the better picture. A single-device plan covers one screen watching at a time, and the Chromecast counts as that screen while it is playing. If you also watch on a phone, the same login works there too, one screen at a time."
+   },
+   {
+    "type": "p",
+    "text": "A household with more than one television needs a [multi-device plan](/blog/yeah-iptv-multi-device). Twelve months of Premium costs $159.99 for two devices, $224.99 for three devices, or $269.99 for four devices, and the same twelve months on Basic costs $109.99, $159.99, or $199.99. The same login details work on every screen, with each screen signed in once, and the limit is how many watch at the same time. Before paying for a year, try the service first: message hello yeah-iptv-tv.com, I want to start my 24-hour free trial on WhatsApp to +212 604 034 330, and the trial login arrives on WhatsApp, valid for 24 hours, with the same channels and the same picture as a paid plan. The trial is the honest way to check whether the Chromecast, the wifi and the channels all work together in your house before you spend anything."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Chromecast model",
+      "Apps and remote",
+      "Max picture",
+      "Yeah IPTV setup"
+     ],
+     [
+      "Chromecast with Google TV 4K",
+      "Google TV apps, remote included",
+      "4K HDR, Dolby Vision",
+      "Install TiviMate, sign in"
+     ],
+     [
+      "Chromecast with Google TV HD",
+      "Google TV apps, remote included",
+      "1080p HDR",
+      "Install TiviMate, sign in"
+     ],
+     [
+      "Chromecast Ultra",
+      "Cast only, no remote",
+      "4K HDR",
+      "Cast from a phone player app"
+     ],
+     [
+      "Chromecast (2nd gen)",
+      "Cast only, no remote",
+      "1080p",
+      "Cast from a phone player app"
+     ],
+     [
+      "Original Chromecast",
+      "Cast only, no remote",
+      "1080p",
+      "Cast from a phone player app"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     "Check whether your Chromecast has a remote: with one, it is a Google TV model",
+     "On Google TV, install TiviMate from the Play Store on the Chromecast itself",
+     "Get your server address, username and password from WhatsApp on +212 604 034 330",
+     "Sign in with Xtream Codes login and wait for the guide to finish downloading",
+     "On older Chromecasts, install a player with a cast button on your phone instead",
+     "Keep the phone and the Chromecast on the same wifi network while casting",
+     "Use the 5 GHz wifi band and set TiviMate's buffer size to Large for live sport"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does Yeah IPTV work on Chromecast?",
+    "a": "Yes. On a Chromecast with Google TV, install TiviMate from the Play Store and sign in with the server address, username and password sent to you on WhatsApp after activation. On an older cast-only Chromecast, open a player app on your phone, start a channel, and tap the cast button to send it to the television. Both routes show the same channels, films and series."
+   },
+   {
+    "q": "Can I cast Yeah IPTV from my iPhone to Chromecast?",
+    "a": "Yes, but you need a player app with a cast button built in, because iPhones cannot mirror to a Chromecast with AirPlay. IPTV Smarters Pro on iPhone has a cast button: sign in with your Yeah IPTV details, open a channel, tap cast, and pick your Chromecast. The phone and the Chromecast must be on the same wifi network for the cast to work."
+   },
+   {
+    "q": "Why does my Chromecast not show up when I try to cast?",
+    "a": "The usual cause is the phone and the Chromecast being on different networks: a phone on mobile data or on a guest wifi network cannot see the Chromecast. Put both on the same wifi network and try again. If it still does not appear, restart the Chromecast by unplugging it for ten seconds, restart the phone, and check that the player app has permission to find devices on the local network."
+   },
+   {
+    "q": "Does Chromecast with Google TV support 4K IPTV?",
+    "a": "The Chromecast with Google TV 4K supports 4K at 60 frames a second with HDR10, HDR10+ and Dolby Vision, and it plays 4K Yeah IPTV channels at their native resolution on a 4K television. The HD model tops out at 1080p. A 4K stream needs around 25 Mbps of steady internet speed, so use the 5 GHz wifi band or a USB-C ethernet adapter if the picture freezes during live sport."
+   },
+   {
+    "q": "Can I use TiviMate on Chromecast with Google TV?",
+    "a": "Yes. TiviMate is available in the Google Play Store on the Chromecast with Google TV, and it is the player most people use there. The free version allows one playlist, which is enough for Yeah IPTV, and TiviMate Premium costs about $4.99 a year and adds multiple playlists, recording and catch-up. Sign in with Xtream Codes login using the details sent to you on WhatsApp after activation."
+   }
+  ]
  }
 ]
