@@ -6550,5 +6550,424 @@
     "a": "The usual causes are an incomplete download, no free storage, or a failed install that needs a restart. Download the APK again and check the file size looks right, uninstall an app or two and clear the cache of big streaming apps to free space, then restart the Firestick properly from the settings menu and install once more. If the player then opens but the channels do not load, the login details are the problem, not the APK."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-on-playstation",
+  "keyword": "yeah iptv on playstation",
+  "title": "Yeah IPTV on PlayStation: PS4 and PS5 Routes That Actually Work",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV on PlayStation: PS4 & PS5 Options",
+  "metaDescription": "Yeah IPTV on PlayStation has no native PS4 or PS5 app. See the browser, casting and Firestick routes that actually work, plus setup steps and honest limits.",
+  "image": "/blog-yeah-35.jpg",
+  "full": true,
+  "date": "2026-12-08",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV on PlayStation does not work the way most people expect, because Sony does not allow a general IPTV player app on PS4 or PS5 and there is no way to sideload one. You cannot install TiviMate, IPTV Smarters Pro or Kodi on either console. What you can do is open a web player in the console browser, mirror or cast from a phone, or plug a Firestick or Android TV box into a second HDMI socket on the same television. The third route is the one worth paying for. It gives you a proper guide, a remote built for television, and the same Yeah IPTV login you would use anywhere else. Test the subscription on that device during the free trial, and the console can stay on its own input doing the job it was bought for, which is games.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV on PlayStation: The Honest Answer First"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV on PlayStation starts with a disappointment, so it is better to say it plainly at the top. There is no Yeah IPTV app in the PlayStation Store. There is also no TiviMate, no IPTV Smarters Pro, no XCIPTV and no Kodi waiting in a hidden corner of that store. Sony keeps the PS4 and PS5 software catalogue tightly controlled, and a general purpose player that accepts a playlist link from an outside service is exactly the kind of app that does not get through. Videos that claim otherwise usually show a browser window, a phone mirrored to the television, or a completely different box sitting next to the console."
+   },
+   {
+    "type": "p",
+    "text": "That does not mean the television your PlayStation is plugged into cannot show Yeah IPTV. It means the console itself is the wrong tool for the job. Your subscription is not tied to one machine. The server address, username and password sent after activation, or the playlist link that comes with them, will sign in on a Firestick, an Android TV box, a smart television, a phone or a computer. Once you accept that split, the choices become clear. You can force a limited result out of the console browser, you can send the picture from your phone, or you can give the television a small second device that was built for this work and leave the PlayStation to games."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Why PS4 and PS5 Have No IPTV Player Apps"
+   },
+   {
+    "type": "p",
+    "text": "A PlayStation is not an Android box with a controller. The PS4 and PS5 run Sony system software, apps arrive only through the PlayStation Store, and there is no setting that lets you install an APK file from a USB stick. That single fact closes most doors. On a Firestick, a player app can be installed in minutes and then pointed at your login details. On a PlayStation, there is nowhere for that file to go. The console will happily show photos or play media files from USB in supported formats, but a live channel list with a programme guide is a different thing entirely, and Sony has not opened that door to outside developers."
+   },
+   {
+    "type": "p",
+    "text": "The store does carry large streaming services, and those apps can make the gap look odd. Netflix, YouTube, Disney Plus and similar services are there because each company built and submitted its own app. Yeah IPTV does not publish a PlayStation app, and neither do the independent player makers people normally use for subscriptions like this. Searching the store for IPTV, M3U or playlist will not turn up a hidden solution. It will turn up games and video services. Spending an evening trying download codes, strange websites or supposed PlayStation installers is wasted time, and some of those sites are only trying to get a card number or push junk onto a computer."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Route One: The Console Web Browser"
+   },
+   {
+    "type": "p",
+    "text": "Both consoles have a web browser, although Sony does not shout about it on PS5. On a PS4 it sits in the library and the content area. On a PS5 people often reach it through a link in a message, a help page or a search result, because there is no big browser tile on the home screen. If your Yeah IPTV login can be opened in a web player, you can type that address into the browser, sign in, and try a channel. For a quick test on a hotel television or a borrowed console, that can be enough. You see whether the login works, whether a match is on, and whether the picture holds together."
+   },
+   {
+    "type": "p",
+    "text": "As a nightly habit, the browser route wears thin fast. Video controls were not designed around a DualSense or DualShock controller. Moving from a channel list to full screen, changing volume, pausing, or finding the next programme can mean hunting for a pointer and clicking small targets from the sofa. Some streams play in a window and refuse to fill the screen cleanly. Others stutter because the browser is not handling the stream the way a dedicated player would. There is no proper channel guide with groups, favourites and catch-up laid out for a remote. It is a workaround for an evening, not a setup you would hand to a parent or a partner and expect them to enjoy."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "When the Browser Is Still Worth Trying"
+   },
+   {
+    "type": "p",
+    "text": "The browser does have one fair use: checking a trial before you buy any extra hardware. If you already own the console and the television has no free HDMI socket, a browser test costs nothing. Open a news channel first, then a sports channel, then a film. Watch each one for several minutes rather than judging from the first ten seconds. Check whether the sound stays in step with the picture and whether the image drops to a soft blur when play moves quickly. If that test frustrates you, the problem is the route, not necessarily the subscription. The same login in TiviMate on a Firestick feels like a different product, because the player, guide and remote were all made for television."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Route Two: Casting or Mirroring From Your Phone"
+   },
+   {
+    "type": "p",
+    "text": "The second route keeps the player on your phone and sends the picture to the television. The details depend on the phone and the television rather than the PlayStation itself, which surprises people. A PS4 or PS5 is not a Chromecast, and it does not present itself as a simple AirPlay target for an iPhone. In many living rooms the television does the receiving. A Samsung, LG, Sony or TCL set may accept screen mirroring directly, or a Chromecast plugged into another HDMI socket may take the cast while the PlayStation sits idle. The console is then only sharing the screen, not doing the streaming work."
+   },
+   {
+    "type": "p",
+    "text": "Mirroring has its own annoyances. Your phone battery drains, a call or message can interrupt the picture, and the image may carry black bars because a phone screen and a television do not share the same shape. Casting from a player app, where the app supports it, is cleaner than mirroring the whole phone, because the phone becomes a remote and the television or Chromecast pulls the stream. Even then, changing channels means picking up the phone, waking it and looking away from the match. For one film at a friend's house, fine. For daily news, football and series, most households give up on it within a week and buy the small box they were trying to avoid."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Route Three: A Firestick or Android TV Box Beside the Console"
+   },
+   {
+    "type": "p",
+    "text": "The sensible setup is almost boring. Keep the PlayStation on HDMI 1 for games. Put a Firestick 4K, a Chromecast with Google TV or an Android TV box on HDMI 2 for television. Install TiviMate or IPTV Smarters Pro, enter the Yeah IPTV details once, and use the little remote that came in the box. Channel groups load, the guide shows what is on now and next, favourites stay where you put them, and the television input button becomes the only extra step. Our [Yeah IPTV Firestick setup guide](/blog/yeah-iptv-firestick-setup) walks through that install screen by screen, and it is the route we point PlayStation owners to most often."
+   },
+   {
+    "type": "p",
+    "text": "Cost is the obvious objection, so put it next to the subscription itself. A streaming stick is a one-off purchase, often discounted, while the subscription renews. Premium is $19.99 for one month or $99.99 for twelve months, and Basic is $14.99 for one month or $59.99 for twelve months. Against a year of television, a stick that makes every evening easier is not the expensive part of the arrangement. It also travels. Take it to a bedroom television, a holiday rental or a relative's house, plug it into HDMI, join the wifi, and your channels and guide come with you. A PlayStation can travel too, of course, but nobody packs a PS5 for a weekend of football unless games were already part of the plan."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Route",
+      "What you need",
+      "Programme guide",
+      "Remote control",
+      "Verdict"
+     ],
+     [
+      "PlayStation browser",
+      "Web player address and login",
+      "Basic or none",
+      "Game controller",
+      "Quick test only"
+     ],
+     [
+      "Phone casting or mirroring",
+      "Player app on phone, TV or Chromecast receiving",
+      "On the phone",
+      "Phone screen",
+      "One-off evenings"
+     ],
+     [
+      "Firestick or Android TV box",
+      "Second HDMI socket, TiviMate or Smarters",
+      "Full guide with groups",
+      "Television remote",
+      "Best daily setup"
+     ],
+     [
+      "Xbox with Kodi",
+      "Microsoft Store Kodi install, playlist link",
+      "Full guide in Kodi",
+      "Game controller",
+      "Good if you own an Xbox"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "PlayStation Compared With Xbox for IPTV"
+   },
+   {
+    "type": "p",
+    "text": "Xbox owners get a better deal here, and it is worth admitting. Microsoft allows Kodi in its store, and Kodi with the PVR IPTV Simple Client can load a playlist and guide on a Series X, Series S or Xbox One. MyIPTV Player has also been available through the Microsoft Store. That means an Xbox can act as both games console and television box without extra hardware, even if the controller is still not a television remote. Our [Yeah IPTV on Xbox guide](/blog/yeah-iptv-on-xbox) covers the Kodi steps and the settings that matter. Sony simply has not offered the same opening, so copying an Xbox tutorial onto a PS5 leads nowhere."
+   },
+   {
+    "type": "p",
+    "text": "This difference has nothing to do with power. A PS5 is more than strong enough to decode a 4K stream. The limit is permission, not hardware. The same point explains why a cheap streaming stick can beat a costly console at this one job. The stick runs an open television system with player apps in its store. The console runs a closed games system with a curated store. Judging by price or graphics power misses the point. For IPTV, the winning feature is boring: can you install a proper player and sign in with your own details? On PlayStation the answer is no, on Xbox it is partly yes, and on Firestick or Android TV it is yes without qualification."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Setting Up the Second HDMI Input Properly"
+   },
+   {
+    "type": "p",
+    "text": "A second device only feels simple if the small details are sorted on day one. Label the inputs if your television allows it, so HDMI 1 reads PlayStation and HDMI 2 reads TV. Turn on HDMI-CEC, which Sony calls Bravia Sync on its own sets and other brands hide under names such as Anynet Plus or Simplink. With CEC working, pressing a button on the Firestick remote can wake the television and switch it to the right input. Put the stick on the 5 GHz wifi band if the router is in another room, or use a wired adapter where the model supports one. Live sport exposes a weak connection faster than a film does, because there is no long buffer to hide behind."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Keep the PlayStation on HDMI 1 and plug the Firestick or Android TV box into HDMI 2",
+     "Rename the television inputs so nobody has to guess which socket is which",
+     "Switch on HDMI-CEC so the streaming remote can wake the television and change input",
+     "Join the 5 GHz wifi band, or use ethernet where the device supports an adapter",
+     "Install TiviMate or IPTV Smarters Pro and enter the Yeah IPTV login exactly as sent",
+     "Load the programme guide, then build a favourites group with the channels you watch daily",
+     "Test a live sports channel and a film channel before deciding the setup is finished"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Sound deserves a minute as well. If the PlayStation runs through a soundbar or receiver, check where the streaming stick's audio goes. A stick plugged straight into the television usually sends sound back through ARC or eARC to the soundbar, which is fine, but the television sound setting may need to stay on the external speaker option. Test dialogue, not just an explosion. Voices sitting slightly behind lips will annoy you every night, while a small delay setting in the player or television often sorts it. None of this is difficult. It is simply easier to fix during setup than during the first big match with people already on the sofa."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture Quality, Sound and the Controller Problem"
+   },
+   {
+    "type": "p",
+    "text": "People sometimes assume the console browser must give the best picture because the console is powerful. In practice, a dedicated player on a modest stick usually looks better, because it negotiates the stream properly, holds a sensible buffer and outputs at the television's native resolution. Set the stick to match the television rather than forcing a mode the screen then has to convert. On a 4K set, choose the 4K output option and let the player handle channels that arrive in HD. Upscaling a clean HD sports feed looks far better than a browser window stretched across the panel with soft edges and juddering motion."
+   },
+   {
+    "type": "p",
+    "text": "The controller is the other daily friction. A DualSense is excellent for games and poor for channel surfing. There are no number keys, no guide button where your thumb expects one, and the battery is shared with gaming. Leaving it awake for a three hour film, then finding it flat when you want to play, gets old quickly. A streaming remote sips power, has volume and mute under your thumb, and can be handed to anyone in the house without a lesson. That household test matters more than spec sheets. If only one person in the home can operate the television, the setup has failed, however clever it looked on the first evening."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What to Try Before You Pay Anything"
+   },
+   {
+    "type": "p",
+    "text": "Start with the free test, but test the right thing. Message WhatsApp on +212 604 034 330 with: hello yeah-iptv-tv.com, I want to start my 24-hour free trial. The [free trial guide](/blog/yeah-iptv-free-trial) explains what arrives and how long activation takes. If you already own a Firestick, Android TV box or suitable smart television, run the trial there and judge the channels, guide and picture as you would actually live with them. If the PlayStation browser is your only screen for the test, treat a clumsy result as a limit of the browser, not a final verdict on the service."
+   },
+   {
+    "type": "p",
+    "text": "Buy the extra stick only after the trial convinces you, and buy it for the television you watch most. A bedroom set that gets an hour of news a day does not need the same treatment as the main screen. Households with two televisions should also look at the multi-device prices before ordering separate subscriptions: Premium for twelve months is $159.99 for two devices, $224.99 for three and $269.99 for four, while Basic is $109.99, $159.99 and $199.99 for the same device counts. The PlayStation stays where it belongs in all of this, on its own input, ready for games, while a small quiet stick handles television without asking Sony for permission it will not give."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I install Yeah IPTV on a PS5?",
+    "a": "No. There is no Yeah IPTV app in the PlayStation Store, and a PS5 cannot install outside app files. The same applies to TiviMate, IPTV Smarters Pro and Kodi. Your realistic options are a web player in the console browser for a quick test, casting or mirroring from a phone where the television supports it, or a Firestick or Android TV box on a second HDMI input, which is the setup that works well every day."
+   },
+   {
+    "q": "Does Yeah IPTV work on PS4?",
+    "a": "Not through an installed player app, because the PS4 store has no general IPTV player and the console does not allow sideloading. You can try a web player in the PS4 browser, or mirror from a phone if the television accepts it. For regular viewing, plug a Firestick or Android TV box into another HDMI socket, install TiviMate or IPTV Smarters Pro there, and sign in with the same Yeah IPTV details."
+   },
+   {
+    "q": "Is there an M3U player app for PlayStation?",
+    "a": "No general M3U player is available for PS4 or PS5 through the PlayStation Store. Sony controls which apps reach the console, and independent playlist players are not among them. That is why guides promising a PlayStation M3U app usually end up showing a browser window or a different device. An M3U link still works on Firestick, Android TV, phones, computers and Xbox through Kodi, just not inside a PlayStation app."
+   },
+   {
+    "q": "Why does Yeah IPTV work on Xbox but not PlayStation?",
+    "a": "Microsoft allows Kodi in its store, and Kodi can load a playlist and programme guide through the PVR IPTV Simple Client on Xbox Series X, Series S and Xbox One. Sony has not allowed an equivalent player on PS4 or PS5. The difference is store policy, not console power. A PS5 could decode the stream easily if a suitable player existed, but there is no approved way to install one."
+   },
+   {
+    "q": "What is the best way to watch Yeah IPTV on a PlayStation television?",
+    "a": "Keep the PlayStation on one HDMI input for games and put a Firestick 4K or Android TV box on another input for television. Install TiviMate or IPTV Smarters Pro, enter the login sent after activation, load the guide and build a favourites list. You get a proper remote, channel groups and a full guide, and the console stays untouched. Test first with the free trial before buying hardware."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-m3u-playlist",
+  "keyword": "yeah iptv m3u playlist",
+  "title": "Yeah IPTV M3U Playlist: Link, Players, EPG and Fixes",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV M3U Playlist: Link, Players & EPG",
+  "metaDescription": "Your Yeah IPTV M3U playlist link explained: M3U versus Xtream Codes login, which players accept each one, adding the EPG, refreshing and fixing common errors.",
+  "image": "/blog-yeah-36.jpg",
+  "full": true,
+  "date": "2026-12-08",
+  "source": "yeah-iptv-tv.com",
+  "quick": "A Yeah IPTV M3U playlist is one long web link that carries your channel list, film and series categories, and the login details built into the address itself. Paste it into a player that accepts M3U links, such as TiviMate, IPTV Smarters Pro, XCIPTV, Kodi or VLC, and the player downloads the list from the server. It is the alternative to an Xtream Codes login, where you type a server address, username and password into three separate boxes. Both reach the same subscription. Keep the link private, add the EPG address beside it for the programme guide, and refresh the playlist when channels move or new ones appear. Most setup failures trace back to one mistyped character, an expired trial, or the link pasted into the wrong box, all of which are fixable quickly once you know where to look.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV M3U Playlist: What the Link Actually Is"
+   },
+   {
+    "type": "p",
+    "text": "A Yeah IPTV M3U playlist looks like a mess the first time you see it. It is a long web address, full of question marks, equals signs and a username and password buried in the middle. That mess is doing a simple job. M3U is an old playlist format, originally used for lists of music files, and IPTV players adopted it because it is plain text and every device can read it. When you paste the link into a player, the player contacts the server, proves who you are using the details inside the address, and downloads a list of channels, films and series with their stream addresses and category names."
+   },
+   {
+    "type": "p",
+    "text": "Nothing is stored inside the link itself. It is a key and an address combined, not a file full of channels sitting on your Firestick. That is why the same link works on a television in the living room and a phone on a train, and why a broken link produces an empty list rather than a half loaded one. It is also why the link must be treated like a password. Anyone who copies it can load your subscription on their own device, and two households streaming on one connection will fight each other with freezing pictures and login errors. Share the television, by all means. Do not share the link in a group chat."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "M3U Link or Xtream Codes Login: Which Should You Use?"
+   },
+   {
+    "type": "p",
+    "text": "Most Yeah IPTV customers receive both forms of access: an M3U playlist link, and the three Xtream Codes details of server address, username and password. They open the same account. The difference is how the player talks to the server. With Xtream Codes, the player signs in and asks for live channels, films, series and guide data in an organised way, which is why categories, posters and series seasons usually look tidier. With M3U, the player downloads one big list and sorts it out locally. The channels are the same, but the presentation depends more on the player, and a very large list can take longer to load on a weak device."
+   },
+   {
+    "type": "p",
+    "text": "Given the choice in a modern player, Xtream Codes is usually the better sign-in. TiviMate, IPTV Smarters Pro and XCIPTV all handle it well, and refreshing is quicker because the player fetches updates in sections. M3U earns its place where Xtream Codes is not offered. Kodi through the PVR IPTV Simple Client wants an M3U address. VLC on a computer wants one. Some smart television players accept nothing else. Knowing both forms means a new device never stops you. If the player shows three boxes, use the Xtream Codes details. If it shows one long box labelled playlist URL, use the M3U link. Our [Yeah IPTV login guide](/blog/yeah-iptv-login) shows where each form goes."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "M3U link",
+      "Xtream Codes login",
+      "Guide support",
+      "Notes"
+     ],
+     [
+      "TiviMate",
+      "Yes",
+      "Yes, preferred",
+      "Full guide with groups",
+      "Best on Firestick and Android TV"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Yes",
+      "Yes",
+      "Guide with categories",
+      "Simple menus for families"
+     ],
+     [
+      "XCIPTV",
+      "Yes",
+      "Yes",
+      "Guide and posters",
+      "Popular on Android boxes"
+     ],
+     [
+      "Kodi PVR IPTV Simple Client",
+      "Yes",
+      "No",
+      "Guide from EPG address",
+      "The Xbox and computer route"
+     ],
+     [
+      "VLC",
+      "Yes",
+      "No",
+      "Basic or none",
+      "Good for testing a link"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Which Players Take the M3U Link, and Where It Goes"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate is the player most Firestick and Android TV owners settle on, and it accepts the link under Add playlist, then M3U playlist. Paste the address, give the playlist a name you will recognise, and let it process. Processing a large list takes a minute or two on a Firestick, longer on an old television with little memory, so do not back out halfway because the screen looks quiet. IPTV Smarters Pro puts the choice on its first screen: load your playlist or file, then the M3U option, then paste. XCIPTV asks for the link during its first setup or under its playlist settings, depending on version. In every case the box wants the whole address, not a shortened version of it."
+   },
+   {
+    "type": "p",
+    "text": "Kodi is the route on Xbox and computers. Open Add-ons, then My add-ons, then PVR clients, enable PVR IPTV Simple Client, and open its settings. The M3U playlist URL field takes the link, and the guide settings take the EPG address. Save, restart Kodi if it asks, and the TV section fills with channels. VLC is simpler and rougher: open it on a computer, choose Open Network Stream, paste the link, and the playlist appears as a long list you can search. VLC has no proper guide or favourites worth the name, but it is perfect for answering one question quickly: does this link work at all? If VLC plays a channel, the account is alive and the problem sits in the other player."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Typing the Link Without Breaking It"
+   },
+   {
+    "type": "p",
+    "text": "Most failed setups are typing failures. The link is long, the television keyboard is slow, and characters such as the letter O and the number 0, or a lowercase L and the number 1, look alike in some fonts. One wrong character and the server refuses the request, which the player may report as an empty playlist, a login failure or a network error that sends you chasing the router. Where the player offers a way to send text from a phone, use it. The Fire TV app keyboard, a Bluetooth keyboard, or copying the link on a phone and pasting through the player's companion feature all beat hunting letters with a remote."
+   },
+   {
+    "type": "p",
+    "text": "Check the ends of the address as carefully as the middle. A link pasted from a message can lose its first characters if you selected it badly, or gain a trailing space that some players reject. The address should begin with http or https and contain your username and password as separate values, often shown as username equals and password equals in the text. Some links end with a type value such as m3u_plus and an output value such as ts or m3u8. Those endings matter. Changing the output because a video told you to can break a working list, since the server may only serve the format your account was issued with. Copy exactly, save, and only experiment if the exact copy fails."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The EPG Link That Sits Beside the Playlist"
+   },
+   {
+    "type": "p",
+    "text": "An M3U link brings channels. It does not, by itself, guarantee a programme guide. The guide comes from an EPG address, usually sent in the same WhatsApp message, and it tells the player what is on each channel now, next and later tonight. In TiviMate you add it under the playlist's EPG sources. In Kodi it goes into the guide settings of PVR IPTV Simple Client. In Smarters and XCIPTV an Xtream Codes login often pulls the guide automatically, which is one more reason that login feels tidier. Our [Yeah IPTV EPG guide](/blog/yeah-iptv-epg-guide) covers adding the address and forcing a guide update when the grid looks empty."
+   },
+   {
+    "type": "p",
+    "text": "Guide problems have a recognisable shape. Channels play, but every box in the grid says no information, or the times sit an hour away from reality. The first usually means the EPG address was never added, or was added to the wrong playlist after a second account was created. The second is a timezone setting in the player or the television clock itself, which drifts after a power cut more often than people expect. Fix the device clock first, then update the guide manually, then wait. A full guide download is a large file, and a Firestick on weak wifi can take several minutes to chew through it. Judging after twenty seconds leads to deleting a setup that was about to work."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Refreshing a Stale Playlist"
+   },
+   {
+    "type": "p",
+    "text": "Channel lists change. Broadcasters move, sports feeds appear for a tournament, a film category grows, and a channel that worked in October may point somewhere new by December. A player holding an old copy of the list will keep trying the old addresses, which shows up as a handful of dead channels while everything else plays. The fix is a playlist refresh, not a reinstall. In TiviMate, open the playlist settings and choose update playlist, or set it to update on a schedule in the settings. In Smarters and XCIPTV, look for a refresh or reload option on the account screen. In Kodi, the PVR client reloads on restart or after its cache interval."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Copy the M3U link exactly as sent, with no added spaces at either end",
+     "Paste it into the playlist URL box, not the server address box",
+     "Add the EPG address beside it so the programme guide can load",
+     "Let the first download finish before judging the channel list",
+     "Refresh the playlist when channels move or new categories appear",
+     "Test a doubtful link in VLC to separate account problems from player problems",
+     "Keep the link private, because it carries your username and password"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Refreshing has a limit. If the subscription has expired, or a trial has ended, no refresh will revive it, and the player may clear the list entirely on the next update. That empty screen frightens people into reinstalling everything, when the account simply needs renewing. Check the date before you rebuild. A 24-hour trial ends a day after activation, not a day after you first sit down to watch, so a trial started on Friday evening for a Saturday match needs care with timing. If you have not tested yet, message WhatsApp on +212 604 034 330 with: hello yeah-iptv-tv.com, I want to start my 24-hour free trial, and run the test on the device you actually plan to use."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Common Errors and What They Usually Mean"
+   },
+   {
+    "type": "p",
+    "text": "An empty playlist after a successful looking save usually means a typing error, an expired account, or the link pasted into the wrong box. A player that asks for a server address, username and password will not accept the whole M3U link in the server box, and an M3U box will not accept just a username. Match the form to the boxes. A message about invalid credentials points at the username or password inside the link, which happens when an old link is reused after a renewal issued new details. Always load the newest message from support rather than the link saved in a note from three months ago."
+   },
+   {
+    "type": "p",
+    "text": "Channels that load but refuse to play are a different family of problem. One dead channel among hundreds is usually that channel's source. Every channel failing while the list looks healthy points at the connection, a device clock set wildly wrong, or too many devices streaming on the account at once. Our [Yeah IPTV buffering fix guide](/blog/yeah-iptv-buffering-fix) works through the network side in order. Before blaming the playlist, play the same channel in VLC on a computer on the same network. If it plays there, rebuild the television player's playlist. If it fails everywhere, the account or the server needs attention, and sending support a screenshot of the exact error saves a round of guessing."
+   },
+   {
+    "type": "p",
+    "text": "One more error deserves its own mention because it looks like a playlist fault and is not. A player that loaded perfectly yesterday can open today to a spinning wheel after a router restart, a television firmware update, or a change of wifi password that nobody told the Firestick about. Check that the device itself has internet before touching the playlist. Open a known app, run the device network test, and confirm the date and time are correct. Deleting and re-adding a working playlist during a network outage only creates a second problem, because the player cannot download the list again until the connection returns, and now you are troubleshooting two things at once with no clear starting point."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Keeping the Link Private and the Account Healthy"
+   },
+   {
+    "type": "p",
+    "text": "Treat the playlist link the way you treat a bank password, because functionally it is one. It contains the credentials, it works from anywhere, and it does not ask for a second confirmation. Do not post it in a forum while asking for help, do not send it to a stranger who promises free channels, and be careful with screenshots of player settings, where the full address often sits in plain view. If you think the link has leaked, ask support to issue fresh details rather than hoping nobody uses it. A leaked link shows up as buffering at odd hours and devices you do not recognise hitting the connection limit."
+   },
+   {
+    "type": "p",
+    "text": "Households should also match the plan to the number of screens instead of stretching one login. Premium for twelve months is $99.99 on one device, $159.99 on two, $224.99 on three and $269.99 on four. Basic for twelve months is $59.99, $109.99, $159.99 and $199.99 for the same counts. One month of Premium is $19.99 and one month of Basic is $14.99, which is a fair way to test a second television before committing. A playlist link used within its device limit, refreshed now and then, with the EPG address beside it, is a quiet piece of plumbing. You should rarely think about it after setup day, and that is exactly how it ought to be."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is a Yeah IPTV M3U playlist link?",
+    "a": "It is one long web address that carries your username, password and channel list request in a single line. Paste it into a player that accepts M3U links, such as TiviMate, IPTV Smarters Pro, XCIPTV, Kodi or VLC, and the player downloads your channels, films and series from the server. Add the EPG address beside it for the programme guide. Keep the link private, because anyone holding it can load your subscription."
+   },
+   {
+    "q": "M3U or Xtream Codes: which login is better?",
+    "a": "Both open the same Yeah IPTV account. Xtream Codes, where you enter a server address, username and password in three boxes, usually gives tidier categories, posters and an automatic guide in TiviMate, Smarters and XCIPTV. The M3U link is the form Kodi and VLC require, and some smart television players accept nothing else. Use whichever form the player's setup screen asks for, and keep the other as a backup."
+   },
+   {
+    "q": "Why does my M3U playlist load empty?",
+    "a": "The usual causes are a typing error in the long link, an expired subscription or finished trial, an old link reused after renewal issued new details, or the link pasted into the wrong box. Copy the newest link exactly, with no trailing space, into the playlist URL field. Then test the same link in VLC on a computer. If VLC also fails, the account needs attention rather than the player."
+   },
+   {
+    "q": "How do I refresh my Yeah IPTV playlist?",
+    "a": "Open the playlist or account settings in your player and choose the update or refresh option. TiviMate can also update on a schedule. Kodi reloads through the PVR IPTV Simple Client on restart or after its cache interval. Refresh when channels move, categories change or a few channels stop playing while the rest work. A refresh cannot revive an expired account, so check the subscription date first."
+   },
+   {
+    "q": "Can I share my M3U link with family?",
+    "a": "Only within the device limit of your plan. The link contains your username and password, so anyone with it can stream on your account, and extra devices cause freezing and login errors for everyone. Households with two or more televisions should choose a multi-device plan instead of stretching one login. If the link leaks beyond the house, ask support for fresh details."
+   }
+  ]
  }
 ]
