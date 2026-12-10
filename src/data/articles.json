@@ -7425,5 +7425,427 @@
     "a": "Ask for fresh details rather than waiting. Anyone holding your server, username and password can load your subscription, and their viewing can block yours on a single-connection plan. A new password ends that access at once. Afterwards, keep the details in a password manager or locked note, and never post screenshots of your login screen in group chats."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-on-ipad",
+  "keyword": "yeah iptv on ipad",
+  "title": "Yeah IPTV on iPad: Apps, AirPlay and Setup That Works",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV on iPad: Apps and Setup Guide",
+  "metaDescription": "Yeah IPTV on iPad explained: best App Store players, Xtream and M3U login steps, AirPlay, split screen, picture settings, data use and common fixes at home.",
+  "image": "/blog-yeah-39.jpg",
+  "full": true,
+  "date": "2026-12-10",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV on iPad works through a player app such as IPTV Smarters Pro, GSE Smart IPTV or iPlayTV. Install the player from the App Store, enter your Xtream server, username and password, and live channels, films and series load onto the tablet. AirPlay sends the picture to a television, Picture in Picture keeps a match visible while you use other apps, and a strong Wi-Fi signal matters more than having the newest iPad model.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV on iPad: A Big Screen That Fits in a Bag"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV on iPad makes a lot of sense once you have tried it on a train table, a kitchen counter or the arm of a sofa. The screen is large enough for football, films look sharp at arm's length, and the tablet is already charged, signed in and connected to your Wi-Fi. There is no box to wire up and no second remote to lose. You open a player app, tap a channel, and the programme fills a display that most households already own. For many people the iPad quietly becomes the second television in the house, and sometimes the first one they reach for."
+   },
+   {
+    "type": "p",
+    "text": "The catch is that Apple does not allow a service like this to ship as one neat official app in the App Store. Instead you install a general IPTV player, then feed it your subscription details. That sounds technical, yet the whole job takes a few minutes and only has to be done once. After that the player remembers your login, loads the channel list each time you open it, and behaves much like any streaming app. This article walks through the apps worth installing, the login steps, AirPlay to a television, split screen viewing, and the small settings that stop buffering before it starts."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Which iPad Models Handle Streaming Best"
+   },
+   {
+    "type": "p",
+    "text": "Almost any iPad sold in the last six or seven years can play a live stream without breaking a sweat. Video decoding happens in dedicated hardware, so even an older iPad Air or a base model iPad handles high definition channels smoothly. Where newer models pull ahead is screen quality and brightness. An iPad Pro with a mini-LED or OLED panel gives deep blacks for night scenes, while the standard iPad still looks perfectly respectable for sport and news. If your tablet struggles, the cause is nearly always the network or the player settings rather than the chip inside."
+   },
+   {
+    "type": "p",
+    "text": "Storage matters less than people expect. A player app takes a few hundred megabytes, the programme guide data adds a little more, and live television itself is streamed rather than saved. You only need serious free space if you plan to record programmes onto the tablet, and recording on iOS is limited anyway, as explained further down. A 64GB model is fine for streaming. What helps far more is a healthy battery and a recent version of iPadOS, because player apps drop support for very old systems and old Wi-Fi hardware can cap your speeds well below what your broadband delivers."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The Player Apps Worth Installing from the App Store"
+   },
+   {
+    "type": "p",
+    "text": "Three names come up again and again for iPad viewing: IPTV Smarters Pro, GSE Smart IPTV and iPlayTV. Smarters Pro is the friendliest starting point, with big category tiles for live television, films and series, a clear guide, and a login screen that asks for exactly the three details your subscription provides. GSE Smart IPTV is older and plainer, but it is flexible, handles both Xtream logins and M3U playlists, and gives you more control over how channels are grouped. iPlayTV sits between the two, with a tidy guide layout that suits people who channel-hop a lot."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player app",
+      "Best for",
+      "Login types",
+      "Guide quality"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Beginners and families",
+      "Xtream and M3U",
+      "Clear grid with categories"
+     ],
+     [
+      "GSE Smart IPTV",
+      "Tinkerers and big playlists",
+      "Xtream and M3U",
+      "Functional, very customisable"
+     ],
+     [
+      "iPlayTV",
+      "Channel surfers",
+      "Xtream and M3U",
+      "Tidy, fast to browse"
+     ],
+     [
+      "VLC",
+      "Testing a single stream",
+      "M3U link or file",
+      "No proper guide"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "VLC deserves a mention as a backup tool rather than a daily player. It opens an M3U link happily and will tell you quickly whether a stream itself works, which is handy when you are diagnosing a fault. It has no real programme guide, no favourites system worth the name, and no catch-up screens, so nobody should live in it full time. One warning applies to every app in the store: check the developer name and recent reviews before installing, because lookalike apps with similar names appear regularly and some are stuffed with adverts or subscription traps."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Logging In with Xtream Codes or an M3U Link"
+   },
+   {
+    "type": "p",
+    "text": "Your subscription details arrive as either an Xtream login, meaning a server address, username and password, or as a long M3U playlist link. Xtream is the better choice on an iPad because the player pulls live channels, films, series and guide data in one tidy package, and categories arrive already organised. If the three fields are new to you, our [Xtream Codes login explained](/blog/yeah-iptv-xtream-codes) piece covers where each detail goes and the typing mistakes that cause most failed logins. Copy and paste the details from your activation message where you can, because one wrong character means a blank screen."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Install IPTV Smarters Pro or GSE Smart IPTV from the App Store.",
+     "Choose the Xtream Codes API or login with Xtream option on the first screen.",
+     "Paste the server address exactly as supplied, including any port number after the colon.",
+     "Add your username and password, give the playlist a name, then tap add or login.",
+     "Wait for channels, films and guide data to download before tapping anything.",
+     "Open a live channel and check picture and sound before changing any settings."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The first download can take a minute or two on slower connections, since thousands of channel entries and guide listings are coming down at once. Resist tapping around while it loads. Once the categories appear, spend five minutes marking favourites. A favourites list of twenty channels you actually watch beats scrolling past hundreds you never open, and it makes the app feel personal straight away. Most players also let you hide whole categories, so if you never watch a particular country's channels, hide them and the guide gets shorter and faster to scan."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Sending the Picture to a Television with AirPlay"
+   },
+   {
+    "type": "p",
+    "text": "An iPad becomes a living room source the moment you use AirPlay. Start the channel in your player, tap the AirPlay icon in the video controls or in Control Centre, and pick your Apple TV or AirPlay-compatible smart television. The picture moves to the big screen while the iPad turns into a very expensive remote control. Quality is usually excellent on a strong home network, though AirPlay adds a small delay, so it suits films and general viewing better than fast gaming. If you watch on the television most nights, a dedicated setup on the [Apple TV box itself](/blog/yeah-iptv-on-apple-tv) is steadier than mirroring."
+   },
+   {
+    "type": "p",
+    "text": "Two habits make AirPlay behave. First, keep the iPad and the television on the same Wi-Fi band, ideally the faster 5GHz band if your router offers it and the rooms are not too far apart. Second, plug the iPad into power for a long film, because sending video wirelessly while decoding a stream drains the battery at a fair pace. If the picture stutters only through AirPlay while the iPad screen itself plays smoothly, your network is the bottleneck, not the subscription. Moving the router, or wiring the Apple TV with an ethernet cable, fixes most cases."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Split Screen, Picture in Picture and Multitasking"
+   },
+   {
+    "type": "p",
+    "text": "iPadOS multitasking is where tablet viewing beats a television. With Picture in Picture, the match shrinks into a floating window while you answer messages, check the league table or read the news, and you can drag that window to any corner or swipe it off the edge while the audio keeps playing. Support depends on the player app, and Smarters Pro generally handles it well. Split View goes further, putting the player beside Safari or Notes, which is lovely for following statistics during a game or keeping a recipe open beside a cookery channel in the kitchen."
+   },
+   {
+    "type": "p",
+    "text": "There are limits worth knowing. Some players pause video when they lose focus, and a few older apps were never updated for modern multitasking at all, which is another reason to stick with the well-maintained names. Live sport in a small floating window also hides fine detail, so a cricket score bug or a racing timing tower can become unreadable. Treat Picture in Picture as a way to keep an eye on things, then tap back to full screen for the moments that matter. The double-tap to fill the screen gesture works in most players and is worth learning early."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Picture Quality, Data Use and Battery Life"
+   },
+   {
+    "type": "p",
+    "text": "A high definition stream typically uses somewhere around two to four gigabytes of data per hour, and a 4K stream can use considerably more. On home Wi-Fi that rarely matters. On a mobile data plan or hotel Wi-Fi it matters a great deal, so drop the stream quality in the player settings when you travel, or pick the standard definition version of a channel if one is listed. Many households run the Premium plan at $99.99 for twelve months, with 57,000 channels and 185,000 films and series, while Basic at $59.99 for twelve months covers 10,000 channels and 80,000 titles in HD and full HD."
+   },
+   {
+    "type": "p",
+    "text": "Battery life follows brightness more than anything else. A bright screen at full volume in a sunny room can halve your viewing time compared with a dimmed screen and headphones on a train. Downloading films inside the player, where the app and your plan allow it, is not the same as the offline downloads Netflix offers, and many IPTV players on iOS cannot save live television to the tablet at all because of Apple's storage rules. Plan around streaming, keep a charging cable in your bag, and the iPad will comfortably cover an evening of viewing away from home."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What Recording and Downloads Really Look Like on iOS"
+   },
+   {
+    "type": "p",
+    "text": "Recording is the feature people ask about most and the one iOS restricts hardest. Some players offer a record button, yet Apple limits background activity and file access, so recordings may stop when you switch apps, and finished files can be awkward to move off the tablet. If keeping programmes matters to you, recording on a Firestick, an Android TV box or a computer is far more reliable, and the tablet is better used for watching the result. The same goes for catch-up libraries, which depend on the channel and your plan rather than anything the iPad itself provides."
+   },
+   {
+    "type": "p",
+    "text": "A practical compromise is to treat the iPad as a viewing screen and let other devices do the heavy lifting. Watch live on the tablet, use series and film libraries inside the player for on-demand viewing, and keep recordings on hardware built for the job. Households with several screens often pick a multi-device plan for exactly this reason: Premium runs to $159.99 for twelve months on two devices, $224.99 on three and $269.99 on four, while Basic is $109.99, $159.99 and $199.99 for the same device counts. One login per device keeps everyone out of each other's way."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the Problems iPad Owners Actually Hit"
+   },
+   {
+    "type": "p",
+    "text": "Most faults fall into a short list. A login that worked yesterday and fails today usually means the subscription expired, the server address was edited by accident, or the player needs its playlist refreshed from the settings screen. Channels that load but freeze every few seconds point at Wi-Fi, especially in rooms far from the router or on the crowded 2.4GHz band. Sound with no picture, or picture with no sound, often clears by switching the player decoder setting between hardware and software, or by picking a different version of the same channel from the list."
+   },
+   {
+    "type": "p",
+    "text": "Guide data deserves its own mention. If the programme guide is empty or shows the wrong times, force a guide refresh inside the player and check the iPad time zone is set correctly, since a tablet left on a holiday time zone will shift every listing. Deleting and re-adding the playlist sounds drastic but fixes a surprising number of stale-data problems, and it takes two minutes with your login details to hand. Before paying for anything, use the [24-hour free trial](/blog/yeah-iptv-free-trial) to test your own iPad on your own Wi-Fi: message WhatsApp +212 604 034 330 with 'hello yeah-iptv-tv.com, I want to start my 24-hour free trial.' and try the exact channels you care about."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The Verdict for Tablet Viewers"
+   },
+   {
+    "type": "p",
+    "text": "An iPad is one of the nicest ways to watch this kind of service, provided you accept the player-app route and set it up carefully once. Pick a maintained app, paste the login rather than typing it, build a favourites list, and keep the tablet on a decent Wi-Fi signal. Do those four things and the experience is simple enough for anyone in the house to use. Monthly pricing starts at $19.99 for Premium or $14.99 for Basic if you want a short first run, with three months at $49.99 or $24.99 and six months at $79.99 or $39.99, so testing properly costs less than most people expect."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I watch Yeah IPTV on an iPad without jailbreaking?",
+    "a": "Yes. Install a normal player app such as IPTV Smarters Pro, GSE Smart IPTV or iPlayTV from the App Store and enter your Xtream login or M3U link. No jailbreak is needed, and you should avoid any site asking you to install configuration profiles from outside the App Store, since legitimate players are listed there openly."
+   },
+   {
+    "q": "Which app is best for Yeah IPTV on iPad?",
+    "a": "IPTV Smarters Pro suits most people because the login screen is clear and categories for live television, films and series are easy to browse. GSE Smart IPTV gives more control over big playlists, and iPlayTV has a tidy guide for channel surfers. All three accept Xtream and M3U details, so the choice is about layout rather than compatibility."
+   },
+   {
+    "q": "Can I AirPlay from my iPad to my television?",
+    "a": "Yes, if you have an Apple TV or an AirPlay-compatible smart television on the same Wi-Fi network. Start the channel, tap the AirPlay icon, and choose the television. Keep the iPad plugged in for long films, and expect a small delay compared with watching directly on a box connected to the television."
+   },
+   {
+    "q": "How much data does streaming on an iPad use?",
+    "a": "A high definition stream typically uses roughly two to four gigabytes per hour, and 4K can use much more. On home Wi-Fi this rarely matters, but on mobile data or hotel networks it adds up fast. Lower the stream quality in the player settings or choose a standard definition version of the channel when travelling."
+   },
+   {
+    "q": "Can I record programmes on my iPad?",
+    "a": "Recording on iOS is limited. Some players offer a record button, but Apple restricts background activity and file access, so recordings may stop when you switch apps. A Firestick, Android TV box or computer records far more reliably, and the iPad works better as a viewing screen for live television and the film library."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-catch-up-tv",
+  "keyword": "yeah iptv catch up tv",
+  "title": "Yeah IPTV Catch Up TV: How Archive Replay Really Works",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Catch Up TV: Archive Explained",
+  "metaDescription": "Yeah IPTV catch up TV explained honestly: how archive replay works in TiviMate and Smarters, why some channels lack it, time zone fixes and retention limits.",
+  "image": "/blog-yeah-40.jpg",
+  "full": true,
+  "date": "2026-12-10",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV catch up TV lets you scroll back in the programme guide and play shows that already aired, on channels where an archive exists. Availability depends on the channel, your player and your plan, and retention windows vary, so no fixed number of days is guaranteed. TiviMate and IPTV Smarters Pro both expose catch-up through the guide when your playlist supports it.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV Catch Up TV: Watch What You Missed, Honestly Explained"
+   },
+   {
+    "type": "p",
+    "text": "Yeah IPTV catch up TV is the feature everyone asks about after missing the first half of a match or falling asleep during a film. The honest answer is that catch-up exists on many channels, works beautifully in the right player, and still depends on three things you do not fully control: the channel, your player app and your plan. Anyone promising that every channel rewinds for a fixed number of days is guessing. This article explains how catch-up actually works, where to find it in popular players, how it differs from recording and from film libraries, and the settings that decide whether the replay button appears at all."
+   },
+   {
+    "type": "p",
+    "text": "Catch-up, sometimes labelled archive or timeshift, means the server kept a rolling copy of a channel's recent broadcast. Open the programme guide, scroll backwards to a show that already aired, press play, and the stream starts from that point. No recording was scheduled by you and nothing sits on your device. The convenience is obvious: a documentary you spotted in yesterday's listings, a news bulletin from this morning, or the start of a race you joined late. The limits are just as real, because the archive only holds what the provider stored, for as long as they chose to store it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "How Catch-Up Differs from Recording and On-Demand"
+   },
+   {
+    "type": "p",
+    "text": "Three features get muddled together, so it helps to separate them. Catch-up is a short rolling archive attached to live channels, reached through the guide. Recording is your own copy, made by your device or box, kept until you delete it. On-demand libraries are the films and series sections inside your player, organised by title rather than by broadcast time. Each solves a different problem. Catch-up rescues programmes you forgot about, recording protects programmes you cannot afford to miss, and the library is for choosing something to watch from scratch."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Feature",
+      "Where you find it",
+      "Who controls it",
+      "Typical limits"
+     ],
+     [
+      "Catch-up TV",
+      "Programme guide, scroll back",
+      "Provider and channel",
+      "Only some channels, short retention"
+     ],
+     [
+      "Recording",
+      "Record button in the player",
+      "You and your device",
+      "Storage space, device must stay on"
+     ],
+     [
+      "Films and series",
+      "VOD sections in the player",
+      "Provider library",
+      "Titles rotate, not tied to broadcast"
+     ],
+     [
+      "Restart live TV",
+      "Player controls on some channels",
+      "Player and provider",
+      "Only while the programme airs"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Retention is the part nobody should oversell. One channel might offer a day of archive, another several days, and a third nothing at all, because rights and storage costs differ by broadcaster. Sports channels are often the most restricted, since replay rights are valuable and tightly licensed. Treat any archive you find as a bonus rather than a guarantee, and use recording for the fixtures and finales you truly care about. Our [recording guide](/blog/yeah-iptv-recording) covers which devices record reliably and how much storage an evening of television actually eats."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Where Catch-Up Lives in TiviMate and Smarters Pro"
+   },
+   {
+    "type": "p",
+    "text": "In TiviMate, catch-up starts in the programme guide. Highlight a programme that has already finished on a channel with archive support and the player offers to play it from the beginning, sometimes with a small archive icon beside the channel name. You can also open the channel, then browse backwards through its recent schedule. In IPTV Smarters Pro the route is similar: open the guide or the catch-up section if your playlist exposes one, pick the channel, choose the date, then the programme. Exact labels vary between player versions, so explore the guide first before assuming the feature is missing."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Open the programme guide in TiviMate, Smarters Pro or your usual player.",
+     "Scroll backwards in time rather than forwards to programmes already aired.",
+     "Look for an archive or catch-up marker beside the channel or programme.",
+     "Select the finished programme and choose play from start or catch-up.",
+     "Use pause and seek carefully, since archive streams can be less forgiving.",
+     "If nothing plays, test the same channel live to separate archive faults from login faults."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The guide is the key to all of it, which is why a healthy EPG matters so much. If your listings are empty, shifted by hours or missing whole channels, catch-up becomes guesswork. Our [EPG guide explained](/blog/yeah-iptv-epg-guide) piece walks through refreshing guide data and fixing time offsets. A simple test settles most arguments: pick a major channel, scroll back a few hours, and try to play a finished news bulletin. If that works, your setup supports catch-up and any gaps are down to individual channels. If nothing anywhere offers playback, the playlist or player is the place to look."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Why Some Channels Have No Archive at All"
+   },
+   {
+    "type": "p",
+    "text": "Rights are the main reason. A broadcaster may hold permission to stream a programme live yet lack permission to offer it afterwards, and live sport, films and imported series are where those rights get expensive. Smaller channels sometimes skip archives entirely to save storage, since keeping days of video for hundreds of channels costs real money. Regional variations add another layer: the same channel name can exist in several countries with different schedules and different archive rules, so the version in your playlist decides what you see."
+   },
+   {
+    "type": "p",
+    "text": "Plan level can matter too. Archive access is sometimes tied to particular packages or server groups, and a playlist built for one device may not carry the same archive flags as another. That is why two households with the same player can report different results. Before paying for a long subscription on the strength of catch-up alone, test the exact channels you watch during a trial. The Premium plan lists 57,000 channels and 185,000 films and series at $99.99 for twelve months, while Basic lists 10,000 channels and 80,000 titles at $59.99, but channel count alone tells you nothing about archive depth."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Time Zones, Guide Offsets and the Missing Programme Problem"
+   },
+   {
+    "type": "p",
+    "text": "Nothing causes more catch-up confusion than clocks. The archive is stored against server time, the guide displays against your device time, and if those disagree by an hour your programme appears to start before it aired or vanish from the listings altogether. Daylight saving changes make this worse twice a year. If replays consistently start at the wrong point, check the time zone on your television, box or tablet first, then look for an EPG offset setting inside the player. Adjusting the offset in small steps and retesting with a news bulletin is the fastest way to line everything up."
+   },
+   {
+    "type": "p",
+    "text": "Travelling adds its own twist. A box left on home time while you watch from another country will show listings that look wrong even though the archive is fine. Some players let you set the guide offset manually, which is a blessing in hotels. Write down the offset that works at home before you change anything, so you can put it back in seconds. And if a programme you definitely saw listed has disappeared, remember that short retention windows roll forward constantly: yesterday morning's show may simply have aged out of the archive by tonight."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Making Catch-Up Play Smoothly Once You Find It"
+   },
+   {
+    "type": "p",
+    "text": "Archive streams are still streams, so the usual rules apply. A wired connection to your television or box beats Wi-Fi for long replays, and a player buffer setting that suits live television usually suits catch-up too. Seeking is where archives differ from recordings: jumping forward ten minutes asks the server for a new starting point, and some servers handle that gracefully while others stutter or restart the programme. Small seeks work better than huge ones. If a replay freezes at the same spot every time, the stored copy itself may be damaged, and trying the same programme on a sibling channel or in the series library is the pragmatic move."
+   },
+   {
+    "type": "p",
+    "text": "Picture quality in the archive generally matches the live channel, though a few providers store a slightly lower bitrate to save space. Fast-moving sport is where you would notice. For a cup final you plan to rewatch in full, your own recording remains the safer bet. For everything else, the convenience of pressing play on yesterday's listings beats managing files. Households sharing screens should remember device limits as well: Premium runs $159.99 for twelve months across two devices, $224.99 across three and $269.99 across four, with Basic at $109.99, $159.99 and $199.99 for the same counts."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Catch-Up Versus the Film and Series Library"
+   },
+   {
+    "type": "p",
+    "text": "People often go hunting in the archive for something that sits plainly in the library. A film shown on a movie channel last night may also be listed under films, in better quality, with pause and resume that behave properly. A drama episode repeated across the week may be waiting under series, grouped by season. Checking the [movies and series library](/blog/yeah-iptv-movies-and-series) first saves scrolling through days of listings. The archive earns its keep for things libraries rarely carry: news, magazine shows, live events, regional programmes and one-off documentaries."
+   },
+   {
+    "type": "p",
+    "text": "There is a browsing pleasure to the archive that libraries cannot copy, though. Scrolling back through an evening's schedule reminds you of programmes you meant to watch and forgot, which is exactly how broadcast television used to work. Families tend to use it that way, rescuing a cookery show or a nature episode spotted in the listings. Set expectations with children early, because a favourite cartoon channel with no archive will disappoint if they assume everything rewinds. Favourites lists help here too, keeping the channels with reliable catch-up one tap away."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Testing Catch-Up Properly Before You Commit"
+   },
+   {
+    "type": "p",
+    "text": "A sensible test takes ten minutes. During a trial, open the guide, scroll back on five channels you genuinely watch, and try playing a finished programme on each. Note which channels offer archives, how far back they reach, and whether seeking behaves. Try it at the time of day you normally watch, on the device you normally use, because a phone on mobile data tells you little about your television on home Wi-Fi. That small experiment tells you more than any sales page, ours included, because archive depth is a property of your exact playlist and channels."
+   },
+   {
+    "type": "p",
+    "text": "Pricing makes testing cheap in any case. Premium is $19.99 for one month, $49.99 for three and $79.99 for six, while Basic is $14.99, $24.99 and $39.99 for the same periods. Better still, start with the free trial: message WhatsApp +212 604 034 330 with 'hello yeah-iptv-tv.com, I want to start my 24-hour free trial.' and spend that day scrolling backwards through your favourite channels. If the archives you need are there, you will know within the hour. If they are not, you have lost nothing and learned something a brochure would never tell you."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Catch-Up on Phones, Tablets and Second Screens"
+   },
+   {
+    "type": "p",
+    "text": "Archive viewing follows you around the house more easily than recordings do. Because the copy lives on the server rather than on one box, the same finished programme can usually be opened on a phone in the kitchen, a tablet in bed or the main television, provided each device signs in with its own login and the player on that device exposes the archive. That flexibility suits households where the big screen is busy with a live match while someone else wants yesterday's drama. It also means a replay started downstairs cannot always be resumed upstairs at the exact same second, since players rarely share playback positions with each other."
+   },
+   {
+    "type": "p",
+    "text": "Small screens change the experience in smaller ways too. Guide grids designed for a television can feel cramped on a phone, so scrolling back three days of listings takes patience, and tapping the right programme row is fiddly. Favourites and recent channels help, as does rotating the phone so the guide gets the wider view. Mobile data is the other consideration: an hour of high definition replay on a train can use several gigabytes, so download-friendly habits from live viewing apply here as well. On home Wi-Fi none of this matters much, and the archive simply becomes another shelf of television waiting in the guide."
+   },
+   {
+    "type": "p",
+    "text": "One more habit pays off across every screen: refresh the playlist and guide after any plan change. Upgrading, renewing or moving to a multi-device package sometimes changes the server group behind your login, and archive flags can change with it. A guide that still shows last week's data will hide replays that are actually available, or promise programmes that have already rolled out of the archive. Players usually have a refresh option buried in settings, and using it after a renewal takes less than a minute. If catch-up vanishes right after a change you made, that refresh is the first thing to try before contacting support."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The Honest Bottom Line on Catch-Up"
+   },
+   {
+    "type": "p",
+    "text": "Catch-up TV is a genuinely useful feature wrapped in honest caveats. Where channels support it and your player exposes it, missing the start of a programme stops being a problem. Where rights or storage say no, no setting on your device will conjure an archive into existence. Use the guide to explore, record the programmes you cannot risk, and lean on the film and series library for everything else. Viewed that way, as one tool among three, catch-up delivers exactly what it should: yesterday's television, available tonight, on the channels that allow it."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many days of catch-up does Yeah IPTV offer?",
+    "a": "There is no single guaranteed number. Retention depends on the channel, the provider storage and your plan, so one channel may hold a day of archive while another holds several days and a third holds none. Test your favourite channels during a trial to see the real archive depth on your playlist."
+   },
+   {
+    "q": "Why does catch-up work on some channels but not others?",
+    "a": "Rights and storage decide it. Broadcasters may allow live streaming yet lack permission for replay, especially for sport and films, and smaller channels sometimes skip archives to save costs. Regional versions of the same channel can also carry different archive rules, so the version in your playlist is what counts."
+   },
+   {
+    "q": "How do I find catch-up in TiviMate or Smarters Pro?",
+    "a": "Open the programme guide and scroll backwards to a programme that already finished. On channels with archive support, selecting it offers playback from the start, sometimes marked with an archive icon. Smarters Pro may also show a catch-up section. If your guide is empty or shifted, refresh the EPG data first."
+   },
+   {
+    "q": "Why does my catch-up programme start at the wrong time?",
+    "a": "Clock mismatch is the usual cause. The archive follows server time while the guide follows your device time, and a wrong time zone or daylight saving shift moves every listing. Check the device time zone, then adjust the EPG offset inside the player in small steps and retest with a news bulletin."
+   },
+   {
+    "q": "Is catch-up the same as recording?",
+    "a": "No. Catch-up is a rolling archive kept by the provider and reached through the guide, while recording is your own copy made by your device and kept until you delete it. Catch-up rescues programmes you forgot, and recording protects the ones you cannot afford to miss, such as a final or a series finale."
+   }
+  ]
  }
 ]
