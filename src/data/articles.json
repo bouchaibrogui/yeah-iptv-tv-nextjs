@@ -7847,5 +7847,366 @@
     "a": "No. Catch-up is a rolling archive kept by the provider and reached through the guide, while recording is your own copy made by your device and kept until you delete it. Catch-up rescues programmes you forgot, and recording protects the ones you cannot afford to miss, such as a final or a series finale."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-tivimate-setup",
+  "keyword": "yeah iptv tivimate setup",
+  "title": "Yeah IPTV TiviMate Setup: The Complete Walkthrough",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV TiviMate Setup: Full 2026 Guide",
+  "metaDescription": "Yeah IPTV TiviMate setup explained step by step: Xtream Codes login, EPG, groups, recording, buffer settings and fixes for common Fire TV errors today.",
+  "image": "/blog-yeah-41-yeah-iptv-tivimate-setup.jpg",
+  "full": true,
+  "date": "2026-12-11",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV TiviMate setup means installing TiviMate on a Fire TV or Android device, adding your playlist with Xtream Codes, letting the guide load, then tidying groups and playback settings. TiviMate does not run on iOS, Samsung or LG televisions. Done in the right order, the whole job takes about ten minutes and most login errors trace back to a mistyped server address or password.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV TiviMate Setup: What You Need Before You Start"
+   },
+   {
+    "type": "p",
+    "text": "A clean yeah iptv tivimate setup takes about ten minutes if you have three things ready before you touch the remote: your login details, a stable internet connection, and a device TiviMate actually runs on. That last point catches people out more than any password ever does. TiviMate is an Android app. It runs on Fire TV sticks, Android TV boxes, Google TV devices and Android phones or tablets. It does not run on iPhone or iPad, and there is no native version for Samsung Tizen or LG webOS televisions, whatever a random forum post claims. If your only screen is a Samsung TV with no stick attached, plan on a different player from the start rather than fighting the app store for an evening."
+   },
+   {
+    "type": "p",
+    "text": "Have your username, password and server address written down exactly as they were sent to you, capital letters and all. Most failed logins we hear about turn out to be a zero typed as the letter O, a trailing space copied from a message, or the server address entered without the port number at the end. A phone photo of the details sounds old fashioned, yet it saves squinting at a second screen while the Fire TV keyboard crawls across the alphabet. If you were sent an M3U link instead of Xtream Codes details, keep that link handy too, because TiviMate accepts either and the choice changes a couple of menu steps later on."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Installing TiviMate on Fire TV and Android TV"
+   },
+   {
+    "type": "p",
+    "text": "On a Google TV or Android TV box, open the Play Store, search for TiviMate, and install the app by Armobsoft FZE. On Fire TV, use the Amazon Appstore search in exactly the same way. The store listing matters: copycat apps with similar names and icons turn up regularly, and handing your playlist login to a clone is a bad trade for saving thirty seconds. Once installed, open the app and resist the urge to tap through every prompt at speed. The first screens ask about permissions and offer the Premium upgrade, and reading them once now prevents confusion when a recording fails later because storage access was denied."
+   },
+   {
+    "type": "p",
+    "text": "The free version of TiviMate is genuinely usable. You can add one playlist, watch live channels, use the guide and change basic playback settings without paying anything. Premium opens up the features that make the app feel like a proper TV box: multiple playlists, favourites management in depth, catch-up shortcuts, scheduled recording, parental controls with a PIN, and the ability to hide whole channel groups you never watch. Pricing for Premium is set by the developer inside the app and changes from time to time, so check the figure on your own screen rather than trusting a screenshot from last year. Plenty of households stay on the free version for months and only upgrade when recording or a second playlist becomes a real need."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Adding Your Playlist With Xtream Codes"
+   },
+   {
+    "type": "p",
+    "text": "From the TiviMate home screen, open Settings, then Playlists, then Add playlist. Choose Xtream Codes as the playlist type. You will see three fields: server address, username and password. Type the server address exactly as supplied, including http or https and the port if one is shown, then enter the username and password with the same care. Give the playlist a short name you will recognise, something like Yeah IPTV, and confirm. TiviMate then contacts the server, downloads the channel list, the film and series catalogues, and the programme guide data. On a large playlist that first download can take a minute or two, and the progress bar sometimes sits still before jumping, so give it time before pressing back. If the fields themselves are unfamiliar, our walkthrough of [yeah iptv xtream codes](/blog/yeah-iptv-xtream-codes) explains what each part of the login actually does."
+   },
+   {
+    "type": "p",
+    "text": "Xtream Codes is the route worth choosing when you have the option. It carries categories, logos, guide data and catch-up information in a structured way, and when the provider updates the channel list your player can refresh it without you pasting a fresh link. The alternative is an M3U playlist URL, which TiviMate also accepts under Add playlist. M3U works fine for live channels, though guide matching and series organisation can be rougher around the edges. If an M3U link is all you were given, the background in our [yeah iptv m3u playlist](/blog/yeah-iptv-m3u-playlist) article covers how those links are built and why they sometimes stop working after a password change. Either way, one rule holds: never share your full login or M3U link in a public group, because anyone holding it can watch on your account."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Field in TiviMate",
+      "What to enter",
+      "Common mistake"
+     ],
+     [
+      "Server address",
+      "Full address exactly as supplied, with port if shown",
+      "Missing port, or http typed where https was given"
+     ],
+     [
+      "Username",
+      "Your account username, case-sensitive",
+      "Zero typed as letter O, trailing space"
+     ],
+     [
+      "Password",
+      "Your account password, case-sensitive",
+      "Old password after a renewal or reset"
+     ],
+     [
+      "Playlist name",
+      "Any short label, e.g. Yeah IPTV",
+      "Leaving a name you cannot tell apart later"
+     ],
+     [
+      "EPG source",
+      "Usually automatic with Xtream Codes",
+      "Adding a random guide URL that clashes"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "When the download finishes, TiviMate drops you into the channel list with groups down the side: countries, sports, films, news, kids and so on, depending on how the provider organised things. Press left and right to move between groups and the channel column, and use the guide button on your remote, or the on-screen guide icon, to see the full grid. Spend two minutes here before changing any settings. Find BBC One, find a sports channel such as ESPN if it is in your package, play each for half a minute, and confirm picture and sound arrive together. A setup that plays two channels cleanly is a working setup; everything after this point is comfort and tidiness rather than repair."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Guide Data, Groups and Favourites"
+   },
+   {
+    "type": "p",
+    "text": "A blank guide rarely means broken channels. With Xtream Codes, guide data normally loads automatically, but the first fill can lag behind the channel list, and channels whose names do not match the guide source stay empty even when neighbours are full. In Settings, under EPG, you can set how often the guide updates and trigger a manual update when listings look stale. Time zone settings live nearby and matter more than people expect: if every programme appears an hour early or late, the offset is wrong, not the provider. Our [yeah iptv epg guide](/blog/yeah-iptv-epg-guide) goes deeper on offsets, missing logos and why some regional channels never carry full listings."
+   },
+   {
+    "type": "p",
+    "text": "Once the basics play, tidy the list while the remote is already in your hand. Long-press a channel to add it to Favourites, and build a short favourites group with the twenty channels your household genuinely watches: the main terrestrial channels, two or three sports channels, a film channel, the kids' favourites. In Premium, Settings and then Appearance and Groups let you hide entire categories, which is a mercy if your playlist carries thousands of channels in languages nobody at home speaks. Hiding is reversible and does not delete anything from your account. The result is a guide you can cross in seconds during a match instead of scrolling past shopping channels while the second half starts without you."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Confirm your device runs Android, Fire TV or Google TV before installing anything",
+     "Install TiviMate from the official Play Store or Amazon Appstore listing only",
+     "Add the playlist as Xtream Codes when you have username, password and server address",
+     "Let the first channel and guide download finish without pressing back",
+     "Test two or three familiar channels for picture, sound and guide data",
+     "Set the EPG update interval and check the time zone offset against a known programme",
+     "Build a favourites group and hide categories nobody in the house watches"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Playback Settings That Actually Matter"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate offers more playback switches than most people need, and three of them earn their keep. Buffer size, under Settings and Playback, controls how much video the app holds ahead of what you see. A larger buffer smooths out brief Wi-Fi dips at the cost of slower channel changes; a smaller one zaps faster and stutters sooner on a weak connection. Start on the default, and only raise it if channels freeze for a second or two every few minutes on an otherwise healthy line. Decoder choice is the second switch: hardware decoding suits most boxes, while the software option can rescue odd channels that show sound with a black picture, at the price of heavier processor load."
+   },
+   {
+    "type": "p",
+    "text": "Auto frame rate is the third setting worth knowing, and it only helps if your television and box both support it. When it works, film content plays at its native rate and slow pans stop juddering. When the handshake between box and TV is flaky, the screen blanks for a couple of seconds at every channel change, which quickly becomes maddening during channel surfing. Try it for an evening, judge with your own eyes, and switch it off without guilt if the blanking annoys you. None of these settings can fix a genuinely slow connection, though. If every channel buffers at peak time, test the same box wired by ethernet cable for one night; that single experiment separates Wi-Fi trouble from everything else."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Recording, Catch-Up and Storage"
+   },
+   {
+    "type": "p",
+    "text": "Premium users can record live TV and set scheduled recordings from the guide, provided the device has somewhere to put the files. A Fire TV stick with a few gigabytes free fills up fast at HD bitrates, so check free space in the device settings before recording a whole tournament, and consider a USB drive on boxes that accept one. Recording also depends on the stream itself: some channels record cleanly, others produce files that stop early, and a recording ties up a connection from your account while it runs, which matters on a one-device plan if someone else starts watching in another room. Catch-up, where the provider offers an archive, is reached by scrolling backwards in the guide on supported channels; not every channel carries an archive, and retention varies, so treat it as a bonus rather than a promise."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Remote Shortcuts Worth Learning"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate rewards anyone who learns a handful of remote habits. Long-pressing OK on a channel opens options such as favourites and recording. The menu button brings up audio and subtitle track choices during playback, which is where you switch commentary language on channels that carry more than one. Number keys, on remotes that have them, jump straight to a channel number once numbering is enabled in settings. The back button steps out one level at a time rather than dumping you to the home screen, which sounds trivial until you have used a player that behaves the other way. Parents should also find the parental control PIN in settings and lock adult categories before handing the remote to children; it takes a minute and it is the only lock that works when the guide is one button away."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When the Setup Goes Wrong"
+   },
+   {
+    "type": "p",
+    "text": "Login errors split into a short list of causes. An authorisation failure usually means a wrong username or password, an expired account, or too many devices already connected on the plan. A connection timeout points at the server address: wrong port, wrong protocol, or a typo in the domain. An empty channel list after a successful login sometimes means the playlist downloaded before the account was fully activated, and removing the playlist and adding it again clears it. A guide that stays blank while channels play is an EPG problem, handled by a manual guide update and an offset check. Work through those four in order and you will fix most evenings without reinstalling anything."
+   },
+   {
+    "type": "p",
+    "text": "Buffering deserves its own honest paragraph because it gets blamed on the player constantly. TiviMate cannot manufacture bandwidth. If a channel freezes, first try a different channel to see whether the problem follows you, then restart the router if the whole house feels slow, then test wired if you can. Lowering the stream quality is not a TiviMate switch in the way it is on Netflix; the channel you pick is the quality you get, so an SD version of the same channel, where one exists, is the practical fallback on a struggling line. Our own plans start at Basic $14.99 for one month and Premium $19.99, with Premium at $49.99 for three months and $99.99 for twelve, so the sensible order is to test your line and your box first and commit afterwards."
+   },
+   {
+    "type": "p",
+    "text": "That testing is exactly what the trial is for. Send a WhatsApp message to +212 604 034 330 saying: hello yeah-iptv-tv.com, I want to start my 24-hour free trial. Then run the full setup on the device you actually watch on, at the time of day you actually watch, with the channels you actually care about. Check the guide fills in, check your sports channel holds up during a busy match, check the favourites list survives a restart. TiviMate done properly is a calm, fast front end that gets out of the way, and twenty minutes of careful setup on day one is the difference between a box the whole house uses happily and one that gets unplugged by Friday."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is TiviMate available on iPhone, Samsung or LG TVs?",
+    "a": "No. TiviMate is an Android app for Fire TV, Android TV, Google TV and Android phones or tablets. There is no iOS version and no native Samsung Tizen or LG webOS version. Owners of those televisions either add a Fire TV stick or Android box, or use a different player built for their TV system."
+   },
+   {
+    "q": "Should I add Yeah IPTV to TiviMate with Xtream Codes or M3U?",
+    "a": "Choose Xtream Codes when you have a username, password and server address. It carries categories, logos, guide data and catch-up information more reliably, and playlist updates refresh without pasting a new link. M3U works as a fallback, though guide matching and series layout can be rougher."
+   },
+   {
+    "q": "Do I need TiviMate Premium for a basic setup?",
+    "a": "No. The free version plays live channels with one playlist and a working guide. Premium adds multiple playlists, scheduled recording, deeper favourites and group management, catch-up shortcuts and parental PIN controls. Many households start free and upgrade only when recording or a second playlist becomes necessary."
+   },
+   {
+    "q": "Why does TiviMate say authorisation failed when I log in?",
+    "a": "The usual causes are a mistyped username or password, an expired account, or too many devices already connected on your plan. Check capital letters, zeros versus the letter O, and trailing spaces first. A timeout error instead points at the server address, especially a missing port number."
+   },
+   {
+    "q": "Why is my TiviMate guide blank while channels play fine?",
+    "a": "Guide data can lag behind the first channel download, and some channels never match a guide source. Trigger a manual EPG update in settings, confirm the time zone offset against a programme you know, and give the first fill time to complete before changing anything else."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-subtitles",
+  "keyword": "yeah iptv subtitles",
+  "title": "Yeah IPTV Subtitles: How Captions Really Work",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Subtitles: Turn Them On Right",
+  "metaDescription": "Yeah IPTV subtitles explained honestly: how to turn captions on in TiviMate, Smarters and VLC, why some streams have none, and fixes for sync and size.",
+  "image": "/blog-yeah-42-yeah-iptv-subtitles.jpg",
+  "full": true,
+  "date": "2026-12-11",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV subtitles depend entirely on whether the stream carries a caption track. When one exists, TiviMate, Smarters and VLC can display it, resize it and adjust its timing. When a channel carries no track, no player setting can invent captions. Films and series usually carry tracks more consistently than live channels, so test your regular channels before committing.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV Subtitles: The Honest Starting Point"
+   },
+   {
+    "type": "p",
+    "text": "Yeah iptv subtitles live or die on one fact that no settings menu can change: the stream itself has to carry a subtitle track. When a channel or film includes one, your player can show it, resize it and shift its timing. When the stream carries nothing, there is no switch in TiviMate, Smarters or any other app that invents captions out of thin air. That sounds blunt, yet it is the single most useful thing to understand before an evening of menu-diving. Half of all subtitle complaints end the moment someone checks a second channel and finds captions waiting there, which proves the player was fine all along and the first stream simply had nothing to show."
+   },
+   {
+    "type": "p",
+    "text": "Subtitle tracks arrive in a few different forms. Broadcast channels often embed captions in the stream, sometimes in more than one language, and the player lists them as selectable tracks. Films and series in a VOD library may carry embedded tracks too, or the player may offer to fetch captions from an external source where that feature exists. A third category is burned-in text, where the words are part of the picture itself; those cannot be switched off, resized or moved, because as far as the player is concerned they are just pixels. Knowing which of the three you are looking at explains most surprises, from captions that refuse to disappear to a language menu that offers nothing at all."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Turning Subtitles On in TiviMate"
+   },
+   {
+    "type": "p",
+    "text": "In TiviMate, start the channel or film, then press the menu or OK button to bring up the playback controls and look for the subtitle or audio track option, usually shown as a speech bubble or listed in the on-screen menu. Selecting it shows every track the stream carries, with language labels where the provider supplied them. Pick the track you want and playback continues with captions on screen. If the list is empty or the option is greyed out, the stream has no selectable track, and backing out to try another channel is the correct move rather than a defeat. Labels can be vague, sometimes just Track 1 and Track 2, so switching between them for a few seconds each is the reliable way to identify languages."
+   },
+   {
+    "type": "p",
+    "text": "TiviMate also lets you set a preferred subtitle language in its settings, so that when a stream offers several tracks the app picks your language automatically instead of waiting for you each time. Appearance controls sit nearby: text size, colour, background opacity and position can all be adjusted, which matters on a bright living room screen where thin white text vanishes against a snowy football pitch. A dark background box behind the words looks less elegant and reads far better, especially for older eyes. Set your preference once, test it on a channel you know carries captions, such as a film channel or BBC One where available, and the setting will quietly do its job from then on."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Smarters, VLC and Smart TV Players"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters puts subtitle selection in the player controls during playback, typically behind an icon or a settings cog on the video screen, with the same rule applying: the menu only lists tracks the stream actually contains. On a computer, VLC handles subtitles thoroughly, through the Subtitle menu, where you can choose a track, add an external subtitle file for local media, and adjust timing with keyboard shortcuts. Samsung and LG television players vary by model and app, and their subtitle menus tend to be buried a level deeper, sometimes under audio options rather than anything labelled captions. The pattern to remember across all of them is identical: find the track list during playback, and judge the stream by whether that list has anything in it."
+   },
+   {
+    "type": "p",
+    "text": "Films and series deserve separate expectations from live channels. A film library entry often carries subtitle tracks in several languages because the file was prepared that way, while a live sports channel may carry none at all, since live commentary captions require a separate production effort that many broadcasters only provide on flagship channels. That is why the same household can watch a film with perfect captions at eight o'clock and find nothing on a live match at ten. Our [yeah iptv movies and series](/blog/yeah-iptv-movies-and-series) article explains how the VOD side is organised, and it is worth browsing there first if captions are essential to your viewing, because that is where tracks are most consistently present."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "Where subtitle tracks are chosen",
+      "Worth knowing"
+     ],
+     [
+      "TiviMate",
+      "Playback menu during the stream",
+      "Preferred language and appearance settings available"
+     ],
+     [
+      "IPTV Smarters",
+      "Player controls icon or cog on video screen",
+      "Menu only lists tracks the stream contains"
+     ],
+     [
+      "VLC (computer)",
+      "Subtitle menu in the menu bar",
+      "Can load external files and shift timing by keys"
+     ],
+     [
+      "Samsung / LG TV apps",
+      "Often under audio or playback options",
+      "Menus vary by model; burned-in text cannot be removed"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Size, Colour and Keeping Captions in Sync"
+   },
+   {
+    "type": "p",
+    "text": "Captions that arrive a second early or late are usually fixable. Players that support subtitle delay let you nudge timing forward or backwards in small steps, and a second or two of adjustment normally lands the words on the dialogue. Live channels are trickier: the caption track itself may lag behind the broadcast because it was produced against a slightly delayed feed, and no amount of nudging fully cures a track that drifts further apart over an hour. For films, where the track was timed against the exact file, sync problems are rare and the delay control settles them. If captions are wildly out on everything you play, suspect the player or device clock before blaming each individual stream."
+   },
+   {
+    "type": "p",
+    "text": "Readability tweaks repay five minutes of attention. Increase the text size until it is comfortable from your actual sofa distance, not from a metre away while setting it up. Turn on a semi-transparent dark background if your player offers one. Move the caption position up slightly if a news ticker or score bar sits at the bottom of the screen fighting for the same space, which happens constantly on sports and news channels. Families often discover that one person's perfect size is another person's distraction, and since most players keep a single profile, the household compromise usually lands on larger text with a background box, because the person who needs captions needs them every minute."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Play a channel or film you know carries captions before changing settings",
+     "Open the playback menu and check whether any subtitle tracks are listed at all",
+     "Try each listed track briefly when language labels are missing or vague",
+     "Set your preferred subtitle language in the player so it is chosen automatically",
+     "Adjust size, background and position from your normal viewing distance",
+     "Use the delay control in small steps when film captions run early or late",
+     "If the track list is empty, test another channel before reinstalling anything"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Why Some Channels Have No Subtitles at All"
+   },
+   {
+    "type": "p",
+    "text": "Live television is the patchiest area. Major broadcasters caption their flagship channels as a matter of routine, while smaller channels, regional feeds and many international channels in a large playlist may carry no caption track at all. Sports coverage adds another wrinkle: captions for live commentary exist on some big-event feeds and are absent on ordinary league coverage from the same broadcaster. Foreign-language channels sometimes carry subtitles in their home language only, which helps nobody hoping for English text under a Spanish film channel. None of this is a setting you missed. It is the state of the source feed, and the practical response is to learn which of your regular channels carry tracks and plan viewing around that knowledge."
+   },
+   {
+    "type": "p",
+    "text": "For households where captions are not a preference but a necessity, that learning process matters before committing to a long plan. A deaf or hard-of-hearing viewer, a partner watching in a second language, children reading along to improve literacy: each case depends on specific channels carrying usable text, night after night. Our [yeah iptv for families](/blog/yeah-iptv-for-families) piece looks at the wider family setup, and the caption question belongs on the same checklist as parental controls and kids' channels. Test the exact channels your family watches, at the times you watch them, because a track that exists on a film channel at noon tells you nothing about the evening news."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When Subtitles Keep Disappearing"
+   },
+   {
+    "type": "p",
+    "text": "Captions that vanish mid-programme usually have a mundane cause. Switching channels resets track selection in many players, so the new channel starts with subtitles off until your preferred-language setting reasserts itself or you pick the track again. A stream restart after buffering can do the same. Player updates occasionally reset appearance settings to defaults, which looks like captions shrinking or losing their background overnight. The fix in each case is to reselect the track, confirm your preferred language is still set, and check whether the problem follows one channel or every channel. A fault on one channel is that channel's feed; a fault everywhere points at the player, the device or the connection."
+   },
+   {
+    "type": "p",
+    "text": "If playback itself is unstable, with freezing or channels failing to start, subtitles are a symptom rather than the disease, and the steps in [yeah iptv not working](/blog/yeah-iptv-not-working) are the right order of attack: restart the player, test another channel, check the connection, refresh the playlist. Prices are worth stating plainly while you decide how to test all this: Basic starts at $14.99 for one month and Premium at $19.99, with Premium twelve months at $99.99. The cheaper route to certainty is the trial. Message +212 604 034 330 on WhatsApp with: hello yeah-iptv-tv.com, I want to start my 24-hour free trial. Then spend that day checking captions on your real channels, in your real player, from your real sofa."
+   },
+   {
+    "type": "p",
+    "text": "External subtitle files are worth a short detour because they cause a particular kind of false hope. On a computer, VLC can load a subtitle file you supply and lay it over a video, which works well for a film stored on your own drive. A live IPTV channel is a different animal: the timing of a downloaded file rarely matches a broadcast feed that started at an unknown offset, includes adverts in different places, or runs at a slightly different speed. People try it during a foreign film, watch the words drift further from the dialogue every minute, and conclude the player is broken. The player is doing exactly what it was asked. The file simply belongs to a different copy of the film, and no delay adjustment repairs a mismatch that grows scene by scene."
+   },
+   {
+    "type": "p",
+    "text": "Language learners get more from captions than almost anyone, provided they use them deliberately. Watching a series in Spanish with Spanish subtitles ties the written word to the spoken one, which is a genuinely effective way to build vocabulary, while English subtitles under Spanish audio mostly teach you to read English quickly. Dual subtitle displays, where two languages appear together, exist in some computer players and a few Android apps, though they are not a standard feature of the main IPTV players and should never be assumed. If language learning is the goal, test during the trial whether your target channels carry subtitles in the language itself, because a track labelled with the right language that turns out to be machine-translated nonsense will frustrate more than it teaches."
+   },
+   {
+    "type": "p",
+    "text": "A simple testing routine settles the caption question for any household in one evening. Pick the ten channels watched most often, open each one during a programme you would genuinely sit through, and note three things: whether a subtitle track exists, which languages it offers, and whether the timing holds up after fifteen minutes rather than fifteen seconds. Repeat the check on two or three films from the library. Write the results down instead of trusting memory, because the pattern is what matters: captions on films and flagship channels but not on sport is a workable household arrangement for many people, while captions missing on the one channel a hard-of-hearing parent watches every night is a deal-breaker no discount fixes."
+   },
+   {
+    "type": "p",
+    "text": "Set expectations that way and subtitles stop being a source of frustration. Where a track exists, modern players handle it well: a couple of button presses, a size you can read, timing you can nudge. Where no track exists, you will know within seconds by checking the track list, instead of losing an evening to settings that were never the problem. That quick test, repeated across the channels you love, tells you more about whether the service fits your household than any feature list, and it is exactly the sort of thing a free day of testing is for."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why does my player show no subtitle options on some channels?",
+    "a": "Because that stream carries no subtitle track. Players can only display tracks included in the channel or film file. Check the track list during playback, then test a film or a major channel known for captions. If those work, your player is fine and the first channel simply has nothing to show."
+   },
+   {
+    "q": "Can TiviMate or Smarters create subtitles automatically?",
+    "a": "No. Neither player generates captions from audio. They display tracks embedded in the stream, and some players can load external subtitle files for local media. If a live channel feed has no caption track, no setting in any player can invent one."
+   },
+   {
+    "q": "How do I make subtitles bigger and easier to read?",
+    "a": "Open the subtitle appearance settings in your player and increase text size, add a dark background box, and raise the position if a score bar or news ticker overlaps the words. Judge the result from your normal viewing distance rather than standing close to the screen."
+   },
+   {
+    "q": "Why are my subtitles out of sync with the dialogue?",
+    "a": "On films, use the player's subtitle delay control to nudge timing in small steps. On live channels the caption track may lag behind the broadcast feed itself, which can drift and cannot always be fully corrected. Wild sync errors on everything suggest a player or device issue instead."
+   },
+   {
+    "q": "Do films and series have subtitles more often than live channels?",
+    "a": "Generally yes. VOD files are often prepared with embedded tracks in several languages, while live channels depend on the broadcaster's caption production, which is strong on flagship channels and patchy elsewhere. Test your regular live channels specifically if captions are essential."
+   }
+  ]
  }
 ]
