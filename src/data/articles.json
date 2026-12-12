@@ -8208,5 +8208,430 @@
     "a": "Generally yes. VOD files are often prepared with embedded tracks in several languages, while live channels depend on the broadcaster's caption production, which is strong on flagship channels and patchy elsewhere. Test your regular live channels specifically if captions are essential."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-parental-controls",
+  "keyword": "yeah iptv parental controls",
+  "title": "Yeah IPTV Parental Controls: Lock Adult Categories With a PIN",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Parental Controls: PIN Guide",
+  "metaDescription": "Yeah IPTV parental controls explained: lock adult groups in TiviMate and Smarters, change the 0000 PIN, and add Fire TV or Google TV device locks at home.",
+  "image": "/blog-yeah-43-yeah-iptv-parental-controls.jpg",
+  "full": true,
+  "date": "2026-12-12",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV parental controls live in your player app and TV box, not in the subscription itself. In TiviMate you hide or lock adult groups behind a PIN, in IPTV Smarters Pro you lock live, movie and series categories, and on Fire TV or Google TV you add a device PIN or kids profile as a second layer. Change every default code first, lock the settings screen too, then test it with the remote before the children do.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The lock lives in the player, not the subscription"
+   },
+   {
+    "type": "p",
+    "text": "Here is the part parents usually get wrong. The subscription sends the channels. It does not decide who in your house is allowed to tap on them. That job belongs to the app on the TV and, one layer deeper, to the TV box itself. A playlist can carry thousands of categories, from BBC One and ESPN to late-night adult sections, and every player treats those categories differently. So a PIN set in one app does nothing in another app on the same television. Install a second player for yourself and the kids can simply open that one instead."
+   },
+   {
+    "type": "p",
+    "text": "That sounds like a flaw. In practice it is manageable, as long as you lock the right layers in the right order. Lock the categories inside the player your family actually uses. Then lock the settings screen so a curious ten-year-old cannot undo your work in thirty seconds. Then, if the box allows it, add a device-level control so new apps and purchases need your approval too. Three small locks beat one big promise."
+   },
+   {
+    "type": "p",
+    "text": "One honest limit before the steps. Channel lists do not carry a tidy age rating for every single stream the way a film database does. A category labelled for adults is easy to hide. A general entertainment channel showing a violent film at 9pm is not something any PIN can predict. Parental controls reduce accidents and casual browsing. They do not turn live television into a sealed kids-only service, and anyone who tells you otherwise is selling something."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Setting up yeah iptv parental controls in TiviMate"
+   },
+   {
+    "type": "p",
+    "text": "TiviMate is the player most Android TV and Fire TV households end up with, partly because its guide feels like a proper cable box. Its parental options are buried a little, but they are better than most. Open TiviMate, go to Settings, then Parental controls. Turn the feature on and choose a PIN you will actually remember. Four digits is the format the app expects, so pick something that is not your house number and definitely not 1234."
+   },
+   {
+    "type": "p",
+    "text": "Once the PIN exists, you get the choices that matter. You can lock whole groups, hide groups from the channel list entirely, and lock the settings area itself. Hiding is stronger than locking for adult categories, because a hidden group does not sit on screen inviting questions. A locked group still shows its name, then asks for the PIN when someone opens it. For a living-room TV, hiding adult sections and locking anything borderline is the combination most parents settle on."
+   },
+   {
+    "type": "p",
+    "text": "There is also a per-channel option. Highlight a channel in the list, long-press the select button on the remote, and look for the lock option in the menu that appears. That is handy for the odd channel that sits in a general category but shows content you would rather gate. It is slow work if you try to do fifty channels one by one, though. Start with groups. Pick off individual channels only where you have a specific reason."
+   },
+   {
+    "type": "p",
+    "text": "Do not skip the settings lock. Without it, anyone who can navigate a menu can walk into Settings, switch parental controls off, and be done before you have finished making tea. With settings locked, changing the PIN, editing playlists or removing a lock all demand the code first. If you are still setting the app up from scratch, our walkthrough on [getting TiviMate configured properly](/blog/yeah-iptv-tivimate-setup) covers the playlist and guide steps that come before any of this."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Locking categories in IPTV Smarters Pro"
+   },
+   {
+    "type": "p",
+    "text": "Smarters Pro takes a more visible approach. On the home screen there is a Parental Control option, usually shown with a padlock icon. Tap it, enter the PIN, and you can choose which live TV, movie and series categories are restricted. The categories you select then ask for the code before they open, while everything else stays one tap away. For families who find TiviMate's menus fiddly, this screen is easier to explain to a partner or a grandparent."
+   },
+   {
+    "type": "p",
+    "text": "Now the warning that catches people out. Smarters installs have historically shipped with a default PIN of 0000, and plenty of households never change it. A default code printed in every help forum on the internet is not a lock, it is a decoration. Change it the first time you open the parental screen, before you tick a single category. The same goes for any player that arrives with a factory code. Assume your teenager can search the web faster than you can."
+   },
+   {
+    "type": "p",
+    "text": "Movies and series deserve the same attention as live channels. Parents often lock the adult live section, then leave an on-demand library full of 18-rated films sitting wide open on the next tab. In Smarters, work through all three lists: live, movies and series. It takes five minutes. It is also the difference between a control that looks set up and one that actually is."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Add the device layer on Fire TV and Google TV"
+   },
+   {
+    "type": "p",
+    "text": "The player lock only guards that player. The device layer guards the box. On a Fire TV Stick, go to Settings, then Preferences, then Parental Controls, and turn them on. From there you can require a PIN for purchases, restrict app launches, and limit content by rating where Amazon's own catalogue is concerned. The rating limits will not neatly govern a third-party IPTV app, but the app-launch PIN will. If the IPTV app itself needs your code to open, the category locks inside become a second line rather than the only one."
+   },
+   {
+    "type": "p",
+    "text": "Google TV handles families differently. Rather than one PIN for everything, it offers a kids profile with its own home screen, approved apps and watch limits. Set the children up with that profile and keep your profile behind its own lock where the device supports it. A child who never sees your profile's apps rarely goes hunting for them. On a shared [smart TV in the main room](/blog/yeah-iptv-on-smart-tv), that separation is often calmer than a PIN prompt every twenty minutes."
+   },
+   {
+    "type": "p",
+    "text": "Whichever box you own, check who can install new apps. A fresh player downloaded from an app store arrives with no locks at all, and it takes a determined child about four minutes to find one. Restricting installs and purchases at device level closes that side door. It also stops the accidental rental of a film nobody meant to buy, which is its own quiet win."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Layer",
+      "Where you set it",
+      "What it blocks",
+      "Watch out for"
+     ],
+     [
+      "Player groups",
+      "TiviMate Settings, Parental controls",
+      "Adult or borderline channel groups",
+      "Hidden groups are stronger than locked ones"
+     ],
+     [
+      "Player categories",
+      "Smarters Pro padlock screen",
+      "Live, movie and series categories",
+      "Default PIN 0000 must be changed"
+     ],
+     [
+      "Settings lock",
+      "Inside the same parental menu",
+      "Turning the controls off again",
+      "Skipping this makes the rest pointless"
+     ],
+     [
+      "Device PIN",
+      "Fire TV Settings, Preferences",
+      "App launches and purchases",
+      "Ratings may not cover third-party apps"
+     ],
+     [
+      "Kids profile",
+      "Google TV profile settings",
+      "Apps and home screen a child sees",
+      "Your own profile still needs a lock"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Build a kids' favourites group instead of only blocking"
+   },
+   {
+    "type": "p",
+    "text": "Blocking is half the job. The other half is giving children a short list that is theirs. Make a favourites group with Cartoon Network, CBBC, Nickelodeon, Disney Channel and whatever sports channel your family watches together. Put that group at the top of the guide. When the good stuff is two taps away, nobody scrolls through hundreds of categories looking for something to watch, and the locked sections stop being the interesting forbidden thing on the menu."
+   },
+   {
+    "type": "p",
+    "text": "This is where a household setup either works or quietly falls apart. If finding a cartoon means wading past news, foreign-language bundles and adult thumbnails, the controls will be tested daily. A tidy favourites group, a hidden adult section and a settings lock is a boring combination. Boring is exactly what you want. Our broader look at [running one subscription for the whole household](/blog/yeah-iptv-for-families) goes into device counts and profiles if you are planning screens in more than one room."
+   },
+   {
+    "type": "p",
+    "text": "Grandparents and babysitters are the test nobody plans for. A control that only you understand will be bypassed by handing over the PIN, and a PIN handed over three times is no longer a PIN. Give sitters the kids' favourites group and a simple rule: if it asks for a code, it is not for tonight. That sentence, said once, prevents most awkward phone calls. It also means the children hear the boundary from another adult, which somehow makes it more real than hearing it from you for the fortieth time."
+   },
+   {
+    "type": "p",
+    "text": "Bedroom screens need a separate decision. A tablet in a child's room with the full playlist and no locks undoes everything the living-room TV does properly. Either that device gets the same treatment, player locks and a kids profile where the system offers one, or it does not get the IPTV app at all. Plenty of families keep the subscription on the main televisions and leave bedroom tablets to the children's own streaming apps. There is no rule that every screen in the house must carry every channel."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What to check after an app update"
+   },
+   {
+    "type": "p",
+    "text": "Player updates occasionally move menus or reset preferences, and a lock you set in spring deserves a quick check by winter. After a major TiviMate or Smarters update, open a locked category and confirm it still asks for the PIN. Confirm the hidden groups are still hidden. Two minutes, twice a year. The same applies after you add a new playlist or a second subscription, because fresh categories can arrive ungated even when the old ones stayed gated."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Forgotten PINs, and testing the lock properly"
+   },
+   {
+    "type": "p",
+    "text": "Write the PIN down somewhere that is not a sticky note on the television. A password manager entry takes a minute and saves real grief, because forgotten player PINs are not recovered with a friendly reset email. In most players the honest fix is clearing the app's data or reinstalling it, which wipes your playlist, favourites and guide settings along with the lock. You then set everything up again from the beginning. It works. It is also an evening you did not plan to spend."
+   },
+   {
+    "type": "p",
+    "text": "Before you declare the job done, test it the way a child would. Hand yourself the remote with no shortcuts. Try opening a locked category. Try opening Settings. Try the other player on the box, if there is one. Try the movies tab, not just live TV. Check what happens after the TV has been off overnight, because some boxes return to the last channel watched, and you do not want last night's film greeting a seven-year-old at breakfast."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Change every default PIN, especially 0000 in Smarters, before locking anything",
+     "Hide adult groups in TiviMate rather than leaving their names on screen",
+     "Lock the settings screen so the controls cannot be switched off casually",
+     "Work through live, movie and series categories, not live channels alone",
+     "Add a Fire TV device PIN or a Google TV kids profile as a second layer",
+     "Build a short kids' favourites group and put it at the top of the guide",
+     "Store the PIN in a password manager, then test the lock with the remote"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If you want to check how the categories look on your own screen before committing, the 24-hour trial is the sensible route. Message us on WhatsApp at +212 604 034 330 with \"hello yeah-iptv-tv.com, I want to start my 24-hour free trial.\" and set the locks up during the trial day, while the stakes are low. Premium is $19.99 for a month, $49.99 for three months, $79.99 for six or $99.99 for a year if you decide to stay, and the controls you configure in the player carry over because they live on your device, not on the account."
+   },
+   {
+    "type": "p",
+    "text": "None of this needs to be perfect to be worthwhile. A hidden adult section, a changed PIN and a locked settings page will stop nearly every accidental encounter, which is what most parents actually worry about. The determined teenager with a phone is a different conversation, and no television setting was ever going to win that one on its own."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Yeah IPTV subscription itself block adult channels?",
+    "a": "No. The subscription delivers the full channel list, and the blocking happens in your player app and on your TV box. That is why the same subscription can be wide open in one app and tightly locked in another. Set the controls in the player your family uses, then add the device layer for backup."
+   },
+   {
+    "q": "What is the default parental PIN in IPTV Smarters Pro?",
+    "a": "Smarters installs have commonly used 0000 as the factory PIN. Treat that as public knowledge and change it immediately, before you lock any categories. A lock with a default code stops nobody who can type four zeros, which is every child old enough to hold a remote."
+   },
+   {
+    "q": "Should I hide adult groups or just lock them in TiviMate?",
+    "a": "Hiding is usually better for adult sections because the group name never appears on screen to prompt questions. Locking suits borderline categories you still want reachable with the PIN, such as film channels that show stronger content late at night. Many families hide the adult groups and lock the rest."
+   },
+   {
+    "q": "What happens if I forget the parental control PIN?",
+    "a": "There is rarely a reset link. The usual fix is clearing the app's data or reinstalling the player, which also removes your playlist, favourites and guide setup. You can rebuild it, but it takes time, so store the PIN in a password manager when you create it."
+   },
+   {
+    "q": "Can parental controls guarantee my child never sees unsuitable content?",
+    "a": "No honest setup can promise that. Live channels do not all carry reliable age ratings, and a general channel can show a violent film in the evening. Controls hide adult categories, gate settings and stop casual browsing, which covers most accidents, but supervision still matters."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-internet-speed",
+  "keyword": "yeah iptv internet speed",
+  "title": "Yeah IPTV Internet Speed: How Many Mbps You Actually Need",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Internet Speed: Mbps Needed",
+  "metaDescription": "Yeah IPTV internet speed guide: Mbps for SD, HD, Full HD and 4K, household maths for several screens, and why stability beats headline broadband speed.",
+  "image": "/blog-yeah-44-yeah-iptv-internet-speed.jpg",
+  "full": true,
+  "date": "2026-12-12",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Yeah IPTV internet speed needs are modest for one screen and serious for a busy house. Plan on roughly 5 Mbps for SD, 8 to 10 for HD, 10 to 15 for Full HD and 25 Mbps or more for a single 4K stream, then add up every screen watching at once and leave headroom. Stability at the TV in the evening matters more than the headline figure on your broadband bill.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Speed is a planning figure, not a promise"
+   },
+   {
+    "type": "p",
+    "text": "Ask five people how fast IPTV needs to be and you will get five numbers, usually delivered with great confidence. The truth is less tidy. A stream's appetite depends on its bitrate, and bitrates vary by channel, by broadcaster and by what is happening on screen. A talking head on a news channel sips data. A football match in the rain, with twenty-two players moving and confetti in the air, gulps it. So treat every figure here as a planning number with headroom built in, not a guarantee stamped on your line."
+   },
+   {
+    "type": "p",
+    "text": "The other trap is testing the wrong thing. Your broadband package might say 100 Mbps on the bill, your phone might show 90 Mbps next to the router, and the TV in the back bedroom might still struggle at 8pm. What matters is the speed and stability at the device, at the hour you actually watch. Everything else is marketing."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "How much yeah iptv internet speed each picture quality needs"
+   },
+   {
+    "type": "p",
+    "text": "Start with standard definition. An SD stream is comfortable around 5 Mbps, and older channels in that format are forgiving of weak Wi-Fi. They look soft on a big screen, which is the trade, but they rarely stutter. If a relative's house has elderly broadband and a small kitchen TV, SD is often the pragmatic choice rather than a daily fight with buffering."
+   },
+   {
+    "type": "p",
+    "text": "HD at 720p sits around 8 to 10 Mbps per stream. That covers a lot of everyday viewing: news, documentaries, plenty of entertainment channels. Full HD at 1080p, the format most people mean when they say a channel looks sharp, wants roughly 10 to 15 Mbps to stay smooth through fast scenes. A Premier League match on a 1080p feed is exactly the sort of picture that exposes a connection running with no spare room."
+   },
+   {
+    "type": "p",
+    "text": "4K is where households get caught. Plan on 25 Mbps or more for a single 4K stream, and give it that figure as a floor rather than a ceiling. Some 4K feeds run leaner, some sports and film channels run heavier, and the moment the picture starts breaking into blocks during a big match, nobody in the room cares that the average was fine. Headroom is the whole point. A line that only just meets the number on paper will disappoint you at the worst moment."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Picture quality",
+      "Planning speed per stream",
+      "Typical use",
+      "Notes"
+     ],
+     [
+      "SD",
+      "Around 5 Mbps",
+      "Older channels, small TVs",
+      "Forgiving of weak Wi-Fi"
+     ],
+     [
+      "HD 720p",
+      "8 to 10 Mbps",
+      "News, documentaries, everyday TV",
+      "Fine for most casual viewing"
+     ],
+     [
+      "Full HD 1080p",
+      "10 to 15 Mbps",
+      "Sport and films on a main TV",
+      "Fast scenes need the top of the range"
+     ],
+     [
+      "4K",
+      "25 Mbps or more",
+      "Big matches, films, large screens",
+      "Treat 25 as a floor, not a target"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Household maths: streams add up fast"
+   },
+   {
+    "type": "p",
+    "text": "One stream is easy. Households rarely run one stream. Picture a Saturday: the main TV showing football in Full HD, a teenager watching a series in 1080p upstairs, someone on a video call, and a games console quietly downloading a 40 GB update in the background. The two streams alone want somewhere between 20 and 30 Mbps of steady throughput, before the call and the download take their share. A 50 Mbps line handles that. A 25 Mbps line is already negotiating."
+   },
+   {
+    "type": "p",
+    "text": "Do the sum for your own house honestly. Count the screens that genuinely run at the same time on a busy evening, multiply by the planning figure for the quality each one uses, then add a margin of a third or so for everything else the house is doing. If the total sits comfortably under what your line delivers at the TV, you are fine. If it sits right on the edge, evening congestion will find you out. Multi-screen homes should also check the device count on their plan, which we cover in the guide to [running several screens on one subscription](/blog/yeah-iptv-multi-device)."
+   },
+   {
+    "type": "p",
+    "text": "Data use follows the same maths. As a rough guide, an hour of Full HD viewing can use somewhere in the region of 3 to 5 GB, and an hour of 4K can use roughly double that or more, depending on bitrate. On an unlimited home connection that is background noise. On a capped plan or a mobile hotspot, it is the difference between a month that lasts and one that runs dry in the third week. Heavy 4K households on capped data should do that multiplication before blaming the service."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Stability beats headline speed"
+   },
+   {
+    "type": "p",
+    "text": "A fast line that wobbles will buffer more than a slower line that holds steady. Streaming players keep a small buffer of video ahead of what you are watching, and they refill it constantly. If your connection delivers bursts with gaps between them, the buffer drains during the gaps and the picture freezes, even though a speed test averaged out beautifully. Jitter, the variation in how long packets take to arrive, is the quiet culprit in a lot of homes."
+   },
+   {
+    "type": "p",
+    "text": "This is why two houses on identical packages get different results. One has the router in the hallway and the TV wired in. The other has the router behind a sofa, two brick walls and a fish tank between it and the streaming stick, plus a neighbour's network shouting on the same Wi-Fi channel. Same bill, same headline speed, completely different evenings. When people say the service buffers every night at nine, the local network is the first place to look, and our [buffering troubleshooting steps](/blog/yeah-iptv-buffering-fix) work through those checks in order."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Wi-Fi versus Ethernet, and where the router sits"
+   },
+   {
+    "type": "p",
+    "text": "If you can run a cable, run a cable. Ethernet removes the most common source of wobble in one move, and even an older wired connection is steadier than good Wi-Fi through walls. A streaming box or smart TV with an Ethernet port, plugged straight into the router or a switch, is the setup that generates the fewest support messages. It is not glamorous. It just works while everyone else is rebooting things."
+   },
+   {
+    "type": "p",
+    "text": "Where cabling is impossible, placement does heavy lifting. Routers belong out in the open, roughly central, off the floor, away from thick masonry and metal. The 5 GHz Wi-Fi band is faster over short distances, while 2.4 GHz reaches further but is slower and more crowded. A TV two rooms away may honestly do better on the slower band that actually reaches it. Mesh systems help in larger houses, but a mesh node placed where the signal is already weak only repeats a weak signal with confidence."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Test at the device, in the evening"
+   },
+   {
+    "type": "p",
+    "text": "Run your speed test on the device you watch on, or as close to it as you can, and run it at the time you normally watch. A test at 10am on a phone beside the router tells you almost nothing about a film at 9pm in the bedroom. Many TVs and streaming sticks have a speed test app, or a browser that can open one. Note the result, then note it again on a second evening. One reading is an anecdote. Two or three start to look like evidence."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Test on the TV or streaming stick itself, not a phone beside the router",
+     "Test in the evening, when the household and the street are busiest",
+     "Compare the result with the planning figure for the quality you watch",
+     "Check whether other screens and downloads were running during the test",
+     "Try Ethernet for one evening and see whether the freezing stops",
+     "Move the router into the open before spending money on a faster package"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Router age and the box nobody restarts"
+   },
+   {
+    "type": "p",
+    "text": "Old routers are the other silent problem. A router supplied six years ago may still light up and pass a basic speed test while struggling with several modern streams, video calls and a house full of phones. If yours predates the current generation of Wi-Fi, ask your provider about a replacement before paying for a faster package. Providers often swap ageing hardware free for customers who ask, and a newer router in a better spot can do more than an upgrade that doubles the headline number into the same tired box."
+   },
+   {
+    "type": "p",
+    "text": "Restarting sounds too simple to mention, so naturally it fixes a surprising share of cases. Routers and streaming sticks that run for months accumulate glitches. A proper restart, power off for thirty seconds rather than a quick standby tap, clears a lot of odd behaviour. If freezing appears suddenly on a setup that ran cleanly for weeks, restart the router and the streaming device before changing anything else. It costs two minutes and it rules out the dumbest explanation first, which is good troubleshooting order."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Upload speed, VPNs and other quiet factors"
+   },
+   {
+    "type": "p",
+    "text": "Download speed gets all the attention, yet a household uploading constantly can still disturb viewing. Cloud backups, security cameras and someone sending large files all compete on the same connection, and on cheaper packages the upload side is narrow. If buffering lines up with a backup schedule or a camera uploading clips, you have found a suspect that no download upgrade alone would have cleared. Scheduling big uploads overnight is an old trick that still earns its keep."
+   },
+   {
+    "type": "p",
+    "text": "A VPN adds another variable. Routing your stream through a distant server can cut effective speed and add wobble, especially on free tiers with crowded servers. If the picture freezes with the VPN on and runs cleanly with it off, the maths is not mysterious. Choose a nearby server, or accept the trade you are making. Either way, test both states before concluding the service or the line is at fault."
+   },
+   {
+    "type": "p",
+    "text": "Keep a short note of what you find. The evening speed at the TV, whether the cable helped, which band the stick connected to, and what else was running at the time. That little record turns guesswork into a pattern within a week, and if you ever message support about freezing, those details get you a useful answer far faster than saying the internet feels slow. Screenshots of a speed test taken beside the router at noon help nobody. A reading from the bedroom TV at half past eight, with the football on and two other screens running, tells the real story of your house."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When speed is not the problem at all"
+   },
+   {
+    "type": "p",
+    "text": "Not every fault is a bandwidth fault, and chasing a faster package will not fix the others. If one channel is down while everything around it plays, that points at the channel feed, not your line. If the guide shows no programme information, that is an EPG issue, and no amount of Mbps fills in missing listings. If the app rejects your login, the problem is credentials or an expired account, and it would fail on a gigabit line just as happily."
+   },
+   {
+    "type": "p",
+    "text": "The pattern tells you where to look. Everything buffering at the same hour every night suggests congestion or Wi-Fi. One category misbehaving suggests the source. Sound drifting from picture suggests the player or the device struggling to decode. Our checklist for [when the service will not play at all](/blog/yeah-iptv-not-working) separates those cases, because treating a login error as a speed problem wastes an evening and possibly a broadband upgrade you never needed."
+   },
+   {
+    "type": "p",
+    "text": "The cheapest honest test is the trial day. Use the 24 hours on your real connection, on your real TV, at your real viewing hour, including a 4K channel if that is what you care about. Message WhatsApp +212 604 034 330 with \"hello yeah-iptv-tv.com, I want to start my 24-hour free trial.\" and watch the way you actually watch. If it holds up, Premium at $19.99 a month, $49.99 for three months, $79.99 for six or $99.99 for a year is an easy decision, and Basic at $14.99, $24.99, $39.99 or $59.99 covers lighter viewing. If it stutters, you have learned something about your network for free, which is more than a speed test beside the router ever told you."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is 25 Mbps enough for Yeah IPTV?",
+    "a": "For one Full HD stream, comfortably. For one 4K stream, 25 Mbps is the floor rather than a safe target, and it leaves nothing for anyone else in the house. If two people watch at once, or the TV is on weak Wi-Fi, plan for more headroom or wire the main screen."
+   },
+   {
+    "q": "Why does it buffer in the evening but not in the morning?",
+    "a": "Evenings are when your household, and often your street, all come online at once. Other screens, calls and downloads compete for the same line, and Wi-Fi channels get crowded. Test at the TV during your normal viewing hour to see the speed you actually get then."
+   },
+   {
+    "q": "Does a faster broadband package always fix buffering?",
+    "a": "No. If the problem is Wi-Fi placement, jitter or a router behind two walls, a faster package delivers more speed to the same weak spot. Ethernet or better router placement often fixes freezing that an upgrade would not touch. Rule out the local network first."
+   },
+   {
+    "q": "How much data does an evening of IPTV use?",
+    "a": "Roughly, Full HD can use around 3 to 5 GB per hour and 4K roughly double that or more, depending on the channel's bitrate. On unlimited broadband it hardly matters. On a capped plan or hotspot, a few hours of 4K every night adds up quickly."
+   },
+   {
+    "q": "One channel keeps freezing while others play fine. Is that my speed?",
+    "a": "Probably not. If neighbouring channels play smoothly at the same quality, your connection is coping, and the fault likely sits with that channel's feed. Speed problems tend to hit everything at once, especially at busy hours, rather than picking on a single channel."
+   }
+  ]
  }
 ]
