@@ -8633,5 +8633,437 @@
     "a": "Probably not. If neighbouring channels play smoothly at the same quality, your connection is coping, and the fault likely sits with that channel's feed. Speed problems tend to hit everything at once, especially at busy hours, rather than picking on a single channel."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-smarters-pro-setup",
+  "keyword": "yeah iptv smarters pro setup",
+  "title": "Yeah IPTV Smarters Pro Setup: Xtream Codes, EPG and Login Fixes",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Smarters Pro Setup: Full Guide",
+  "metaDescription": "Yeah IPTV Smarters Pro setup step by step: Xtream Codes or M3U login, EPG fixes, favourites and the login errors that stop most people on day one at home.",
+  "image": "/blog-yeah-45-yeah-iptv-smarters-pro-setup.jpg",
+  "full": true,
+  "date": "2026-12-13",
+  "source": "yeah-iptv-tv.com",
+  "quick": "A yeah iptv smarters pro setup takes about five minutes once you pick the right login door. Choose Xtream Codes over M3U so the guide, categories and series grouping come with it, type the server address with its port exactly as sent, and watch for trailing spaces and autocapitalised usernames. If the login fails, check credentials first, expiry second and the connection limit third. An empty guide usually means the profile was built from an M3U link, which carries no guide data at all.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Smarters is a player, and that changes what you should expect"
+   },
+   {
+    "type": "p",
+    "text": "Plenty of people install IPTV Smarters Pro, open it, see a login screen and assume something is broken. Nothing is. Smarters ships with no channels, no movies and no guide data of its own. It is a shell: a tidy front end with live TV, movies and series sections, a programme guide, favourites and a built-in player. Your Yeah IPTV subscription supplies everything that fills those sections. Until you hand the app your login details, it has literally nothing to show you, which is why the first screen asks for credentials instead of offering a channel list."
+   },
+   {
+    "type": "p",
+    "text": "That distinction matters for troubleshooting later. If a channel buffers, the app is rarely the culprit. If the guide is empty, the login method you chose probably is. If the whole app refuses to sign in, the details you typed are wrong, expired or already in use somewhere else. Keep those three buckets in mind and most Smarters problems sort themselves quickly. One more honest note before the steps: Smarters exists in several builds, the menus move around between versions, and the iPhone and iPad version is listed under a slightly different name in the App Store. The screens described here follow the common Android and Fire TV layout. If a label on your device differs by a word or two, you are still in the right place."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV Smarters Pro setup starts with one decision"
+   },
+   {
+    "type": "p",
+    "text": "On the login screen Smarters offers two doors: Xtream Codes API and Load Your Playlist or File/URL, which is the M3U route. They look like equal options. They are not. Xtream Codes is a conversation between the app and the server, so the app can ask for categories, guide data, series episodes grouped by season and account information. An M3U link is a flat text file listing stream addresses. The app reads it once and knows nothing beyond what is written in that file. For a subscription with live channels plus movies and series, Xtream Codes is almost always the better door."
+   },
+   {
+    "type": "p",
+    "text": "People still pick M3U, usually because the link is what they were sent, or because a tutorial told them to. Sometimes that is fine. A basic channel-only list works perfectly well as M3U. But if you then wonder where the programme guide went, or why series episodes arrive as one giant alphabetical pile, the login method is the answer. The table below lays out exactly what each route keeps and what it gives up, so you can choose once instead of reinstalling later."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Feature",
+      "Xtream Codes login",
+      "M3U playlist login"
+     ],
+     [
+      "Programme guide (EPG)",
+      "Loaded automatically from the server",
+      "Usually missing or patchy; needs a separate guide source"
+     ],
+     [
+      "Movies and series",
+      "Separate sections, series grouped by season and episode",
+      "Mixed into one long list, episodes often ungrouped"
+     ],
+     [
+      "Categories",
+      "Live, movie and series categories stay organised",
+      "Depends on how the file was built; often messy"
+     ],
+     [
+      "Catch-up / archive",
+      "Available where the subscription includes it",
+      "Generally not available"
+     ],
+     [
+      "Refreshing new content",
+      "App re-checks the server and picks up additions",
+      "You reload the playlist manually to see changes"
+     ],
+     [
+      "Account details",
+      "Expiry date and connection info shown in the app",
+      "Not shown; the file carries no account data"
+     ],
+     [
+      "Best for",
+      "Most Yeah IPTV subscriptions, especially with VOD",
+      "Simple channel lists, or players with no Xtream option"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If you want the deeper explanation of what the server is doing behind that login, our piece on [how Xtream Codes logins work](/blog/yeah-iptv-xtream-codes) goes through it properly. The short version for setup purposes: if you were given a server address, a username and a password, use Xtream Codes. If you were given one long link ending in parameters, that is an M3U link, and the section further down shows how to pull the three login pieces out of it. Either way, do not create both logins in the same app and flip between them. Pick one, get it working, then leave it alone."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Typing the login without tripping over the small stuff"
+   },
+   {
+    "type": "p",
+    "text": "Most failed Smarters logins are typing accidents, not account problems. A television remote is a miserable keyboard, and the fields do not forgive. Work through this checklist slowly, ideally with the details open on your phone beside you rather than memorised."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Any name: this is just a label for the profile, such as Yeah IPTV. It can be anything you like and has no effect on signing in.",
+     "Username and password: copy them character for character. Watch for the letter O versus zero, and lowercase L versus the number 1.",
+     "Server address: paste or type the full address exactly as sent, including the port number after the colon. Dropping the port is the single most common setup mistake.",
+     "http or https: use whichever your details show. Changing http to https because it looks more modern will break the login if the server expects the other one.",
+     "No trailing space: a space copied at the end of the username or password counts as a wrong character, and the app will not warn you.",
+     "Autocapitalisation: some keyboards helpfully capitalise the first letter of the username. Passwords are case-sensitive, so check before you press login."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A phone keyboard helps more than people expect. Many Android TV boxes and Fire TV devices accept a companion remote app, and typing a long password with thumbs beats hunting letters with a directional pad. If your details arrived on WhatsApp, keep that message open and compare each field against it before submitting. Thirty seconds of checking here saves the twenty minutes of guessing that usually follows a failed login."
+   },
+   {
+    "type": "p",
+    "text": "Once the details go in, Smarters downloads your categories. On a big subscription that first load can take a little while, and the movies and series sections may populate after live TV appears. Give it a moment on a decent connection before deciding something has gone wrong. If live channels play but the guide looks bare, that is a separate fix covered below, not a reason to delete the profile and start again."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Only got an M3U link? The three login pieces are inside it"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes the details you receive are a single long link rather than three separate fields. It typically looks like a server address followed by get.php and a string of parameters: username equals something, password equals something, then type and output settings. That link is an [M3U playlist address](/blog/yeah-iptv-m3u-playlist), and the good news is your Xtream Codes details are sitting inside it in plain sight. The server address is everything before the question mark, port included. The username is the value after username= and before the next ampersand. The password is the value after password=, again up to the next ampersand."
+   },
+   {
+    "type": "p",
+    "text": "So a link shaped like http://server-address:port/get.php?username=YOURNAME&password=YOURPASS&type=m3u_plus&output=ts breaks down into server http://server-address:port, username YOURNAME and password YOURPASS. Those are placeholders, obviously; use your own values from your own link. Feed the three pieces into the Xtream Codes login and you get the organised categories, guide and series grouping that the raw M3U route would have denied you. Keep the original link somewhere safe too. It is effectively your password written out in full, so treat it like one and do not post it in forums or group chats asking for help."
+   },
+   {
+    "type": "p",
+    "text": "The reverse also works, for what it is worth. Players that only accept M3U can be fed a link built from your server, username and password in that same get.php shape. You are unlikely to need that with Smarters, since it speaks Xtream Codes natively, but it explains why the same subscription can be loaded into almost any player on the market. The account is the account. The app is just the window you look through."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Failed to authorize: check in this order, not at random"
+   },
+   {
+    "type": "p",
+    "text": "When Smarters rejects a login it tends to say some version of failed to authorize, check your details. That message covers several different problems, and people waste evenings fixing the wrong one. Work in this order. First, the credentials themselves: retype the password rather than trusting what is on screen, confirm the port is present in the server address, and make sure no trailing space crept in. In our experience this bucket accounts for the large majority of failures, especially on the first attempt with a remote control keyboard."
+   },
+   {
+    "type": "p",
+    "text": "Second, expiry. Subscriptions end, trial accounts end faster, and an expired account produces the same blunt error as a wrong password. If your login worked yesterday and fails today with nothing changed at your end, expiry moves to the top of the list. Third, the connection limit. Every plan allows a set number of simultaneous connections, and if the account is already streaming on that many devices, the next login gets refused. A box in another room left playing, or an old phone you tested on and forgot, can quietly hold the slot. Close the app fully on the other devices, wait a short while, then try again."
+   },
+   {
+    "type": "p",
+    "text": "What not to do: do not keep hammering the login button with slight variations, and do not delete and reinstall the app as a first resort. Reinstalling changes nothing about credentials, expiry or connection limits, and it wipes your favourites for good measure. If the three checks above all pass and the error persists, send a screenshot of the login screen, with the password hidden, to support on WhatsApp at +212 604 034 330. Seeing the exact server address format usually reveals the problem faster than a paragraph of description."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Guide empty, guide wrong, guide showing yesterday"
+   },
+   {
+    "type": "p",
+    "text": "The electronic programme guide is where Smarters setups most often look half-finished. Channels play fine, but the guide grid is blank, or every programme appears shifted by an hour or two. Start with patience and the refresh button. On first login the guide data downloads in the background, and a large channel list means a large guide file. Open the live TV section, let it sit, then use the EPG refresh option in settings if your build has one. Restarting the app after the first load also helps more often than it should."
+   },
+   {
+    "type": "p",
+    "text": "If programmes are present but times are off, check the device clock before touching anything else. Smarters reads the box's own time, so a Fire TV or Android box set to the wrong time zone, or with automatic date and time switched off, will shift the whole grid. Set the device to automatic time, confirm the time zone matches where you live, then refresh the guide. Still shifted by a fixed amount on every channel? Some builds include an EPG time offset setting. Adjust it in whole hours, refresh, and check a channel whose schedule you know, such as a news channel on the hour."
+   },
+   {
+    "type": "p",
+    "text": "The stubborn case is a guide that never fills at all. Nine times out of ten that profile was created with the M3U login, which carries no guide data with it. No refresh fixes that; the information simply is not there. The cure is to add a new profile using Xtream Codes, as described earlier, and delete the M3U one once the new profile works. If you want more depth on guide sources and offsets, we covered that in the EPG guide walkthrough on this site. Favourites, by the way, do not transfer between profiles, so rebuild them after switching rather than wondering where they went."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Favourites, categories and the player settings worth touching"
+   },
+   {
+    "type": "p",
+    "text": "With the login working, spend five minutes shaping the app before the channel list shapes your evenings. Long-press a channel to add it to favourites, and build a short list of the twenty or thirty channels your household actually watches: the main BBC, ITV, Sky or ESPN channels, the sports channels you follow, the kids' favourites. A favourites list turns a list of thousands into something a tired person can navigate at 9pm. Category order can also be tidied in most builds, so the groups you use sit at the top instead of below countries you will never open."
+   },
+   {
+    "type": "p",
+    "text": "Player settings deserve a lighter touch. Smarters lets you choose between its built-in player and an external one, and some builds expose a hardware or software decoder switch. Leave the defaults alone unless you have a specific symptom. Channels that play audio with a black picture, or stutter on one device while running fine on another, sometimes respond to switching the decoder. Change one setting, test the same channel, and change it back if nothing improves. Randomly flipping every toggle in the settings screen is how a working setup becomes a mystery."
+   },
+   {
+    "type": "p",
+    "text": "Buffer size options appear in some versions too. A larger buffer can smooth over a wobbly connection at the cost of slower channel changes and a longer wait when you first press play. On a solid wired connection you will not need it. On hotel Wi-Fi it might save your evening. Treat it as a remedy for a diagnosed problem, not a general performance switch, because on a good connection it only adds delay."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When Smarters is simply the wrong tool"
+   },
+   {
+    "type": "p",
+    "text": "Honesty section. Smarters is friendly, it runs almost everywhere, and for a lot of households it is plenty. But if you live in the programme guide, record programmes, or want deep control over categories, audio tracks and subtitle behaviour, TiviMate on Android TV and Fire TV is the stronger player. Its guide feels like a satellite box, its channel zapping is faster, and its settings go much further. The trade-off is that TiviMate does not run on iPhones or most smart TV platforms, and its best features sit behind its own premium upgrade, separate from your subscription."
+   },
+   {
+    "type": "p",
+    "text": "Smarters wins on reach: Android, Fire TV, iOS, Apple TV in some regions, and a range of smart TVs. If your household mixes an iPad in the kitchen with a Fire TV in the lounge, one app everywhere has real value, and the same login details work in both. Our [TiviMate setup walkthrough](/blog/yeah-iptv-tivimate-setup) is there if you want to compare the two properly. Plenty of people run Smarters for movies and series and TiviMate for live sport, which sounds excessive until you have tried both guides side by side."
+   },
+   {
+    "type": "p",
+    "text": "One last practical point about getting the app itself. Install Smarters from your device's official app store where it is listed. If it is not listed on your device and you need the current install route, ask on WhatsApp rather than following a random code or file from a video description; outdated installers cause half the weird version problems people report. And if you have not subscribed yet, test the whole arrangement first: message hello yeah-iptv-tv.com, I want to start my 24-hour free trial. on WhatsApp +212 604 034 330, load the trial details into Smarters, and check your channels, guide and favourites before paying for a plan. Premium runs $19.99 for a month or $99.99 for twelve months, Basic $14.99 or $59.99, so the trial is the cheap way to find out whether the app suits your household."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should I use Xtream Codes or M3U in Smarters Pro?",
+    "a": "Xtream Codes, for almost every Yeah IPTV subscription. It loads the programme guide automatically, keeps movies and series in their own sections with episodes grouped by season, shows your account expiry and picks up new content when the app refreshes. An M3U login is a flat channel list with no guide data and no account information, so series arrive ungrouped and the guide stays empty. M3U still makes sense for a simple channel-only list or a player with no Xtream option, but Smarters supports Xtream Codes natively, so there is rarely a reason to settle for less."
+   },
+   {
+    "q": "Why does Smarters say failed to authorize?",
+    "a": "That one message covers three different problems, so check them in order. First, the details you typed: a missing port in the server address, a trailing space, an autocapitalised username or http changed to https will all trigger it. Second, expiry: a finished subscription or trial produces the same error as a wrong password. Third, the connection limit: if the account is already streaming on as many devices as the plan allows, the next login is refused until one of them closes the app. Retyping the password slowly fixes more of these than reinstalling ever does."
+   },
+   {
+    "q": "Why is my programme guide empty in Smarters?",
+    "a": "The most common cause is that the profile was created with an M3U login, which carries no guide data, so no amount of refreshing will fill the grid. Add a new profile using Xtream Codes and the guide loads from the server. If you already used Xtream Codes, give the first download time to finish, refresh the EPG in settings, and check the device clock: a box with automatic time switched off or the wrong time zone shifts every programme. A fixed shift on all channels can also be corrected with the EPG offset setting where your build offers one."
+   },
+   {
+    "q": "Can I use the same Yeah IPTV login in Smarters and TiviMate?",
+    "a": "Yes, the same server address, username and password work in both apps, and plenty of households run Smarters on an iPad and TiviMate on the lounge TV. The limit that matters is simultaneous connections: your plan allows a set number of devices streaming at the same time, regardless of which apps they use. Watching on two devices at once needs a plan that covers two connections, such as the two-device options. Installing the apps on extra devices is fine; it is pressing play everywhere at once that hits the ceiling."
+   },
+   {
+    "q": "Does Smarters Pro include any channels by itself?",
+    "a": "No. Smarters is a player app with no channels, movies or guide data of its own, which is why it opens on a login screen. Everything you watch comes from your subscription, loaded through your Xtream Codes or M3U details. That also means switching apps does not change your channel list, and a problem with a specific channel is almost never fixed by reinstalling the player. If you want to test how it all feels before subscribing, a 24-hour free trial gives you real login details to load into Smarters on your own device."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-audio-out-of-sync",
+  "keyword": "yeah iptv audio out of sync",
+  "title": "Yeah IPTV Audio Out of Sync: Find the Delay and Fix It",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Audio Out of Sync? Fix It Fast",
+  "metaDescription": "Yeah IPTV audio out of sync? Find whether the channel, soundbar or app is at fault, then fix the delay on Fire TV, Samsung, LG, TiviMate and VLC at home.",
+  "image": "/blog-yeah-46-yeah-iptv-audio-out-of-sync.jpg",
+  "full": true,
+  "date": "2026-12-13",
+  "source": "yeah-iptv-tv.com",
+  "quick": "A yeah iptv audio out of sync problem lives in one of four places: the channel feed, the player app, the TV, or the soundbar and headphones. Test another channel, then the TV speakers, then your phone, and the faulty layer reveals itself. Voices before lips means delay the audio; lips before voices means advance it. Adjust in 50 to 100 millisecond steps using Fire TV AV Sync Tuning, the Samsung or LG sound menus, or the delay control inside TiviMate and VLC at home. One bad channel on every device is a feed fault to report, not a setting to chase.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Yeah IPTV audio out of sync: three tests find where the delay lives"
+   },
+   {
+    "type": "p",
+    "text": "Voices arriving before lips move, or lips flapping in silence before the words catch up, is one of those faults that makes a whole film unwatchable while looking trivial from the outside. The mistake most people make is opening every audio menu they own and nudging sliders at random. Sometimes that works. Just as often it fixes the one channel they tested and breaks everything else, because the delay was never in the television to begin with. A yeah iptv audio out of sync problem has four possible homes: the channel feed itself, the app playing it, the TV, or whatever the sound passes through on its way to your ears. Three short tests separate them."
+   },
+   {
+    "type": "p",
+    "text": "Test one: change channel. Pick two or three others, ideally from different groups, a news channel, a sports channel, a movie channel. If only one channel is out of sync and the rest are fine, the fault sits in that feed and no setting in your house will repair it. Test two: change where the sound comes out. Switch from the soundbar or Bluetooth headphones to the TV's own speakers. If sync returns, the delay lives in the audio path, not the stream. Test three: change the source. Play the same app on your phone, or a different app on the same TV. If everything on the TV lags but the phone is fine, the TV or its audio chain is adding the delay. Two minutes of this saves an evening of slider roulette."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "What you see",
+      "Most likely cause",
+      "Where to fix it"
+     ],
+     [
+      "One channel out of sync, others fine",
+      "The channel feed itself is misaligned",
+      "Nowhere locally; report the channel name and time"
+     ],
+     [
+      "All channels out, TV speakers fine, soundbar late",
+      "Soundbar or HDMI ARC processing delay",
+      "TV audio delay setting or the soundbar's own sync control"
+     ],
+     [
+      "All channels out on every output",
+      "App or device audio offset",
+      "Player audio delay in TiviMate, Smarters or VLC"
+     ],
+     [
+      "Sync drifts worse the longer you watch",
+      "Weak Wi-Fi or decoder struggling",
+      "Connection first, then decoder or buffer settings"
+     ],
+     [
+      "Only with Bluetooth headphones",
+      "Bluetooth latency, often 100-250ms",
+      "Wired or TV speakers for films; offset setting if available"
+     ],
+     [
+      "Fine on phone, late on TV, every app",
+      "TV picture processing delaying video",
+      "Game mode, or reduce motion smoothing; then audio delay"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Keep the result of those tests in mind while you work through the fixes below, because each fix belongs to one row of that table. Applying a soundbar fix to a feed problem does nothing except make the healthy channels wrong. This is also why copying a stranger's exact millisecond number from a forum rarely works: their delay came from their equipment chain, and yours is different."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The direction rule, before you touch any slider"
+   },
+   {
+    "type": "p",
+    "text": "Every sync control asks the same question in different words: should the audio wait, or should it hurry? Get the direction right first or you will double the problem and conclude the setting does nothing. If you hear the voice before the lips move, the audio is early, so you delay the audio: a positive offset, a larger delay number, audio later. If lips move and the voice arrives after, the audio is late, so you advance it: a negative offset where the app allows one, or a smaller delay number. Some menus only let you add delay, never subtract, which quietly assumes your audio is early. When audio is late and the menu cannot advance it, the real fix is usually removing whatever is delaying it, often a soundbar or Bluetooth link, rather than compensating elsewhere."
+   },
+   {
+    "type": "p",
+    "text": "Adjust in steps of 50 to 100 milliseconds, then watch a full minute of close-up dialogue before judging. News presenters and interview close-ups are the easiest test material; wide sports shots hide sync problems almost completely. Most people start noticing lip sync error somewhere around 80 to 120 milliseconds, and by 200 it is impossible to ignore. That also means you do not need laboratory precision. Get within about 50 milliseconds and your brain stops complaining. Write down the number that works, too. Firmware updates and factory resets have a habit of wiping these settings, and future you will be grateful."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fire TV: the AV Sync Tuning screen most owners never find"
+   },
+   {
+    "type": "p",
+    "text": "Amazon hid a proper sync tool in the Fire TV settings, and it is better than guessing because it shows you the offset while you adjust. Go to Settings, then Display & Sounds, then Audio, then AV Sync Tuning. A bouncing ball and a tone play together, and you shift the audio with the remote until the bounce and the sound land at the same moment. It feels like a toy. It works surprisingly well, and because it sets the offset at device level, every app on the stick benefits, including your IPTV player."
+   },
+   {
+    "type": "p",
+    "text": "Two cautions. First, run the tuning with the exact audio setup you watch with. Calibrating on TV speakers and then switching to a soundbar calibrates the wrong chain. Second, if you later change soundbar, HDMI port or Bluetooth headphones, run it again. The number belongs to the chain, not the stick. If the tuning screen says your audio is already aligned but one app still looks wrong, believe it: the offset is inside that app or that channel, and the player-level settings further down are where to look."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Samsung and LG televisions: same idea, different menus"
+   },
+   {
+    "type": "p",
+    "text": "Samsung owners: open Settings, then Sound, then Expert Settings, and look for Audio delay. The slider adds delay in milliseconds, which suits the common case where the picture processing holds the video back and voices arrive early. If your audio is late instead, reduce any existing delay to zero first and check whether the soundbar is adding its own; stacking a TV delay on top of a soundbar delay is a classic own goal. While you are in Expert Settings, note the digital output format option too, because PCM versus passthrough matters for the soundbar section below."
+   },
+   {
+    "type": "p",
+    "text": "LG owners: open Settings, then Sound, then AV Sync Adjustment. LG helpfully allows adjustment in both directions on many models, which covers the audio-late case that Samsung's slider cannot. There is also a Bypass option on some sets that sends audio through without the TV processing it, worth trying if a soundbar is involved and sync refuses to settle. Menu names drift between model years on both brands, so if the exact wording differs, look inside the sound settings for anything mentioning sync, delay or lip sync. It will be there; manufacturers bury it, they do not remove it."
+   },
+   {
+    "type": "p",
+    "text": "Whichever brand, change one number, back out to real dialogue, and judge there rather than on the settings screen. Settings screens have no lips. A recorded interview or a news channel gives you a steady stream of close-ups, and thirty seconds of it tells you more than ten minutes of menu staring."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing it inside the player: TiviMate, Smarters and VLC"
+   },
+   {
+    "type": "p",
+    "text": "When the delay belongs to one app rather than the whole TV, fix it in that app so other sources stay correct. TiviMate offers an audio delay option in its playback settings, adjustable in small steps while a channel plays, which makes trial and error painless. Smarters builds vary more: look in the player settings for an audio offset or sync option, and if your build has none, the device-level Fire TV tuning or TV delay setting is your route instead. On a computer, VLC makes this almost fun: the J and K keys shift audio in 50 millisecond steps while the video plays, J delaying the audio and K advancing it, with the current offset shown on screen."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Play a channel with close-up dialogue, ideally a news presenter, before adjusting anything.",
+     "Decide the direction: voice before lips means delay the audio; lips before voice means advance it.",
+     "Move in 50 to 100 millisecond steps, watching at least a minute between changes.",
+     "Check a second channel and a film before declaring victory; one channel can lie to you.",
+     "Note the final number and where you set it, in case an update resets it."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Player-level offsets have one trap worth knowing. An offset you set to fix a single bad channel stays applied to every channel afterwards. If you dialled in 200 milliseconds for one misaligned feed, the healthy channels will now be wrong by exactly that much, and you will chase your tail. This is why the three tests at the start matter, and why the fix belongs at the level where the fault lives. If sync problems arrive together with freezing and spinning circles, the delay may be a symptom of a struggling stream rather than a settings issue, and our [buffering fix checklist](/blog/yeah-iptv-buffering-fix) is the better starting point."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Soundbars, ARC, PCM and the Bluetooth tax"
+   },
+   {
+    "type": "p",
+    "text": "A soundbar adds processing, and processing takes time. The TV sends audio out over HDMI ARC or eARC, the bar decodes Dolby or DTS, applies its own sound modes, and only then makes noise. Each step can add tens of milliseconds. Meanwhile the TV may also be delaying the picture for its own processing, and whether those two delays cancel or compound is luck. If sync is fine on TV speakers and late through the bar, try three things in order. First, set the TV's digital audio output to PCM instead of passthrough or bitstream; PCM asks less decoding work of the bar and often tightens sync noticeably, at the cost of surround formats on some setups. Second, use the soundbar's own lip sync or audio delay control if it has one, adjusting there rather than in the TV, so the correction sits where the delay is created. Third, check the cable and port: eARC needs the labelled eARC port and a decent HDMI cable, and a bar plugged into the wrong port can fall back to slower behaviour."
+   },
+   {
+    "type": "p",
+    "text": "CEC, the feature that lets one remote control everything, occasionally joins in by switching inputs or renegotiating audio mid-film, which can knock sync sideways until you restart the stream. If sync breaks after the TV wakes or switches source, restarting the channel usually re-aligns everything. Bluetooth headphones are simpler and harsher: the wireless link itself typically adds 100 to 250 milliseconds that no menu can remove, only compensate for. Some TVs and players offer a Bluetooth-specific offset. Without one, wired headphones or TV speakers are the honest answer for dialogue-heavy films, however good the wireless pair sounds."
+   },
+   {
+    "type": "p",
+    "text": "Subtitles can muddy the diagnosis here, by the way. If the words on screen and the voices disagree, it is tempting to blame audio, but subtitle timing is its own setting with its own offset controls. Our notes on [subtitle timing and tracks](/blog/yeah-iptv-subtitles) separate the two problems so you fix the right one."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Drift, motion smoothing and the slow slide out of sync"
+   },
+   {
+    "type": "p",
+    "text": "Sync that starts perfect and wanders off over twenty minutes is a different animal from a fixed offset. Fixed offsets come from equipment. Drift comes from the stream struggling: a weak Wi-Fi signal, a decoder working at its limit, or a player buffer emptying and refilling in a way that nudges audio and video apart. Changing channel and back usually snaps it into line temporarily, which confirms the diagnosis. The lasting fixes are boring and effective: wire the box to the router if you can, move it closer to the access point if you cannot, and check whether the problem clusters at busy evening hours when the whole street is streaming."
+   },
+   {
+    "type": "p",
+    "text": "Picture processing plays its part too. Motion smoothing, the feature that invents extra frames to make sport look fluid, takes time, and that time delays the video relative to the audio. Turning smoothing down or off, or switching the TV to game mode for the IPTV input, often pulls sync back without touching an audio setting at all. Game mode also strips other processing, so compare the picture before committing; some people love the cleaner image, others miss the smoothing on football. Either way, if toggling game mode changes your sync, you have found a video-side delay, and the audio delay slider is the compensation, not the cure."
+   },
+   {
+    "type": "p",
+    "text": "If drift survives a wired connection and sensible settings, test the same channel at a quieter time of day and on your phone. A channel that drifts everywhere, for everyone, at peak hours is telling you something about the feed or the route to it, and that is worth reporting with specifics rather than absorbing as your equipment's fault. Our broader [not working troubleshooting steps](/blog/yeah-iptv-not-working) cover how to gather those specifics before contacting support."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When nobody in your house can fix it"
+   },
+   {
+    "type": "p",
+    "text": "Some channels are simply broadcast out of sync. A contribution feed somewhere upstream got misaligned, and every viewer of that channel, on every device, hears the same error. Your three tests identify this case cleanly: one channel wrong, everything else right, same result on TV speakers and phone. The correct response is not another hour in the menus. Note the channel name exactly as it appears in the list, the time you noticed it, and roughly how far out it is, then send that to support on WhatsApp at +212 604 034 330. Channel name plus time is what lets someone check the feed itself. A message saying the sound is broken, with no channel named, gives them nothing to check."
+   },
+   {
+    "type": "p",
+    "text": "It is also worth saying plainly that a free trial is the right moment to discover how your particular TV, soundbar and headphones behave with the service, before money changes hands. Message hello yeah-iptv-tv.com, I want to start my 24-hour free trial. on WhatsApp and run your sync tests on your own equipment, with your own favourite channels. If a fixed offset appears, you now know the menus that correct it. If one channel is misaligned, you know how to report it. Either way you find out during the trial, which is rather the point of having one."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is only one channel out of sync while others are fine?",
+    "a": "Because that channel's feed itself is misaligned before it reaches you. Your settings apply to everything you watch, so a fault that follows one channel and ignores the rest cannot live in your TV, app or soundbar. Confirm it by checking the same channel on your phone or with TV speakers; if the error is identical everywhere, stop adjusting menus. Note the exact channel name and the time you noticed it, then send both to support on WhatsApp so the feed can be checked. Channel name plus time is the detail that makes the report useful."
+   },
+   {
+    "q": "How much audio delay should I set?",
+    "a": "There is no universal number, because the right value depends on your TV, soundbar and headphones. Start from zero, decide the direction first, then move in 50 to 100 millisecond steps while watching close-up dialogue. Voices before lips means add delay; lips before voices means reduce delay or advance the audio where the menu allows. Most people stop noticing error once it falls under roughly 50 milliseconds, so aim for close rather than perfect. Write the final number down, since firmware updates and resets can wipe it and send you back to guessing."
+   },
+   {
+    "q": "Why does sync get worse the longer I watch?",
+    "a": "Drift points at the stream rather than a fixed equipment offset. A weak Wi-Fi signal, a decoder at its limit or a buffer repeatedly emptying and refilling can nudge audio and video apart over time. Changing channel and back usually snaps it into line temporarily, which confirms the diagnosis. Wire the box to the router if possible, move it nearer the access point if not, and notice whether it happens mainly at busy evening hours. If the same channel drifts on your phone too, at the same times, report the channel name and time instead of changing settings."
+   },
+   {
+    "q": "Does a soundbar cause lip sync problems?",
+    "a": "It can. The bar receives audio over HDMI ARC or eARC, decodes surround formats and applies its own sound modes, and each step adds delay while the TV handles the picture on its own schedule. The giveaway is sync that is correct on TV speakers and late through the bar. Try setting the TV's digital output to PCM instead of passthrough, use the soundbar's own lip sync control if it has one, and make sure the bar sits in the labelled ARC or eARC port with a decent cable. Bluetooth headphones add their own 100 to 250 milliseconds that can only be compensated, not removed."
+   },
+   {
+    "q": "Where is the audio delay setting on Fire TV?",
+    "a": "Go to Settings, then Display & Sounds, then Audio, then AV Sync Tuning. Fire TV plays a bouncing ball with a tone and lets you shift the audio until the bounce and the sound land together, which is easier than guessing a millisecond number. Run it with the exact setup you watch with, soundbar or headphones included, because the offset belongs to that chain. Change the soundbar or switch to Bluetooth later and you should run the tuning again. If the tool says audio is aligned but one app still looks wrong, the offset is inside that app or that channel instead."
+   }
+  ]
  }
 ]
