@@ -9065,5 +9065,448 @@
     "a": "Go to Settings, then Display & Sounds, then Audio, then AV Sync Tuning. Fire TV plays a bouncing ball with a tone and lets you shift the audio until the bounce and the sound land together, which is easier than guessing a millisecond number. Run it with the exact setup you watch with, soundbar or headphones included, because the offset belongs to that chain. Change the soundbar or switch to Bluetooth later and you should run the tuning again. If the tool says audio is aligned but one app still looks wrong, the offset is inside that app or that channel instead."
    }
   ]
+ },
+ {
+  "slug": "yeah-iptv-black-screen",
+  "keyword": "yeah iptv black screen",
+  "title": "Yeah IPTV Black Screen: Sound but No Picture? Fix It",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Black Screen: Causes and Fixes",
+  "metaDescription": "A yeah iptv black screen with sound usually means a decoder, HEVC or HDMI setting. Run the three-channel test, switch the player, then fix it in order.",
+  "image": "/blog-yeah-47-yeah-iptv-black-screen.jpg",
+  "full": true,
+  "date": "2026-12-14",
+  "source": "yeah-iptv-tv.com",
+  "quick": "A yeah iptv black screen with the sound still playing is rarely a dead subscription. It usually means the audio arrived fine and the video half failed somewhere between the stream, the decoder in your player app, and the HDMI handshake with your TV. Start with three channels from different groups, then the same login in a second app, then press the Home button and check whether the TV menu itself appears. Those three answers split the fault cleanly: one bad channel points at the feed, every channel black in one app points at the decoder, and a black screen even over the TV menu points at the display or cable. Work the fixes below in that order, one change at a time.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "yeah iptv black screen: sound, no picture, and three possible culprits"
+   },
+   {
+    "type": "p",
+    "text": "There is a particular kind of frustration that comes with hearing a football match perfectly while staring at a black rectangle. The commentator is excited. The crowd is loud. You can tell something important just happened, and you cannot see any of it. Before you reinstall everything in a panic, take a breath, because this fault is one of the more diagnosable ones in IPTV. Sound without picture tells you a lot. Your login worked. The stream reached your device. The audio decoder did its job. Something specific to the video path broke, and the video path has only three main sections: the stream itself, the decoder inside the app playing it, and the display chain from the box or TV through HDMI to the panel."
+   },
+   {
+    "type": "p",
+    "text": "People waste hours on this because they treat every black screen as the same fault. It is not. A single channel that plays audio over black while its neighbours work is a feed problem. Every channel black in TiviMate but fine in another app is a decoder problem. A screen that stays black even when you press Home and the TV menu should appear is not an IPTV problem at all, whatever it looks like. Each version has a different fix, and applying the wrong one does nothing except change settings you will later have to change back. So the first job is not fixing. The first job is sorting."
+   },
+   {
+    "type": "p",
+    "text": "Here is the sorting test, and it takes about two minutes. Play three channels from different groups, say a news channel, a sports channel and a movie channel, giving each one twenty or thirty seconds. Then open the same account in a second app, or on your phone if that is easier, and play one of the black channels there. Then press the Home or Menu button on the TV remote and see whether the television's own menu draws over the black. Write down what happened, even if it feels obvious. That little record is the whole diagnosis, and it also becomes the useful part of any message you later send to support."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "What the three tests show",
+      "Most likely culprit",
+      "First move"
+     ],
+     [
+      "One channel black, the other two fine",
+      "That channel feed, or its video codec",
+      "Try the HD or SD version of the same channel; report name and time"
+     ],
+     [
+      "All channels black in one app, fine in a second app",
+      "Decoder or player setting in the first app",
+      "Switch hardware to software decoding, or change the external player"
+     ],
+     [
+      "All channels black in every app on this device, fine on phone",
+      "Device decoder, resolution, or HDMI output",
+      "Lower output resolution, check HDR and HDMI enhanced settings"
+     ],
+     [
+      "Black even over the TV Home menu",
+      "TV input, HDMI cable, or the panel itself",
+      "Reseat or swap the HDMI cable, try another HDMI port"
+     ],
+     [
+      "Only 4K or HEVC channels black, HD channels fine",
+      "Device cannot decode HEVC/H.265 at that profile",
+      "Use the HD version; check whether the box truly supports HEVC"
+     ],
+     [
+      "Picture returns after a restart, then blacks out later",
+      "Heat, memory, or an app that needs updating",
+      "Clear cache, update the app, give the box air to breathe"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Read the table from the top and stop at the first row that matches. That discipline matters more than any single setting below. If one channel is black and two are fine, no amount of HDMI cable swapping will repair that feed, and you will only convince yourself the television is haunted. If everything is black in one app and fine in another, the stream and the TV have both just proved themselves innocent. What remains is the app and its decoder choices, which is good news, because those are the cheapest fixes you own. If your wider problem is that nothing loads at all rather than picture alone, start with [the broader not-working checklist](/blog/yeah-iptv-not-working) instead, because a login or playlist failure needs different medicine."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Three tests that split stream, decoder and display"
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Test one: three channels, three different groups"
+   },
+   {
+    "type": "p",
+    "text": "Pick channels that have nothing in common. A news channel, a sports channel and a film channel are ideal because they often come from different sources and use different bitrates. Give each one a fair chance to load, thirty seconds is plenty, and note whether you get picture, black with sound, or a spinning loader that never settles. Spinning is a different fault, closer to buffering, and it points at connection speed or a struggling server rather than decoding. Black with clean, continuous audio is the signature we are chasing here. If two channels show picture and one stays black, you have already learned the most important thing: your setup can decode video, so the odd channel out is carrying something your device dislikes, or its video track is simply broken at the source."
+   },
+   {
+    "type": "p",
+    "text": "Pay attention to which version of the channel fails. Many channel lists carry the same station in SD, HD, FHD and 4K. If the 4K version is black and the HD version plays, that is not a mystery, it is a codec clue, and the HEVC section below explains why. If every version of one station is black while other stations work, the feed itself is the suspect. Either way, you have saved yourself from rebuilding your whole setup over one channel. Try the lower-quality twin first. It is a ten-second test that settles arguments."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Test two: a second app, or the same account on your phone"
+   },
+   {
+    "type": "p",
+    "text": "Now change the player, not the channel. If you normally watch in TiviMate, open IPTV Smarters Pro, or the other way round, and play a channel that was black a minute ago. If you only have one app installed, use your phone; the same login details work there, and a phone is a perfectly good witness. Picture in the second app means the stream is healthy and your TV can show it, so the first app's decoder settings are where the fault lives. Black in both apps on the TV box but fine on the phone moves suspicion to the box itself: its decoder, its output resolution, or the HDMI signal it is sending. Black everywhere, including the phone, on every channel, suggests something account-side or network-side, and that is a support conversation rather than a settings hunt."
+   },
+   {
+    "type": "p",
+    "text": "Do not skip this test because installing a second app feels like a chore. It is the single most informative two minutes in the whole process. Without it, people change decoder settings, then HDMI settings, then reinstall the app, then change the decoder back, and end the evening unsure which change did what. With it, you know which layer to open. If the second app works, you also have an immediate way to watch the match while you fix the first app at leisure, which lowers the temperature considerably."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Test three: the Home menu, the rudest and best witness"
+   },
+   {
+    "type": "p",
+    "text": "Press Home on the TV remote. If the television's own menu appears, bright and normal, over or instead of the black screen, then the panel works and the HDMI signal is reaching it. The black is being produced by the app or the box, and you can stop suspecting the television. If the Home menu does not appear, or appears and then the screen drops to black again, the fault sits in the display chain: the wrong input, a tired HDMI cable, a port that objects to the signal format, or the TV itself. Try another HDMI port before you try anything clever, and reseat both ends of the cable until they click home. A cable that worked for a year can still fail on the one evening you care about, usually because it has been bent behind a cabinet since installation day."
+   },
+   {
+    "type": "p",
+    "text": "One more display clue is worth catching while you are here. If the TV briefly flashes a message about the signal, something like 2160p, HDR, or no signal, note exactly what it says. A TV that keeps renegotiating the signal, flashing its info banner every few seconds over a black screen, is telling you the HDMI handshake is unstable. That pattern points at cable quality, an enhanced-format setting, or a box outputting a resolution and refresh rate combination the port cannot hold. A steady black with stable audio and a working menu points the other way, back into the app. Same colour, opposite faults."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Decoder settings in TiviMate, Smarters and VLC"
+   },
+   {
+    "type": "p",
+    "text": "Most black-with-sound cases that survive the three tests land here, in decoder choice. Every player app has to turn the compressed video stream into pictures, and it can do that job with dedicated hardware in the chip or with software running on the main processor. Hardware decoding is faster and sips power, but it only understands the codecs and profiles the chip was built for. Feed it something outside that list and some devices respond with exactly our symptom: audio plays, video never appears, no error message worth reading. Software decoding understands more, but asks much more of the processor, so on a modest box it can stutter on high-bitrate channels. Neither setting is the correct one in general. The correct one is whichever your device and that channel agree on."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "TiviMate: Settings, Playback, video decoder"
+   },
+   {
+    "type": "p",
+    "text": "In TiviMate, open Settings, then Playback, and look for the video decoder option. You will typically see choices along the lines of hardware, software, and on some versions a hardware-plus style variant that tries a different hardware path. If channels are black with sound, switch from hardware to software, back out, and replay the same channel. Picture appearing immediately confirms the diagnosis. If software gives you picture but choppy motion on sports, try the other hardware variant if your version offers one, because it sometimes handles the profile that the first path rejected. While you are in Playback, also look at any frame-rate or refresh-rate matching options; automatic frame rate switching that your TV handles badly can produce a black screen each time a channel changes rate, which looks like a random fault until you notice it happens on channel changes. If you are setting the app up from scratch, [the full TiviMate setup walkthrough](/blog/yeah-iptv-tivimate-setup) covers playlist entry and the settings worth touching on day one."
+   },
+   {
+    "type": "p",
+    "text": "Change one decoder setting, test the same channel, and only then change another. TiviMate also remembers per-channel choices in some setups, so a fix that works on the channel you tested may need repeating, or may already apply everywhere; check a second channel before declaring victory. And if software decoding fixes the picture but the box gets hot and starts dropping frames after half an hour, that is the processor telling you it is working too hard. The honest answer then is the HD version of heavy channels, or a newer box, rather than forcing 4K through a chip that never promised it."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "IPTV Smarters Pro: player selection is the lever"
+   },
+   {
+    "type": "p",
+    "text": "Smarters Pro takes a different approach. Instead of deep decoder menus, it lets you choose which player engine handles playback. Open Settings and find the player selection area, where you can pick the built-in player or hand playback to an external player such as VLC or MX Player if they are installed. The built-in player is fine for most channels, but it is also the usual suspect when a particular codec produces black video with good audio. Switching that one channel, or the default, to VLC is a clean test: VLC carries its own decoders and often plays the exact stream the built-in player choked on. If VLC shows picture, you have your answer and a working setup in the same move. [The Smarters Pro setup guide](/blog/yeah-iptv-smarters-pro-setup) shows where the player options sit if your version's menus look slightly different from this description."
+   },
+   {
+    "type": "p",
+    "text": "A word of caution about external players: they can change how the remote behaves, how favourites work, and whether the guide overlay appears. That is a fair trade for a picture, but set the external player as the default only if the built-in one fails broadly. If it fails on two channels out of hundreds, keep the built-in player for daily use and open those two channels in VLC when you need them. Small, targeted fixes age better than sweeping ones."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "VLC: hardware acceleration on and off"
+   },
+   {
+    "type": "p",
+    "text": "VLC earns its place in this story because it is both a diagnostic tool and a fix. On Android and Fire TV versions, open Settings, then Video, and look for the hardware acceleration option; on a computer, it sits under Tools, Preferences, then Input and Codecs, as hardware-accelerated decoding. If VLC shows black with sound, turn hardware acceleration off and replay. If it shows picture but stutters, turn it back on. You are running the same hardware-versus-software experiment as in TiviMate, just in a player that reports its behaviour more honestly. VLC is also the quickest way to test a single stream away from your main app, which is why so many support conversations end with somebody playing the problem channel in VLC on a laptop and settling the argument in thirty seconds."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "HEVC, HDR and the HDMI handshake"
+   },
+   {
+    "type": "p",
+    "text": "HEVC, also called H.265, is the compression used by many 4K channels and a growing share of HD ones, because it carries the same picture in roughly half the data of the older H.264. The catch is that decoding it needs either a chip built for it or a strong processor. Plenty of older Android boxes, cheap sticks and early smart TVs decode H.264 happily and simply cannot do HEVC, or can do it only at certain profiles and bit depths. Their failure mode is frequently our symptom exactly: the audio, which is easy, plays; the video, which the hardware cannot unpack, stays black. No setting invents a decoder the chip does not have. If 4K and HEVC-labelled channels are black while ordinary HD channels play, believe the evidence and use the HD or FHD version of those stations. On a typical living-room screen at a typical sofa distance, a clean FHD picture beats a black 4K one by a distance that is not close."
+   },
+   {
+    "type": "p",
+    "text": "HDR adds a second layer of negotiation. A channel or film carrying HDR metadata asks the TV to switch into a different picture mode, and that switch travels over the HDMI connection. On Samsung sets the relevant setting is usually called Input Signal Plus, found in the external device or general settings for the specific HDMI port. On LG sets it is HDMI Deep Colour, again per port, under the picture or additional settings. Sony calls its version an enhanced HDMI signal format. If the enhanced option is off for the port your box uses, an HDR or high-bandwidth signal can arrive and produce black, flicker, or a picture that drops out every few seconds. Turn the enhanced option on for that port, restart the TV properly rather than with the standby button alone, and test the same channel. If it was already on and the picture still drops, try turning it off and forcing the box to a plain 1080p output; a stable picture at a lower format tells you the cable or port cannot hold the higher one."
+   },
+   {
+    "type": "p",
+    "text": "The cable itself deserves more respect than it usually gets. A long, thin, bargain HDMI lead that carried 1080p for years may fail at 4K with HDR, because the data rate is far higher and the margin for a poor cable disappears. Keep the run as short as your furniture allows, avoid sharp bends and adapters where you can, and if you swap cables, swap in a known good one from another device before buying anything. Also try the box directly into the TV if it normally passes through a soundbar or AV receiver; every device in the chain renegotiates the signal, and removing one link is a fast way to find which link is dropping it. If the picture is solid direct-to-TV and black through the receiver, you have found your culprit without spending a penny."
+   },
+   {
+    "type": "p",
+    "text": "Resolution and refresh rate settings on the box can create the same trouble from the other direction. A box locked to 2160p at 60Hz feeding a TV port that only accepts that format on one input, or a frame-rate matching feature that switches rates on every channel change, can leave you with black screens that come and go in a pattern that feels random. Set the box output to match your TV honestly, 1080p for a 1080p set, and turn off automatic frame-rate switching for one evening as a test. If the black screens stop, you can decide whether the smoother motion was worth the dropouts. For most people, a picture that stays is the feature that matters."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The ordered fix sequence, one change at a time"
+   },
+   {
+    "type": "p",
+    "text": "Here is the whole repair as a single sequence, in the order that wastes the least time. The rule that makes it work is one change, then test the same channel, then decide. Changing three settings before testing feels faster and teaches you nothing, and when the picture returns you will not know why, which means you will not know what to undo when something else breaks next month."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Play three channels from different groups and note which are black; try the HD version of any black 4K channel.",
+     "Open the same account in a second app or on your phone and play a black channel there.",
+     "Press Home on the TV remote; if the TV menu does not appear, reseat the HDMI cable and try another port.",
+     "In your main app, switch the video decoder from hardware to software (TiviMate: Settings, then Playback) and retest.",
+     "In Smarters Pro, switch player selection to VLC for the problem channel and retest.",
+     "Check the TV's enhanced HDMI setting for that port: Input Signal Plus on Samsung, HDMI Deep Colour on LG.",
+     "Set the box output to your TV's real resolution, turn off automatic frame-rate switching, and retest.",
+     "Clear the app cache, update the app, restart the box fully, and only then consider reinstalling."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Notice what is not on that list: reinstalling the app, factory-resetting the box, and buying a new television. Those are last resorts that people reach for first, and they destroy the evidence along with the fault. A reinstall also loses your favourites and settings, which is a real cost for a fix that a decoder toggle would have delivered. Cache clearing sits near the end for a reason too. A bloated cache can cause strange behaviour, and clearing it is harmless, but it rarely explains clean audio over black video on specific channels. Do it, by all means, once the targeted tests have had their turn. If your picture freezes and buffers rather than going black, that is a neighbouring fault with its own logic, covered in the buffering fix guide."
+   },
+   {
+    "type": "p",
+    "text": "Heat and memory deserve a mention because they produce the version of this fault that arrives halfway through a film. A box tucked behind a TV in a closed cabinet, running software decoding because hardware failed, is working hard in warm air. After an hour it may throttle, stutter, and eventually drop the picture while the audio limps on. If your black screens arrive late in a viewing session and a restart fixes them, move the box into open air before you change a single setting. It is the least technical fix here and, in summer, one of the most effective."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When the fault is not in your house"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes the three tests point away from your equipment entirely. One channel black on every device, in every app, while everything else plays, is a feed problem. Every channel black on every device at the same time suggests an account or service-side issue. In both cases, the fastest route to a fix is a precise report. Send support the exact channel name as it appears in your list, the time you saw the fault with your timezone, the device and app you were using, and what the three tests showed. Channel name plus time is the detail that lets somebody check the right feed at the right moment. A message that just says the TV is black sends them hunting through thousands of channels with nothing to hold on to."
+   },
+   {
+    "type": "p",
+    "text": "You can reach support on WhatsApp at +212 604 034 330. If you are still deciding whether the service suits your setup, the sensible order is to test on your own device before paying: send 'hello yeah-iptv-tv.com, I want to start my 24-hour free trial.' and run the three-channel test during the trial, on the exact box and TV you will actually watch on. That is the honest way to find out whether your hardware and the channel list get along. If it does, Premium is $19.99/mo for one device, with longer plans at $49.99 for three months, $79.99 for six months and $99.99 for twelve months, so the trial is really about compatibility rather than guesswork."
+   },
+   {
+    "type": "p",
+    "text": "One last piece of housekeeping. When you find the fix, write it down somewhere you will actually look: a note on your phone naming the app, the setting and the value that worked. Decoder choices get reset by updates, TVs forget enhanced-port settings after firmware changes, and a box replaced under warranty arrives with defaults. The note turns next time's black screen from an evening of archaeology into a two-minute correction. And if the picture comes back but the sound starts drifting away from the lips, do not start this whole process again; that is a different fault, with its own short list of causes, and it yields to the same habit that fixed this one: test in order, change one thing, and believe what the tests tell you."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why do I hear sound but see a black screen on Yeah IPTV?",
+    "a": "Because the audio and video halves of the stream are decoded separately, and only the video half is failing. The common causes are a decoder setting your device dislikes, an HEVC/H.265 channel your hardware cannot unpack, or an HDMI handshake problem with HDR or an enhanced-format setting. Run the three tests first: three channels from different groups, the same account in a second app or on your phone, and the TV Home menu. One black channel points at the feed, black in one app points at its decoder, and black even over the Home menu points at the cable, port or TV."
+   },
+   {
+    "q": "Why is only one channel black while the others work?",
+    "a": "A fault that follows one channel and ignores the rest almost never lives in your TV or your settings, because those apply to everything you watch. Either that channel's feed has a broken video track, or it uses a codec profile your device cannot decode, which is common with 4K HEVC versions. Try the HD or FHD version of the same station; if that plays, use it and treat the 4K version as beyond your hardware. If every version is black on every device, note the exact channel name and the time, then send both to support on WhatsApp at +212 604 034 330 so the feed can be checked."
+   },
+   {
+    "q": "Should I use hardware or software decoding in TiviMate?",
+    "a": "Whichever one gives you a stable picture on your device, because neither is universally correct. Hardware decoding is faster and cooler but only understands the codecs your chip was built for, and its failure mode is often black video with normal sound. Software decoding understands more but loads the processor, so heavy channels may stutter and the box may run hot. In TiviMate the setting sits under Settings, then Playback. If channels are black, switch to software and retest the same channel. If software stutters on sports, try the alternative hardware option if your version offers one, or use the HD version of the heaviest channels."
+   },
+   {
+    "q": "Can an HDMI cable really cause a black screen with sound?",
+    "a": "Yes, and it is more common than people expect. A cable that carried 1080p happily for years may fail at 4K with HDR, where the data rate is far higher. The usual signs are a black screen with stable audio, the TV flashing its signal banner, or the picture dropping and returning. Reseat both ends, try a different HDMI port, and test with a short cable you know is good before buying anything. Also check the port's enhanced setting, Input Signal Plus on Samsung sets and HDMI Deep Colour on LG sets, and try the box plugged directly into the TV if it normally passes through a soundbar or receiver."
+   },
+   {
+    "q": "What should I tell support if I cannot fix the black screen?",
+    "a": "Send the details that let somebody reproduce the fault: the exact channel name as it appears in your list, the time you saw it with your timezone, your device and app, and the results of the three tests. Say whether other channels worked, whether a second app or your phone showed picture, and whether the TV Home menu appeared. That turns a vague report into something checkable in minutes. WhatsApp support is on +212 604 034 330. If you have not bought yet, test first instead: send 'hello yeah-iptv-tv.com, I want to start my 24-hour free trial.' and run the same tests on your own setup during the trial."
+   }
+  ]
+ },
+ {
+  "slug": "yeah-iptv-favorites",
+  "keyword": "yeah iptv favorites",
+  "title": "Yeah IPTV Favorites: Turn a Huge Channel List Into Your Shortlist",
+  "intent": "informational",
+  "metaTitle": "Yeah IPTV Favorites: Build Your Shortlist",
+  "metaDescription": "Set up yeah iptv favorites on TiviMate, Smarters, Samsung and LG, learn where the list really lives, and keep 15 to 30 channels you open every week at home.",
+  "image": "/blog-yeah-48-yeah-iptv-favorites.jpg",
+  "full": true,
+  "date": "2026-12-14",
+  "source": "yeah-iptv-tv.com",
+  "quick": "Your yeah iptv favorites live inside the player app on your device, not inside your subscription, and that one fact explains almost every favorites headache people run into. Star a channel on the living-room Fire TV Stick and it will not magically appear on the bedroom Samsung, because each app keeps its own list. Reinstall the app or swap boxes and the list can vanish unless you backed it up first. The good news: building a shortlist takes ten unhurried minutes. TiviMate gives you named groups, IPTV Smarters Pro gives you one simple favorites category, and most Samsung and LG players use a star or an options button. Keep 15 to 30 channels, put the daily ones first, and the huge channel list stops feeling huge.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Where yeah iptv favorites actually live, and why it matters"
+   },
+   {
+    "type": "p",
+    "text": "Here is the misunderstanding that wastes the most evenings. People treat favorites like part of the account, the way a streaming service remembers your watchlist on its servers and shows it on every screen you sign in to. IPTV players do not work that way. When you star ESPN, BBC One or a kids channel, the app writes that choice into its own storage on that one device. Your subscription knows your username, your expiry date and how many screens you paid for. It knows nothing about which channels you starred on Tuesday night. That is why the list you built so carefully on the Fire TV Stick is missing when you open the same subscription on a phone, a tablet or the TV in the spare room."
+   },
+   {
+    "type": "p",
+    "text": "Once you accept where the list lives, several mysteries stop being mysterious. A second device needs its own favorites, built separately, even though both screens use the same login. A factory reset, an app reinstall or a new box means starting again unless the player offers a backup you remembered to make. And a playlist refresh, the routine update that pulls in renamed or newly added channels, can occasionally leave a favorite pointing at a channel entry that no longer exists under that exact name. The star did not break. The thing it pointed at changed. None of this is a reason to skip favorites. It is a reason to build them once, build them short, and know how to rebuild them in five minutes if a device ever lets you down."
+   },
+   {
+    "type": "p",
+    "text": "There is a flip side worth enjoying. Because favorites belong to the device, different rooms can have different shortlists without arguing with each other. The kitchen TV can lead with news and weather. The kids' room can hold cartoons and family films and nothing else. Your own screen can be wall-to-wall sport. One subscription, several personalities, no syncing fights. If you want the same list everywhere, you simply repeat the same fifteen minutes on each screen, or restore a backup where the player supports it. Our guide to the full Yeah IPTV channel list is a handy map to keep open while you choose, because picking from a written list beats scrolling a guide with the remote for an hour."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "TiviMate: named groups are the gold standard"
+   },
+   {
+    "type": "p",
+    "text": "If you watch on a Fire TV Stick, an Android TV box or a Google TV set, TiviMate is the player most people end up keeping, and favorites are a big reason why. The basic move is simple. Find the channel in the guide or channel list, highlight it, then press and hold the OK button on the remote. A menu appears with an option to add the channel to favorites. Let go, pick it, and the channel joins your favorites group, which sits at the top of your groups where you can reach it in two clicks instead of forty. Removing one is the same long-press in reverse. No menus buried four layers deep, no typing, no fuss."
+   },
+   {
+    "type": "p",
+    "text": "Where TiviMate pulls ahead is named groups, a feature of TiviMate Premium, the paid companion app. Instead of one long favorites pile, you can create groups with names that match how your household actually watches: Morning News, Matchday, Kids, Films Tonight, Documentaries. A channel can sit in the group where you will look for it, and the same channel can appear in more than one group if it earns it. Sports fans feel this most. Put your regular league channels in one group, the occasional tournament channels in another, and Saturday stops being a scroll through channels from three continents. If you have not set the player up yet, our [TiviMate setup walkthrough](/blog/yeah-iptv-tivimate-setup) covers the playlist side before you start starring things."
+   },
+   {
+    "type": "p",
+    "text": "Two TiviMate habits save real time. First, hide the groups you never open. Go to Settings, then Playlists, open your playlist, and use the group management option to switch off categories you will never watch, whether that is shopping channels or languages nobody at home speaks. Hidden groups do not delete anything. They just stop cluttering the guide, and you can switch them back on whenever curiosity strikes. Second, make a backup after your groups look right. TiviMate Premium can back up its data, favorites included, and restoring that file on a replacement box rebuilds your shortlist in moments instead of an evening. A backup made once a season is cheap insurance against a dead stick the night before a big match."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "IPTV Smarters Pro: one list, kept honest"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro takes the opposite approach, and plenty of people prefer it. There are no named groups. There is one favorites category, and everything you star lands in it. In the live TV section, highlight a channel and look for the heart icon, or press and hold OK on many remotes to bring up options that include adding to favorites. The exact button varies a little between the Android TV, Fire TV and phone versions, but the idea never changes: heart it, and it joins the single list. Open the favorites category from the live TV menu and your channels are there, in the order you added them."
+   },
+   {
+    "type": "p",
+    "text": "That single-category design has a quirk you can turn into a trick. Because the list keeps your adding order, add your most-watched channels first. The news channel you open with coffee, the sports channel you live on at weekends, the kids channel that buys you a quiet breakfast: star those before anything else, and they will sit at the top where your thumb expects them. Add the once-a-month channels last. If your list is already built in a jumble, the honest fix is to clear it and rebuild in the right order. Fifteen channels take a few minutes to re-star, and the result feels like a different app. Our [Smarters Pro setup guide](/blog/yeah-iptv-smarters-pro-setup) shows where the favorites category sits in each version of the interface."
+   },
+   {
+    "type": "p",
+    "text": "Smarters also rewards restraint more than TiviMate does. With named groups you can afford sixty starred channels spread across five tidy buckets. In one flat list, sixty favorites is just a second channel list with better PR. Aim for the channels you genuinely open every week. If a channel has not been watched in a month, un-heart it without ceremony. You can always star it again during the next tournament or holiday film season. A short list you trust beats a long list you scroll past, every single time."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Samsung and LG TVs: the star, the options button, and patience"
+   },
+   {
+    "type": "p",
+    "text": "On a Samsung or LG smart TV, the player app decides how favorites work, and the two big TV brands host several different players. The pattern, though, is familiar. Highlight a channel, then either press the star or favorites button on the remote if your player supports it, or open the options menu, often the button with three dots or lines, and choose the add-to-favorites entry. Some players want a long press on OK instead. If the first method does nothing, try the second before assuming the feature is missing. It is almost always there, just wearing a different hat."
+   },
+   {
+    "type": "p",
+    "text": "Expect a single favorites list on most TV players, closer to Smarters than to TiviMate, and expect the list to live in that TV's app storage. Replace the television and the list stays behind with the old set. That sounds harsh until you remember the rebuild is fifteen channels and ten minutes with a cup of tea. One practical tip for TV remotes: build your list from the guide rather than channel-hopping live. In the guide you can see names, logos and what is on, so you star the right regional variant first time instead of discovering three near-identical channels in your favorites a week later. Pair that with a quick look at how the programme guide works and the whole setup feels calmer."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The three players side by side"
+   },
+   {
+    "type": "p",
+    "text": "Choosing a player around favorites alone would be overkill, but if your household lives by its shortlist, the differences below are the ones you will feel every day. TiviMate suits people who want order and categories. Smarters suits people who want one button and no decisions. TV-native players suit people who refuse to add another box under the television, and there is no shame in that camp at all."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "How you add a favorite",
+      "Groups or one list",
+      "Survives a reinstall?"
+     ],
+     [
+      "TiviMate (Fire TV, Android TV)",
+      "Long-press OK on the channel, choose add to favorites",
+      "Named groups with TiviMate Premium, plus a standard favorites group",
+      "Yes, if you restore a TiviMate backup; otherwise rebuild"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Heart icon or long-press OK in live TV",
+      "One favorites category, in the order you added channels",
+      "Usually no; rebuild the short list on the new install"
+     ],
+     [
+      "Samsung / LG TV players",
+      "Star button, options menu, or long-press OK",
+      "One favorites list in most players",
+      "No; the list stays with that TV and app"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Read the last column again, because it is the one that bites. Favorites feel permanent right up until the evening a stick dies, an app updates badly or a child deletes something with impressive confidence. A written note of your fifteen to thirty channels, in a phone note or a photo of the favorites screen, turns a rebuild from guesswork into copying. Thirty seconds of effort, once, and the worst case becomes a minor chore instead of a lost evening."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "A build order that works in real living rooms"
+   },
+   {
+    "type": "p",
+    "text": "Most favorites lists fail the same way: they are built in one enthusiastic sitting, channel by channel, in whatever order the guide presents them, until the list is forty long and sorted by nothing. Build by job instead. Think about the moments you actually turn the TV on, and give each moment its channels before moving to the next. The order below works for most households, and it doubles as the adding order that keeps a Smarters list tidy from day one."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Morning and news first: the two or three news and weather channels you check daily, starred before anything else so they sit at the top.",
+     "Sport second: your regular league and tournament channels, plus one backup sports channel for the nights the main feed has a bad day.",
+     "Kids and family third: the cartoon and family channels your household reaches for, kept together so nobody scrolls past late-night content to find them.",
+     "Films and series fourth: a handful of movie channels across the moods you actually watch, not every film channel in the list.",
+     "The occasional shelf last: documentary, music or international channels you open monthly, added at the end where they belong.",
+     "Stop between 15 and 30 channels total. If everything is a favorite, nothing is."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "That 15-to-30 window is not a rule from a manual. It is simply where a list stays faster than the guide. Below fifteen, you keep leaving the list to hunt for channels you watch weekly. Above thirty, scrolling the favorites takes as long as scrolling a category, and the whole exercise defeats itself. Households with named groups in TiviMate can stretch a little further, because five groups of eight still scan quickly. A single flat list should stay lean. Review it once a season, the way you would clear a fridge: out with the channels nobody opened, in with the ones the new season demands."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Families, profiles, and the one-list workaround"
+   },
+   {
+    "type": "p",
+    "text": "The question every family asks is whether each person gets their own favorites. In most IPTV players, honestly, no. There is one list per app, shared by whoever picks up the remote, and proper per-person profiles are rare outside the big streaming services. The workaround is naming and ordering. In TiviMate, give each person a named group: Dad's Sport, Mum's Films, Kids. In Smarters or a TV player, agree a running order, news at the top, kids in the middle, films at the bottom, and everyone learns their stretch of the list within a week. It is not elegant. It works, which counts for more."
+   },
+   {
+    "type": "p",
+    "text": "Where children are involved, favorites do quiet safety work too. A kids group or a kids stretch of the list means small hands land on cartoon channels first, and combined with a PIN on adult categories, the remote becomes much less of a lottery. If that side of setup matters in your house, our notes on [parental controls](/blog/yeah-iptv-parental-controls) pair well with a tidy favorites list, because the two features solve the same problem from opposite ends: one decides what is easy to reach, the other decides what is hard to reach."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Try it before you commit to a plan"
+   },
+   {
+    "type": "p",
+    "text": "Favorites are a perfect thing to test during a trial, because they reveal how a player feels in your hands far better than any feature list. Star your fifteen channels, hide a few groups, hand the remote to whoever else watches, and see whether the list survives real family use for a day. Yeah IPTV offers a 24-hour free trial, so you can run that test on your own TV, with your own remote, before paying anything. Message 'hello yeah-iptv-tv.com, I want to start my 24-hour free trial.' on WhatsApp to +212 604 034 330 and say which device you use, so the setup steps match your screen. If the shortlist feels right, plans start at $14.99 for a month of Basic or $19.99 for Premium, and your favorites stay exactly where you built them, because they were never ours to keep. They live on your device, which is precisely where a good shortlist belongs."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do favorites sync between my TV, phone and Fire TV Stick?",
+    "a": "No, and this catches almost everyone out. Favorites are stored by the player app on each device, not on your subscription account, so a list built on the living-room TV does not appear on your phone or a second stick. Each screen needs its own list. The upside is freedom: the kitchen TV can lead with news while the kids' room holds only cartoons. Build the same short list on each device, or restore a backup where your player supports one, and keep a phone note of your channels so rebuilding anywhere takes minutes."
+   },
+   {
+    "q": "Why did my favorites disappear after reinstalling the app?",
+    "a": "Because the list lived in that app's storage on that device, and uninstalling usually wipes it. Your subscription, channels and login are untouched; only the stars are gone. TiviMate Premium users can restore a backup file if they made one, which brings groups back in moments. Everyone else rebuilds by hand, which is why a short list of 15 to 30 channels and a photo or note of it are worth having. Before any reinstall or box swap, take that photo first. It turns a lost evening into a ten-minute copy job."
+   },
+   {
+    "q": "How many channels should be in a favorites list?",
+    "a": "Between 15 and 30 suits most households. Fewer than 15 and you keep leaving the list to hunt for weekly channels. More than 30 in one flat list and scrolling favorites becomes as slow as scrolling a category, which defeats the purpose. TiviMate users with named groups can stretch further, since five groups of eight still scan fast. Review the list once a season: remove channels nobody opened in a month, add the ones the new sports season or school holidays demand, and keep the daily channels at the top."
+   },
+   {
+    "q": "Can each family member have their own favorites?",
+    "a": "Proper per-person profiles are rare in IPTV players, so most families use a workaround. In TiviMate Premium, create a named group per person, such as Dad's Sport or Kids, and each viewer opens their own group. In Smarters or a TV player with one list, agree a running order, news at the top, kids in the middle, films at the bottom, and everyone learns their stretch quickly. Different devices can also hold different lists, since favorites belong to the device, which helps in homes with a TV per room."
+   },
+   {
+    "q": "A favorite stopped working after a playlist refresh. What happened?",
+    "a": "The star pointed at a channel entry that changed name or position when the playlist updated, so the favorite now aims at something that no longer exists under that exact label. The channel itself is usually still available in the full list or guide. Find it under its current name, star it again, and delete the dead entry. If several favorites break at once after an update, rebuild the short list in one sitting rather than patching entries one by one, and check the channel works live before starring it."
+   }
+  ]
  }
 ]
